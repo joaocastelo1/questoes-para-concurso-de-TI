@@ -17,7 +17,7 @@ function shuffle(array) {
   return copy;
 }
 
-export default function Quiz({ onFinish }) {
+export default function Quiz({ onFinish, questions = QUESTIONS }) {
   const [phase, setPhase] = useState("setup");
   const [topic, setTopic] = useState("all");
   const [difficulty, setDifficulty] = useState("all");
@@ -30,12 +30,12 @@ export default function Quiz({ onFinish }) {
 
   const pool = useMemo(
     () =>
-      QUESTIONS.filter(
+      questions.filter(
         (q) =>
           (topic === "all" || q.topic === topic) &&
           (difficulty === "all" || q.difficulty === difficulty)
       ),
-    [topic, difficulty]
+    [topic, difficulty, questions]
   );
 
   const begin = (questions) => {

@@ -8,6 +8,7 @@ Plataforma de estudos para o **Concurso Unificado do Piauí (COPESE/UFPI)** — 
 - **Questões comentadas** com filtros por disciplina, dificuldade, busca e favoritas
 - **Quiz** com questões embaralhadas e correção comentada
 - **Flashcards** com modo de revisão e marcação de domínio
+- **Banco de questões online** via Supabase (com fallback para os dados locais)
 - Tema claro/escuro e progresso salvo no navegador (localStorage)
 
 ## Tecnologias
@@ -15,6 +16,24 @@ Plataforma de estudos para o **Concurso Unificado do Piauí (COPESE/UFPI)** — 
 - Next.js 15 (App Router)
 - React 19
 - Tailwind CSS
+- Supabase (PostgreSQL gratuito)
+
+## Banco de dados online (Supabase)
+
+O app busca as questões e flashcards do Supabase quando as variáveis de ambiente estão configuradas. Sem elas, usa automaticamente os dados embutidos em `lib/data.js`.
+
+1. Crie um projeto gratuito em [supabase.com](https://supabase.com).
+2. No **SQL Editor**, execute `supabase/schema.sql` e depois `supabase/seed.sql`.
+3. Copie `.env.example` para `.env.local` e preencha `NEXT_PUBLIC_SUPABASE_URL` e `NEXT_PUBLIC_SUPABASE_ANON_KEY` (Project Settings > API).
+4. Reinicie o servidor (`npm run dev`). Na Vercel, cadastre as mesmas variáveis em **Settings > Environment Variables** e faça o redeploy.
+
+Para atualizar o seed após editar as questões em `lib/data.js`, rode:
+
+```bash
+npm run seed:sql
+```
+
+Isso regenera `supabase/seed.sql`; depois basta executá-lo novamente no SQL Editor.
 
 ## Desenvolvimento
 

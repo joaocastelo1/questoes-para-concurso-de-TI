@@ -15,16 +15,16 @@ function shuffle(array) {
 const selectClass =
   "rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm text-slate-700 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200";
 
-export default function Flashcards({ state, onToggleKnown }) {
+export default function Flashcards({ state, onToggleKnown, flashcards = FLASHCARDS }) {
   const [topic, setTopic] = useState("all");
   const [seed, setSeed] = useState(0);
   const [index, setIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
 
   const deck = useMemo(() => {
-    const base = FLASHCARDS.filter((f) => topic === "all" || f.topic === topic);
+    const base = flashcards.filter((f) => topic === "all" || f.topic === topic);
     return seed === 0 ? base : shuffle(base);
-  }, [topic, seed]);
+  }, [topic, seed, flashcards]);
 
   const safeIndex = deck.length ? Math.min(index, deck.length - 1) : 0;
   const card = deck[safeIndex];

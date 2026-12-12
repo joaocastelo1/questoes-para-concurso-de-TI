@@ -5,6 +5,7 @@ import Dashboard from "./Dashboard";
 import Questions from "./Questions";
 import Quiz from "./Quiz";
 import Flashcards from "./Flashcards";
+import { useQuestionBank } from "@/lib/useQuestionBank";
 
 const STORAGE_KEY = "infoconcurso.pi.v2";
 
@@ -28,6 +29,7 @@ export default function StudyApp() {
   const [ready, setReady] = useState(false);
   const [tab, setTab] = useState("dashboard");
   const [questionsTopic, setQuestionsTopic] = useState("all");
+  const { questions, flashcards, source } = useQuestionBank();
 
   useEffect(() => {
     try {
@@ -173,6 +175,8 @@ export default function StudyApp() {
             state={state}
             onOpenTopic={openTopic}
             onGoTab={setTab}
+            questions={questions}
+            flashcards={flashcards}
           />
         )}
 
@@ -184,13 +188,18 @@ export default function StudyApp() {
             onAnswer={answerQuestion}
             onReset={resetQuestion}
             onToggleFavorite={toggleFavorite}
+            questions={questions}
           />
         )}
 
-        {tab === "quiz" && <Quiz onFinish={addQuizResult} />}
+        {tab === "quiz" && <Quiz onFinish={addQuizResult} questions={questions} />}
 
         {tab === "flashcards" && (
-          <Flashcards state={state} onToggleKnown={toggleKnownCard} />
+          <Flashcards
+            state={state}
+            onToggleKnown={toggleKnownCard}
+            flashcards={flashcards}
+          />
         )}
       </main>
 
@@ -201,7 +210,11 @@ export default function StudyApp() {
             Técnico de Informática.
           </p>
           <p className="mt-1">
-            Progresso salvo apenas neste navegador. Material de apoio, não substitui o edital oficial.
+            Progresso salvo apenas neste navegador.{" "}
+            {source === "remote"
+              ? "Questões carregadas do banco online (Supabase)."
+              : "Usando o banco de questões local."}{" "}
+            Material de apoio, não substitui o edital oficial.
           </p>
         </div>
       </footer>

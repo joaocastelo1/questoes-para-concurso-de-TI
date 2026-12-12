@@ -2,7 +2,13 @@
 
 import { TOPICS, QUESTIONS, FLASHCARDS } from "@/lib/data";
 
-export default function Dashboard({ state, onOpenTopic, onGoTab }) {
+export default function Dashboard({
+  state,
+  onOpenTopic,
+  onGoTab,
+  questions = QUESTIONS,
+  flashcards = FLASHCARDS,
+}) {
   const answeredCount = Object.keys(state.answered).length;
   const knownCount = state.knownCards.length;
   const favoriteCount = state.favorites.length;
@@ -12,9 +18,9 @@ export default function Dashboard({ state, onOpenTopic, onGoTab }) {
   );
 
   const stats = [
-    { label: "Questões comentadas", value: QUESTIONS.length, hint: "9 disciplinas do edital" },
-    { label: "Questões resolvidas", value: answeredCount, hint: `${QUESTIONS.length - answeredCount} restantes` },
-    { label: "Flashcards dominados", value: `${knownCount}/${FLASHCARDS.length}`, hint: "memorização ativa" },
+    { label: "Questões comentadas", value: questions.length, hint: "9 disciplinas do edital" },
+    { label: "Questões resolvidas", value: answeredCount, hint: `${questions.length - answeredCount} restantes` },
+    { label: "Flashcards dominados", value: `${knownCount}/${flashcards.length}`, hint: "memorização ativa" },
     { label: "Melhor quiz", value: bestQuiz ? `${bestQuiz}%` : "—", hint: `${state.quizHistory.length} simulado(s)` },
   ];
 
@@ -99,8 +105,8 @@ export default function Dashboard({ state, onOpenTopic, onGoTab }) {
 
         <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {TOPICS.map((topic) => {
-            const total = QUESTIONS.filter((q) => q.topic === topic.id).length;
-            const done = QUESTIONS.filter(
+            const total = questions.filter((q) => q.topic === topic.id).length;
+            const done = questions.filter(
               (q) => q.topic === topic.id && state.answered[q.id] !== undefined
             ).length;
             const pct = total ? Math.round((done / total) * 100) : 0;

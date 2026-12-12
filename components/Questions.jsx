@@ -24,6 +24,7 @@ export default function Questions({
   onAnswer,
   onReset,
   onToggleFavorite,
+  questions = QUESTIONS,
 }) {
   const [difficulty, setDifficulty] = useState("all");
   const [search, setSearch] = useState("");
@@ -32,7 +33,7 @@ export default function Questions({
   const filtered = useMemo(() => {
     const term = search.trim().toLowerCase();
 
-    return QUESTIONS.filter((q) => {
+    return questions.filter((q) => {
       if (topic !== "all" && q.topic !== topic) return false;
       if (difficulty !== "all" && q.difficulty !== difficulty) return false;
       if (onlyFav && !state.favorites.includes(q.id)) return false;
@@ -44,7 +45,7 @@ export default function Questions({
       }
       return true;
     });
-  }, [topic, difficulty, onlyFav, search, state.favorites]);
+  }, [topic, difficulty, onlyFav, search, state.favorites, questions]);
 
   const resetFilters = () => {
     onTopicChange("all");
@@ -63,7 +64,7 @@ export default function Questions({
           </p>
         </div>
         <span className="rounded-full bg-slate-100 px-3 py-1 text-xs font-medium text-slate-600 dark:bg-slate-900 dark:text-slate-300">
-          {filtered.length} de {QUESTIONS.length} questões
+          {filtered.length} de {questions.length} questões
         </span>
       </div>
 
