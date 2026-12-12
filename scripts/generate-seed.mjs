@@ -50,4 +50,11 @@ const outDir = resolve(root, "supabase");
 mkdirSync(outDir, { recursive: true });
 writeFileSync(resolve(outDir, "seed.sql"), sql, "utf8");
 
-console.log(`seed.sql gerado: ${QUESTIONS.length} questões, ${FLASHCARDS.length} flashcards`);
+const schema = readFileSync(resolve(outDir, "schema.sql"), "utf8");
+writeFileSync(
+  resolve(outDir, "setup.sql"),
+  `${schema.trim()}\n\n${sql}`,
+  "utf8"
+);
+
+console.log(`seed.sql e setup.sql gerados: ${QUESTIONS.length} questões, ${FLASHCARDS.length} flashcards`);
