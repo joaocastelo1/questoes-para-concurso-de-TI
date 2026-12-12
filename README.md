@@ -33,7 +33,15 @@ Para atualizar o seed após editar as questões em `lib/data.js`, rode:
 npm run seed:sql
 ```
 
-Isso regenera `supabase/seed.sql`; depois basta executá-lo novamente no SQL Editor.
+Isso regenera `supabase/seed.sql` e `supabase/setup.sql`; depois basta executá-los novamente no SQL Editor.
+
+Para enviar as questões/flashcards direto para o Supabase (sem copiar SQL), com `SUPABASE_SECRET_KEY` no `.env.local`, rode:
+
+```bash
+npm run seed:db
+```
+
+O comando faz upsert das questões e flashcards existentes em `lib/data.js`.
 
 ## Desenvolvimento
 

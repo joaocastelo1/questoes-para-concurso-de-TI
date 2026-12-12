@@ -35,7 +35,7 @@ create policy "flashcards are publicly readable"
   using (true);
 
 -- Gerado automaticamente por scripts/generate-seed.mjs
--- 126 questões e 95 flashcards
+-- 162 questões e 113 flashcards
 
 begin;
 
@@ -543,6 +543,150 @@ insert into public.questions (id, topic, difficulty, question, options, answer, 
 values ('sp15', 'suporte', 'Médio', 'É um direito do titular previsto na LGPD:', '["Solicitar a correção ou a exclusão de seus dados pessoais, observadas as hipóteses legais","Alterar os dados de outros titulares livremente","Exigir a exclusão de qualquer dado público sem análise","Impedir que a empresa cumpra obrigações legais"]'::jsonb, 0, 'A LGPD garante direitos como confirmação da existência de tratamento, acesso, correção, anonimização, portabilidade e exclusão de dados, respeitadas as bases legais e obrigações de retenção.')
 on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
 
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('hw15', 'hardware', 'Fácil', 'Qual componente armazena o firmware responsável pela inicialização do computador?', '["BIOS/UEFI","Memória cache","SSD","Fonte de alimentação"]'::jsonb, 0, 'A BIOS/UEFI é o firmware gravado na placa-mãe que inicializa o hardware e localiza o dispositivo de boot. A cache acelera a CPU, o SSD armazena arquivos e a fonte fornece energia.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('hw16', 'hardware', 'Médio', 'A principal diferença entre memória ROM e memória RAM é que a ROM:', '["É volátil e perde os dados ao desligar","É não volátil e mantém o conteúdo sem energia","Só existe em notebooks","É mais rápida que a memória cache"]'::jsonb, 1, 'A ROM é não volátil: mantém o conteúdo mesmo sem energia e costuma guardar o firmware. A RAM é volátil e perde os dados ao desligar, sendo usada como memória de trabalho.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('hw17', 'hardware', 'Médio', 'Quando o computador liga, não exibe imagem e emite bipes, esses bipes geralmente indicam:', '["Falha do sistema operacional","Códigos de diagnóstico de hardware emitidos pelo POST","Atualização do antivírus","Excesso de arquivos na Lixeira"]'::jsonb, 1, 'Os bipes fazem parte dos códigos de diagnóstico do POST. A quantidade e o padrão dos bipes variam conforme o fabricante da BIOS/UEFI e ajudam a identificar falhas como memória ou placa de vídeo.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('hw18', 'hardware', 'Difícil', 'O tipo de manutenção que substitui um componente antes da falha, com base no monitoramento de sua condição e vida útil, é a manutenção:', '["Corretiva","Preventiva","Preditiva","Emergencial"]'::jsonb, 2, 'A manutenção preditiva usa monitoramento e análise de dados (temperatura, vibração, desgaste) para prever falhas e intervir antes que ocorram. A preventiva é periódica e a corretiva ocorre após o defeito.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('so14', 'so', 'Fácil', 'No Windows, qual ferramenta é utilizada para gerenciar discos, partições e volumes?', '["Gerenciamento de Disco","Bloco de Notas","Paint","Calculadora"]'::jsonb, 0, 'O Gerenciamento de Disco permite criar, redimensionar, formatar e excluir partições e volumes, além de verificar o status dos discos. Os demais programas não têm essa função.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('so15', 'so', 'Médio', 'No Linux, o comando grep é utilizado para:', '["Buscar padrões de texto em arquivos ou na entrada padrão","Renomear arquivos","Criar usuários","Montar partições"]'::jsonb, 0, 'grep filtra linhas que correspondem a um padrão, por exemplo: grep erro arquivo.log. Renomear/mover usa mv, criar usuários usa useradd e montar partições usa mount.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('so16', 'so', 'Médio', 'No Windows, o UAC (Controle de Conta de Usuário) tem a função de:', '["Solicitar confirmação ou elevação de privilégios antes de ações administrativas","Aumentar a memória RAM disponível","Criar backups automáticos na nuvem","Gerenciar as impressoras da rede"]'::jsonb, 0, 'O UAC alerta e pede confirmação quando um programa tenta realizar alterações que exigem privilégios de administrador, reduzindo o impacto de softwares maliciosos.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('so17', 'so', 'Difícil', 'No Linux, qual comando exibe os processos em execução e o consumo de recursos em tempo real?', '["top","ls","cp","chmod"]'::jsonb, 0, 'top (ou htop, se instalado) mostra processos ativos, uso de CPU, memória e carga do sistema em tempo real. ls lista arquivos, cp copia e chmod altera permissões.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('rd16', 'redes', 'Fácil', 'Qual é a função do gateway padrão em uma rede?', '["Encaminhar o tráfego destinado a redes externas","Atribuir nomes aos computadores","Armazenar páginas web","Converter arquivos em PDF"]'::jsonb, 0, 'O gateway padrão é o endereço do roteador usado quando o destino não pertence à rede local. Ele encaminha os pacotes para outras redes, inclusive a internet.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('rd17', 'redes', 'Médio', 'Uma VPN (Virtual Private Network) serve para:', '["Criar um túnel criptografado sobre a internet, preservando a privacidade do tráfego","Aumentar a velocidade do processador","Substituir o antivírus","Formatar o disco rígido"]'::jsonb, 0, 'A VPN cria um túnel criptografado entre o dispositivo e o servidor VPN, protegendo os dados em trânsito e mascarando o IP de origem. Ela não substitui antivírus nem aumenta a CPU.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('rd18', 'redes', 'Médio', 'Um endereço IPv4 é composto por quantos bits?', '["16 bits","32 bits","64 bits","128 bits"]'::jsonb, 1, 'O IPv4 tem 32 bits, representados em quatro octetos (por exemplo, 192.168.0.1). O IPv6 usa 128 bits.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('rd19', 'redes', 'Difícil', 'A técnica NAT (Network Address Translation) permite:', '["Traduzir endereços IP privados em um endereço público para acesso à internet","Criptografar todo o tráfego da rede","Aumentar a largura de banda do link","Criar VLANs automaticamente"]'::jsonb, 0, 'O NAT traduz endereços privados da rede interna para um endereço público no roteador, permitindo que vários dispositivos compartilhem um único IP público. Criptografia e VLANs são conceitos distintos.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ae15', 'escritorio', 'Fácil', 'No Microsoft Excel, qual atalho salva a planilha?', '["Ctrl + B","Ctrl + S","Ctrl + P","Ctrl + X"]'::jsonb, 1, 'Ctrl + S salva o arquivo. Ctrl + B abre a busca (localizar), Ctrl + P imprime e Ctrl + X recorta o conteúdo selecionado.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ae16', 'escritorio', 'Médio', 'No Excel, a função SE (IF) é utilizada para:', '["Retornar um valor conforme uma condição seja verdadeira ou falsa","Somar intervalos","Ordenar dados","Inserir imagens"]'::jsonb, 0, 'A função SE testa uma condição e retorna um valor se verdadeira e outro se falsa, por exemplo: =SE(A1>=7;"Aprovado";"Reprovado"). Somar é SOMA, ordenar é um recurso de classificação.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ae17', 'escritorio', 'Médio', 'No Excel, uma Tabela Dinâmica serve para:', '["Resumir, organizar e analisar grandes volumes de dados","Criar mala direta","Compactar arquivos","Alterar a senha da planilha"]'::jsonb, 0, 'A Tabela Dinâmica (PivotTable) resume e cruza dados, permitindo agrupar, filtrar e calcular totais sem alterar a planilha original.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ae18', 'escritorio', 'Difícil', 'No Excel, a função PROCV não consegue retornar valores que estejam à esquerda da coluna de busca porque:', '["Ela procura na primeira coluna do intervalo e retorna valores de colunas à direita","O Excel não aceita números na busca","A célula precisa estar mesclada","Ela só funciona no LibreOffice"]'::jsonb, 0, 'O PROCV busca o valor na primeira coluna do intervalo e retorna de uma coluna à direita. Para buscar à esquerda, usam-se ÍNDICE/CORRESP ou, em versões mais novas, PROCX (XLOOKUP).')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('in14', 'internet', 'Fácil', 'Em uma mensagem de e-mail, o campo Assunto serve para:', '["Resumir o conteúdo da mensagem","Anexar arquivos","Definir o destinatário principal","Criptografar a mensagem"]'::jsonb, 0, 'O Assunto resume o tema da mensagem e ajuda o destinatário a identificar e priorizar o e-mail. Destinatários ficam em Para/Cc/Cco e anexos em campo próprio.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('in15', 'internet', 'Médio', 'Um link encurtado recebido por mensagem deve ser tratado com cautela porque:', '["Pode ocultar o destino real e levar a sites maliciosos","Sempre aumenta a velocidade da internet","Impede o uso de antivírus","Só funciona em computadores antigos"]'::jsonb, 0, 'Encurtadores escondem a URL original, dificultando saber para onde o link leva. É importante verificar a procedência e, se possível, pré-visualizar o destino antes de clicar.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('in16', 'internet', 'Médio', 'Computação em nuvem (cloud computing) consiste em:', '["Usar recursos de TI (armazenamento, processamento, software) via internet sob demanda","Guardar dados apenas em pen drives","Um tipo de cabo de rede","Um programa que só funciona offline"]'::jsonb, 0, 'Na nuvem, recursos como armazenamento, servidores e aplicativos são fornecidos pela internet, com elasticidade e pagamento conforme o uso (ou planos gratuitos).')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('in17', 'internet', 'Difícil', 'Ao acessar um site com HTTPS e ver o cadeado no navegador, isso indica que:', '["A conexão entre navegador e servidor é criptografada","O site é necessariamente confiável e livre de golpes","O site não utiliza cookies","Todo o conteúdo do site é verdadeiro"]'::jsonb, 0, 'O HTTPS garante criptografia e integridade da conexão, mas não atesta a idoneidade do site. Um site malicioso também pode usar HTTPS; é preciso avaliar o domínio e o contexto.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('sg14', 'seguranca', 'Fácil', 'Qual é a finalidade de um backup?', '["Recuperar dados em caso de perda, falha ou ataque","Aumentar a velocidade do computador","Instalar programas automaticamente","Bloquear anúncios na internet"]'::jsonb, 0, 'O backup cria cópias de segurança para permitir a recuperação dos dados após exclusão acidental, falha de hardware, ransomware ou desastre. Deve ser testado e mantido atualizado.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('sg15', 'seguranca', 'Médio', 'Um keylogger é um tipo de software que:', '["Registra as teclas digitadas para capturar senhas e dados","Cria backups automáticos","Filtra o tráfego da rede","Traduz nomes de domínio"]'::jsonb, 0, 'O keylogger monitora e registra o que é digitado, podendo roubar senhas e informações sensíveis. Antivírus, atualizações e cautela com programas desconhecidos ajudam a preveni-lo.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('sg16', 'seguranca', 'Médio', 'Qual é a recomendação adequada para o uso de senhas?', '["Usar senhas longas, únicas por serviço e combinar com autenticação em dois fatores","Usar a mesma senha em todos os serviços","Usar apenas o primeiro nome","Compartilhar senhas por e-mail com colegas"]'::jsonb, 0, 'Senhas longas e exclusivas reduzem o impacto de vazamentos, e o 2FA adiciona uma camada extra. Reutilizar ou compartilhar senhas amplia os riscos.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('sg17', 'seguranca', 'Difícil', 'A assinatura digital de um documento tem como objetivo garantir:', '["Autenticidade do autor e integridade do conteúdo","Que o documento é válido em qualquer país automaticamente","A compactação do arquivo","O aumento da velocidade de download"]'::jsonb, 0, 'A assinatura digital usa criptografia assimétrica e funções de hash para comprovar quem assinou e se o conteúdo foi alterado. Aspectos legais variam conforme a legislação e o certificado utilizado.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('bd17', 'bd-prog', 'Fácil', 'Em SQL, qual comando cria uma nova tabela?', '["CREATE TABLE","INSERT INTO","SELECT","UPDATE"]'::jsonb, 0, 'CREATE TABLE define uma nova tabela com suas colunas e tipos. INSERT insere dados, SELECT consulta e UPDATE atualiza registros.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('bd18', 'bd-prog', 'Médio', 'Em SQL, a palavra-chave DISTINCT é utilizada para:', '["Remover registros duplicados do resultado","Ordenar os registros","Agrupar por data","Criar índices"]'::jsonb, 0, 'SELECT DISTINCT retorna apenas valores únicos, eliminando linhas repetidas do resultado. Ordenação é feita com ORDER BY e agrupamento com GROUP BY.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('bd19', 'bd-prog', 'Médio', 'Uma linguagem de programação de alto nível caracteriza-se por:', '["Ser mais próxima da linguagem humana e independente dos detalhes do hardware","Ser escrita apenas em código binário","Ser um tipo de banco de dados","Ser um protocolo de rede"]'::jsonb, 0, 'Linguagens de alto nível (Python, Java, JavaScript) são mais legíveis e abstraem o hardware, sendo traduzidas por compiladores ou interpretadores. Linguagem de máquina é binária e de baixo nível.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('bd20', 'bd-prog', 'Difícil', 'Em SQL, qual cláusula permite filtrar resultados de grupos após o uso de GROUP BY?', '["WHERE","HAVING","ORDER BY","LIMIT"]'::jsonb, 1, 'O WHERE filtra linhas antes do agrupamento; o HAVING filtra os grupos após o GROUP BY, podendo usar funções de agregação, como HAVING COUNT(*) > 5.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ia14', 'ia', 'Fácil', 'Um chatbot é:', '["Um programa que conversa com o usuário, muitas vezes usando IA","Um tipo de hardware de rede","Um banco de dados relacional","Um antivírus"]'::jsonb, 0, 'Chatbots simulam conversas com o usuário para tirar dúvidas, atender e automatizar tarefas. Podem usar regras simples ou modelos de IA generativa.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ia15', 'ia', 'Médio', 'No contexto de IA, viés (bias) é:', '["A tendência do modelo a reproduzir distorções presentes nos dados de treinamento","Um erro de digitação no prompt","Um tipo de criptografia","Uma falha de energia"]'::jsonb, 0, 'Se os dados de treino contêm preconceitos ou desbalanceamentos, o modelo pode reproduzi-los, gerando resultados injustos. Por isso são necessários curadoria de dados e monitoramento.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ia16', 'ia', 'Médio', 'O aprendizado de máquina não supervisionado caracteriza-se por:', '["Treinar com dados sem rótulos, buscando padrões e agrupamentos","Treinar apenas com respostas prontas","Ser um tipo de senha","Uma técnica de backup"]'::jsonb, 0, 'No aprendizado não supervisionado não há saída esperada; o algoritmo busca estruturas e padrões nos dados, como agrupamentos (clusters) e redução de dimensionalidade.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ia17', 'ia', 'Difícil', 'Em machine learning, overfitting ocorre quando o modelo:', '["Se ajusta demais aos dados de treino e tem baixo desempenho em dados novos","Usa pouca memória durante o treino","Não aprende nenhum padrão","É mais rápido que o esperado"]'::jsonb, 0, 'No overfitting, o modelo memoriza particularidades do treino e perde capacidade de generalização. Técnicas como validação cruzada, regularização e mais dados ajudam a mitigar.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('sp16', 'suporte', 'Fácil', 'Qual canal é geralmente utilizado para registrar e acompanhar solicitações de suporte?', '["Sistema de tickets/chamados","Fórum público de discussões","Redes sociais pessoais","Painéis de anúncios"]'::jsonb, 0, 'O sistema de tickets registra a solicitação, o histórico e o status, garantindo rastreabilidade e cumprimento de prazos. Redes sociais e fóruns não são canais formais de atendimento.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('sp17', 'suporte', 'Médio', 'Em gestão de TI, um KPI é:', '["Um indicador-chave de desempenho","Um tipo de firewall","Uma linguagem de programação","Um modelo de banco de dados"]'::jsonb, 0, 'KPI (Key Performance Indicator) é um indicador usado para medir o desempenho de processos e serviços, como tempo médio de atendimento e taxa de resolução no primeiro contato.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('sp18', 'suporte', 'Médio', 'Segundo a LGPD, o operador é:', '["Quem realiza o tratamento de dados em nome do controlador","O titular dos dados pessoais","A autoridade nacional de proteção de dados","O usuário final do sistema"]'::jsonb, 0, 'O operador trata dados pessoais em nome do controlador e conforme suas instruções. O controlador decide sobre o tratamento, o titular é a pessoa a quem os dados se referem e a ANPD fiscaliza.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('sp19', 'suporte', 'Difícil', 'No ITIL, qual é a principal diferença entre incidente e requisição de serviço?', '["Incidente é uma interrupção ou degradação não planejada; requisição é um pedido comum de serviço","São exatamente sinônimos","Requisição é sempre uma falha grave","Incidente é apenas um elogio do usuário"]'::jsonb, 0, 'Incidente interrompe ou degrada um serviço e deve ser restaurado o quanto antes. Requisição de serviço é um pedido padronizado do usuário, como acesso, instalação ou informação, tratado por fluxo próprio.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
 insert into public.flashcards (id, topic, front, back)
 values ('f-hw1', 'hardware', 'Qual a função da CPU?', 'Executar instruções e realizar operações aritméticas e lógicas. É o processador do computador.')
 on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
@@ -921,6 +1065,78 @@ on conflict (id) do update set topic = excluded.topic, front = excluded.front, b
 
 insert into public.flashcards (id, topic, front, back)
 values ('f-sp11', 'suporte', 'Cite direitos do titular na LGPD.', 'Confirmação de tratamento, acesso, correção, anonimização, portabilidade e exclusão, entre outros.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-hw11', 'hardware', 'ROM x RAM: qual é não volátil?', 'A ROM é não volátil (mantém o conteúdo sem energia) e costuma guardar o firmware. A RAM é volátil.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-hw12', 'hardware', 'O que é manutenção preditiva?', 'Substituir componentes antes da falha com base no monitoramento de condição e vida útil.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-so11', 'so', 'Para que serve o grep no Linux?', 'Buscar padrões de texto em arquivos ou na entrada padrão, filtrando linhas.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-so12', 'so', 'O que faz o UAC no Windows?', 'Pede confirmação/elevação de privilégios antes de ações administrativas.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-rd13', 'redes', 'O que é o gateway padrão?', 'O endereço do roteador usado para encaminhar tráfego destinado a redes externas.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-rd14', 'redes', 'Quantos bits tem um endereço IPv4?', '32 bits, em quatro octetos. O IPv6 tem 128 bits.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ae11', 'escritorio', 'Para que serve a função SE no Excel?', 'Retornar um valor conforme uma condição seja verdadeira ou falsa.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ae12', 'escritorio', 'O que é uma Tabela Dinâmica?', 'Recurso do Excel para resumir, agrupar e analisar grandes volumes de dados.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-in11', 'internet', 'O que é computação em nuvem?', 'Uso de recursos de TI (armazenamento, processamento, software) via internet sob demanda.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-in12', 'internet', 'O cadeado do HTTPS garante que o site é confiável?', 'Não. Garante conexão criptografada, mas não atesta a idoneidade do site.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-sg11', 'seguranca', 'O que é um keylogger?', 'Software que registra as teclas digitadas para capturar senhas e dados sensíveis.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-sg12', 'seguranca', 'O que a assinatura digital garante?', 'Autenticidade do autor e integridade do conteúdo, via criptografia assimétrica e hash.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-bd13', 'bd-prog', 'Para que serve DISTINCT em SQL?', 'Remover registros duplicados do resultado da consulta.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-bd14', 'bd-prog', 'WHERE x HAVING em SQL?', 'WHERE filtra linhas antes do agrupamento; HAVING filtra grupos após o GROUP BY.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ia11', 'ia', 'O que é viés em IA?', 'Tendência do modelo a reproduzir distorções presentes nos dados de treinamento.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ia12', 'ia', 'O que é overfitting?', 'Quando o modelo se ajusta demais ao treino e generaliza mal em dados novos.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-sp12', 'suporte', 'O que é um KPI?', 'Indicador-chave de desempenho usado para medir processos e serviços de TI.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-sp13', 'suporte', 'Quem é o operador na LGPD?', 'Quem realiza o tratamento de dados em nome do controlador e conforme suas instruções.')
 on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
 
 commit;

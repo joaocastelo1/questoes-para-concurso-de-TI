@@ -98,6 +98,10 @@ export default function StudyApp() {
     setState((s) => ({ ...s, theme: s.theme === "dark" ? "light" : "dark" }));
   };
 
+  const resetAll = () => {
+    setState((s) => ({ ...DEFAULT_STATE, theme: s.theme }));
+  };
+
   const openTopic = (topicId) => {
     setQuestionsTopic(topicId);
     setTab("questoes");
@@ -175,6 +179,7 @@ export default function StudyApp() {
             state={state}
             onOpenTopic={openTopic}
             onGoTab={setTab}
+            onResetAll={resetAll}
             questions={questions}
             flashcards={flashcards}
           />
