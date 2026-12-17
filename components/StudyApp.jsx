@@ -5,6 +5,7 @@ import Dashboard from "./Dashboard";
 import Questions from "./Questions";
 import Quiz from "./Quiz";
 import Flashcards from "./Flashcards";
+import Bizus from "./Bizus";
 import { useQuestionBank } from "@/lib/useQuestionBank";
 
 const STORAGE_KEY = "infoconcurso.pi.v2";
@@ -22,6 +23,7 @@ const TABS = [
   { id: "questoes", label: "Questões" },
   { id: "quiz", label: "Quiz" },
   { id: "flashcards", label: "Flashcards" },
+  { id: "bizus", label: "Bizus & Banca" },
 ];
 
 export default function StudyApp() {
@@ -206,6 +208,8 @@ export default function StudyApp() {
             flashcards={flashcards}
           />
         )}
+
+        {tab === "bizus" && <Bizus />}
       </main>
 
       <footer className="border-t border-slate-200 bg-white py-6 dark:border-slate-800 dark:bg-slate-950">

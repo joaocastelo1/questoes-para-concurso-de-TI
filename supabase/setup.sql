@@ -35,7 +35,7 @@ create policy "flashcards are publicly readable"
   using (true);
 
 -- Gerado automaticamente por scripts/generate-seed.mjs
--- 162 questões e 113 flashcards
+-- 189 questões e 185 flashcards
 
 begin;
 
@@ -687,6 +687,114 @@ insert into public.questions (id, topic, difficulty, question, options, answer, 
 values ('sp19', 'suporte', 'Difícil', 'No ITIL, qual é a principal diferença entre incidente e requisição de serviço?', '["Incidente é uma interrupção ou degradação não planejada; requisição é um pedido comum de serviço","São exatamente sinônimos","Requisição é sempre uma falha grave","Incidente é apenas um elogio do usuário"]'::jsonb, 0, 'Incidente interrompe ou degrada um serviço e deve ser restaurado o quanto antes. Requisição de serviço é um pedido padronizado do usuário, como acesso, instalação ou informação, tratado por fluxo próprio.')
 on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
 
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('hw19', 'hardware', 'Médio', 'Qual das alternativas abaixo apresenta uma informação INCORRETA sobre a memória RAM?', '["É uma memória volátil, pois perde o conteúdo ao desligar o computador","Armazena temporariamente os dados e programas em execução","Mantém os dados gravados mesmo após a interrupção da energia elétrica","Quanto maior sua capacidade, mais programas podem ficar abertos simultaneamente, em geral"]'::jsonb, 2, 'Pegadinha clássica: a RAM é volátil e perde os dados sem energia. Quem mantém dados desligado é o armazenamento não volátil (HD, SSD, ROM). As demais alternativas são verdadeiras, mas o comando pede a INCORRETA.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('hw20', 'hardware', 'Médio', 'Sobre SSD e HD, assinale a alternativa correta.', '["O HD utiliza memória flash e não possui partes móveis","O SSD utiliza discos magnéticos giratórios, por isso é mais lento","O SSD utiliza memória flash, não possui partes móveis e costuma ser mais rápido que o HD","O SSD é volátil e precisa de energia para manter os dados"]'::jsonb, 2, 'O SSD usa memória flash, sem partes móveis: mais rápido, resistente e econômico. O HD usa discos magnéticos e cabeças de leitura/escrita. A banca troca as características dos dois.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('hw21', 'hardware', 'Difícil', 'Sobre RAID, assinale a alternativa INCORRETA.', '["RAID 0 distribui os dados entre discos (striping) para melhorar o desempenho","RAID 1 espelha os dados, oferecendo redundância","RAID 0 oferece redundância e protege os dados em caso de falha de um disco","RAID 5 utiliza paridade para permitir recuperação diante da falha de um disco"]'::jsonb, 2, 'RAID 0 NÃO tem redundância: se um disco falhar, os dados podem ser perdidos. RAID 1 espelha e RAID 5 usa paridade. O comando pede a INCORRETA.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('so18', 'so', 'Médio', 'No Linux, o comando chmod destina-se a:', '["Alterar o proprietário de arquivos e diretórios","Alterar as permissões de leitura, escrita e execução","Listar os arquivos do diretório atual","Encerrar um processo em execução"]'::jsonb, 1, 'chmod (change mode) altera permissões (rwx). Quem altera o proprietário é o chown; listar é ls; encerrar processo é kill. A banca troca chmod por chown.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('so19', 'so', 'Médio', 'No Windows 10/11, qual atalho abre diretamente o Gerenciador de Tarefas?', '["Ctrl + Alt + Del","Ctrl + Shift + Esc","Win + R","Alt + F4"]'::jsonb, 1, 'Ctrl + Shift + Esc abre direto o Gerenciador de Tarefas. Ctrl + Alt + Del abre a tela de segurança; Win + R abre o Executar; Alt + F4 fecha a janela ativa.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('so20', 'so', 'Médio', 'Assinale a alternativa correta sobre o princípio do menor privilégio.', '["Todos os usuários devem possuir perfil de administrador para agilizar o suporte","Cada usuário deve receber apenas as permissões necessárias às suas funções","As senhas devem ser compartilhadas entre a equipe de TI","O princípio se aplica apenas a servidores, nunca a estações de trabalho"]'::jsonb, 1, 'O menor privilégio limita cada usuário ao necessário para sua função, reduzindo riscos. Dar administrador a todos e compartilhar senhas são más práticas e aparecem como distratores.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('rd20', 'redes', 'Médio', 'Qual protocolo da camada de transporte é orientado à conexão e oferece entrega confiável?', '["UDP","TCP","IP","ICMP"]'::jsonb, 1, 'TCP é orientado à conexão (handshake) e confiável. UDP não tem conexão nem garantia; IP é da camada de rede; ICMP é usado para diagnóstico.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('rd21', 'redes', 'Médio', 'Sobre o modelo OSI, assinale a alternativa correta.', '["Possui 4 camadas, assim como o TCP/IP","A camada de transporte é responsável pelo roteamento entre redes","Possui 7 camadas, sendo a camada de rede responsável pelo endereçamento lógico e pelo roteamento","A camada física cuida da apresentação dos dados ao usuário"]'::jsonb, 2, 'O OSI tem 7 camadas; a camada de rede cuida do endereçamento lógico (IP) e do roteamento. O TCP/IP tem 4 camadas. A banca mistura OSI e TCP/IP e troca as funções das camadas.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('rd22', 'redes', 'Médio', 'Um estagiário precisa configurar o recebimento de e-mails mantendo as mensagens sincronizadas entre o computador e o celular. Qual protocolo deve utilizar?', '["POP3","IMAP","SMTP","HTTP"]'::jsonb, 1, 'IMAP mantém as mensagens no servidor e sincroniza entre dispositivos. POP3 baixa as mensagens; SMTP é para envio; HTTP é para páginas web.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ae19', 'escritorio', 'Médio', 'No Excel, a fórmula =$A$1+B1 contém, respectivamente, referências:', '["relativa e absoluta","absoluta e relativa","absoluta e mista","mista e relativa"]'::jsonb, 1, '$A$1 é absoluta (fixa coluna e linha); B1 é relativa (muda ao copiar). As mistas são $A1 ou A$1, que fixam apenas uma parte.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ae20', 'escritorio', 'Fácil', 'No LibreOffice, qual aplicativo corresponde ao Microsoft Excel e qual extensão padrão de planilha utiliza?', '["Writer, .odt","Impress, .odp","Calc, .ods","Base, .odb"]'::jsonb, 2, 'Calc equivale ao Excel e usa .ods (Open Document Spreadsheet). Writer = Word (.odt); Impress = PowerPoint (.odp); Base = Access (.odb).')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ae21', 'escritorio', 'Difícil', 'Sobre a função PROCV no Excel, assinale a alternativa INCORRETA.', '["Procura um valor na primeira coluna de um intervalo","Pode retornar o dado de uma coluna especificada da mesma linha","Só funciona para buscar valores na horizontal, em linhas","O argumento de correspondência exata pode ser indicado por FALSO ou 0"]'::jsonb, 2, 'PROCV é busca vertical (coluna); a busca horizontal é feita por PROCH. O comando pede a INCORRETA, então a alternativa que descreve busca horizontal é o gabarito.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('in18', 'internet', 'Fácil', 'O cadeado exibido ao lado do endereço HTTPS indica que:', '["o site foi auditado e é confiável","a conexão entre o navegador e o servidor é criptografada","o site não pode conter golpes","o computador está livre de vírus"]'::jsonb, 1, 'HTTPS usa TLS e criptografa a conexão. O cadeado não atesta a idoneidade do site nem indica que o computador está livre de malware. Pegadinha recorrente.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('in19', 'internet', 'Fácil', 'Ao enviar um e-mail, qual campo oculta os endereços dos destinatários entre si?', '["Para","Cc","Cco","Assunto"]'::jsonb, 2, 'Cco (cópia oculta / BCC) oculta os destinatários entre si. Cc mostra a todos quem foi copiado; Para é o destinatário principal; Assunto é o título da mensagem.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('in20', 'internet', 'Médio', 'Assinale a alternativa que apresenta, respectivamente, um exemplo de navegador e um de mecanismo de busca.', '["Google e Chrome","Firefox e Google","Bing e Edge","Chrome e Firefox"]'::jsonb, 1, 'Firefox é navegador e Google é mecanismo de busca. Chrome e Firefox são navegadores; Bing é buscador e Edge é navegador; a banca inverte os conceitos.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('sg18', 'seguranca', 'Médio', 'Qual tipo de malware se autorreplica pela rede sem precisar de um arquivo hospedeiro?', '["Vírus","Worm","Trojan","Spyware"]'::jsonb, 1, 'O worm se autorreplica pela rede sem hospedeiro. O vírus depende de um arquivo/programa; o trojan se disfarça de legítimo; o spyware espiona o usuário.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('sg19', 'seguranca', 'Médio', 'Sobre criptografia, assinale a alternativa correta.', '["Na criptografia simétrica, a mesma chave é usada para cifrar e decifrar","Na criptografia assimétrica, usa-se uma única chave secreta compartilhada","O hash permite recuperar o conteúdo original por meio de uma chave privada","A assinatura digital garante confidencialidade, mas não autenticidade"]'::jsonb, 0, 'Simétrica usa uma única chave; assimétrica usa par público/privado; hash é irreversível; assinatura digital garante autenticidade e integridade. A banca troca simétrica por assimétrica.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('sg20', 'seguranca', 'Médio', 'Uma organização mantém 3 cópias dos dados, em 2 mídias diferentes, com 1 cópia fora do local. Essa prática corresponde à regra de backup:', '["2-2-2","3-2-1","1-2-3","5-3-1"]'::jsonb, 1, 'A regra 3-2-1 recomenda 3 cópias, em 2 mídias diferentes, com 1 cópia offsite. A banca costuma inverter os números para confundir.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('bd21', 'bd-prog', 'Médio', 'Qual comando SQL apaga completamente uma tabela, incluindo sua estrutura?', '["DELETE FROM tabela;","TRUNCATE TABLE tabela;","DROP TABLE tabela;","UPDATE tabela SET ...;"]'::jsonb, 2, 'DROP TABLE remove a tabela e sua estrutura. DELETE remove linhas (aceita WHERE); TRUNCATE esvazia a tabela mantendo a estrutura; UPDATE altera registros.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('bd22', 'bd-prog', 'Médio', 'Em SQL, qual cláusula filtra grupos após o uso do GROUP BY?', '["WHERE","HAVING","ORDER BY","JOIN"]'::jsonb, 1, 'HAVING filtra grupos depois do GROUP BY. WHERE filtra linhas antes do agrupamento; ORDER BY ordena; JOIN combina tabelas.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('bd23', 'bd-prog', 'Médio', 'Sobre chaves em bancos de dados relacionais, assinale a alternativa correta.', '["A chave primária pode conter valores nulos e duplicados","A chave estrangeira referencia a chave primária de outra tabela, garantindo integridade referencial","Uma tabela não pode ter chave primária composta","A chave estrangeira impede qualquer relacionamento entre tabelas"]'::jsonb, 1, 'A chave estrangeira referencia a primária de outra tabela e garante integridade referencial. A primária é única e não nula; pode ser composta (várias colunas).')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ia18', 'ia', 'Fácil', 'Quando um modelo de IA gera uma resposta plausível, mas incorreta, ocorre:', '["overfitting","alucinação","backup","criptografia"]'::jsonb, 1, 'Alucinação é a resposta plausível porém falsa ou imprecisa. Overfitting é o modelo decorar o treino e generalizar mal; backup e criptografia são conceitos de outra área.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ia19', 'ia', 'Médio', 'No aprendizado supervisionado, os dados de treinamento:', '["não possuem rótulos","possuem entrada e saída esperada (rótulos)","são usados apenas para recompensar um agente","dispensam avaliação de desempenho"]'::jsonb, 1, 'No supervisionado, cada exemplo tem entrada e saída esperada (rótulo). Sem rótulos é não supervisionado; recompensas caracterizam aprendizado por reforço.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ia20', 'ia', 'Médio', 'Assinale a alternativa correta sobre o uso ético de IA generativa no serviço público.', '["Pode-se inserir qualquer dado pessoal em ferramentas públicas, pois a resposta é automática","As respostas devem ser revisadas por um responsável humano antes de serem utilizadas","A IA substitui integralmente a responsabilidade do servidor","Não há necessidade de observar a LGPD ao usar IA"]'::jsonb, 1, 'O uso responsável exige revisão humana, proteção de dados (LGPD) e responsabilidade da instituição. Inserir dados pessoais sem base legal e delegar a decisão à IA são distratores.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('sp20', 'suporte', 'Médio', 'No ITIL, um pedido de instalação de software feito por um usuário é classificado como:', '["incidente","requisição de serviço","problema","mudança emergencial"]'::jsonb, 1, 'Pedido padrão do usuário (instalação, acesso, informação) é requisição de serviço. Incidente é interrupção/degradação; problema é a causa dos incidentes.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('sp21', 'suporte', 'Médio', 'Segundo a LGPD, quem decide sobre as finalidades e os meios do tratamento de dados pessoais?', '["O titular","O operador","O controlador","A ANPD"]'::jsonb, 2, 'O controlador decide sobre finalidades e meios do tratamento. O operador trata em nome do controlador; o titular é a pessoa a quem os dados se referem; a ANPD fiscaliza.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('sp22', 'suporte', 'Fácil', 'Qual é uma boa prática no atendimento de suporte ao usuário?', '["Registrar o chamado no sistema de tickets, coletando informações e registrando a solicitação","Reiniciar o computador do usuário sem avisar","Compartilhar a senha do usuário com toda a equipe","Encerrar o atendimento sem registrar o que foi feito"]'::jsonb, 0, 'Registrar o chamado garante rastreabilidade, histórico e cumprimento de prazos. As demais alternativas violam boas práticas de atendimento e segurança.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
 insert into public.flashcards (id, topic, front, back)
 values ('f-hw1', 'hardware', 'Qual a função da CPU?', 'Executar instruções e realizar operações aritméticas e lógicas. É o processador do computador.')
 on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
@@ -1137,6 +1245,294 @@ on conflict (id) do update set topic = excluded.topic, front = excluded.front, b
 
 insert into public.flashcards (id, topic, front, back)
 values ('f-sp13', 'suporte', 'Quem é o operador na LGPD?', 'Quem realiza o tratamento de dados em nome do controlador e conforme suas instruções.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-hw13', 'hardware', 'Firmware x software?', 'Firmware é o software embarcado no hardware (ex.: BIOS/UEFI) que controla funções básicas; software é o programa executado pelo sistema.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-hw14', 'hardware', 'O que a UEFI trouxe em relação à BIOS?', 'Interface mais moderna, suporte a GPT e discos acima de 2 TB, Secure Boot e inicialização mais rápida.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-hw15', 'hardware', 'O que é memória virtual?', 'Recurso do SO que usa parte do disco (pagefile/swap) como extensão da RAM quando ela está cheia.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-hw16', 'hardware', 'O que é um barramento?', 'Canal de comunicação que transporta dados, endereços e sinais entre os componentes (ex.: PCI Express).')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-hw17', 'hardware', 'RAID 1 x RAID 0?', 'RAID 1 é espelhamento (redundância); RAID 0 é striping (desempenho, sem proteção dos dados).')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-hw18', 'hardware', 'O que é hot swap?', 'Troca de componente com o equipamento ligado, comum em discos e fontes redundantes de servidores.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-hw19', 'hardware', 'Manutenção preventiva x corretiva?', 'Preventiva evita falhas (limpeza, atualizações, revisão). Corretiva corrige o que já falhou.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-hw20', 'hardware', 'Núcleo (core) x thread?', 'O núcleo executa instruções; a thread é a unidade lógica de execução. Hyper-threading cria 2 threads por núcleo.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-so13', 'so', 'Comando Linux para copiar arquivos?', 'cp; com cp -r copia diretórios e seu conteúdo.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-so14', 'so', 'Comando Linux para mover ou renomear?', 'mv (move arquivos/diretórios e também renomeia).')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-so15', 'so', 'Comando Linux para criar diretórios?', 'mkdir; com mkdir -p cria toda a árvore de caminho.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-so16', 'so', 'Como listar processos no Linux?', 'ps (ex.: ps aux) para uma foto; top/htop para monitorar em tempo real.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-so17', 'so', 'Como encerrar um processo no Linux?', 'kill PID; kill -9 força o encerramento.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-so18', 'so', 'O que é swap no Linux?', 'Área no disco usada como extensão da RAM quando a memória física se esgota.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-so19', 'so', 'su x sudo no Linux?', 'su troca para outro usuário (su - para root); sudo executa um comando com privilégios elevados.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-so20', 'so', 'Atalhos Win + L e Win + E?', 'Win + L bloqueia a sessão; Win + E abre o Explorador de Arquivos.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-rd15', 'redes', 'TCP x UDP?', 'TCP é orientado à conexão e confiável (handshake). UDP não tem conexão nem garantia de entrega.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-rd16', 'redes', 'Quais são as 7 camadas do modelo OSI?', 'Física, Enlace, Rede, Transporte, Sessão, Apresentação e Aplicação.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-rd17', 'redes', 'O que faz um switch?', 'Encaminha frames na camada 2 usando o endereço MAC, dentro da mesma LAN.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-rd18', 'redes', 'O que é VLAN?', 'Segmentação lógica de uma rede física em redes virtuais isoladas.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-rd19', 'redes', 'O que é NAT?', 'Tradução de endereços IP privados em públicos, permitindo que vários dispositivos acessem a internet.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-rd20', 'redes', 'Portas de e-mail (SMTP, POP3, IMAP)?', 'SMTP 25/587 (envio), POP3 110 e IMAP 143 (recebimento); com TLS: 465/587, 995 e 993.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-rd21', 'redes', 'O que é latência?', 'Tempo de ida e volta de um pacote até o destino, medido em milissegundos (ping).')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-rd22', 'redes', 'Wi-Fi 5 x Wi-Fi 6?', 'Wi-Fi 5 = 802.11ac; Wi-Fi 6 = 802.11ax (mais eficiência e desempenho em ambientes cheios).')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ae13', 'escritorio', 'CONT.NÚM x CONT.VALORES?', 'CONT.NÚM conta células com números; CONT.VALORES conta células não vazias (texto, números etc.).')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ae14', 'escritorio', 'Para que serve SEERRO?', 'Retorna um valor alternativo quando a fórmula gera erro, como #N/D ou #DIV/0!.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ae15', 'escritorio', 'PROCV x PROCH?', 'PROCV procura na vertical (coluna); PROCH procura na horizontal (linha).')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ae16', 'escritorio', 'Atalho para salvar no Office?', 'Ctrl + B (salva o arquivo no Word, Excel e PowerPoint).')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ae17', 'escritorio', 'O que é .xlsx?', 'Formato atual do Excel (Office Open XML); .xls é o formato antigo.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ae18', 'escritorio', 'Como concatenar textos no Excel?', 'Com o operador & (ex.: =A1&B1) ou a função CONCATENAR/CONCAT.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ae19', 'escritorio', 'O que é referência circular?', 'Fórmula que referencia a própria célula, gerando erro ou loop de cálculo.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ae20', 'escritorio', 'Extensão do LibreOffice Calc?', '.ods (Open Document Spreadsheet); Writer é .odt e Impress é .odp.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-in13', 'internet', 'O que é uma URL?', 'Endereço que localiza um recurso na web: protocolo + domínio + caminho.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-in14', 'internet', 'O que é HTTP?', 'Protocolo de transferência de hipertexto; sem criptografia (o HTTPS adiciona TLS).')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-in15', 'internet', 'Download x upload?', 'Download é receber dados do servidor; upload é enviar dados para o servidor.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-in16', 'internet', 'Para que serve o cache do navegador?', 'Guardar cópias locais de páginas e arquivos para acelerar o acesso e reduzir tráfego.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-in17', 'internet', 'O que é VPN?', 'Rede privada virtual: túnel criptografado que protege a conexão e oculta o tráfego.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-in18', 'internet', 'O que é spam?', 'Mensagens não solicitadas, geralmente publicitárias ou fraudulentas, enviadas em massa.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-in19', 'internet', 'O que é o campo Cc?', 'Cópia carbono: os destinatários da cópia ficam visíveis para todos.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-in20', 'internet', 'IaaS, PaaS e SaaS?', 'IaaS entrega infraestrutura, PaaS entrega plataforma e SaaS entrega software pronto (ex.: Drive, Office 365).')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-sg13', 'seguranca', 'O que é um vírus?', 'Malware que se anexa a arquivos ou programas e se replica quando executado.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-sg14', 'seguranca', 'O que é um worm?', 'Malware que se autorreplica pela rede sem precisar de um arquivo hospedeiro.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-sg15', 'seguranca', 'O que é spyware?', 'Software que espiona a atividade do usuário e coleta informações sem consentimento.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-sg16', 'seguranca', 'Phishing x pharming?', 'Phishing engana por mensagens/sites falsos; pharming redireciona o usuário a sites falsos via DNS/hosts.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-sg17', 'seguranca', 'O que é um honeypot?', 'Sistema isca para atrair atacantes, estudar técnicas e desviar a atenção de alvos reais.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-sg18', 'seguranca', 'O que é WAF?', 'Web Application Firewall: filtra o tráfego HTTP/HTTPS e protege aplicações web de ataques.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-sg19', 'seguranca', 'O que é hash?', 'Função que gera um resumo de tamanho fixo e irreversível, usado para verificar integridade.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-sg20', 'seguranca', 'Como funciona a criptografia simétrica?', 'Usa uma única chave para cifrar e decifrar, sendo rápida, mas exige compartilhar a chave com segurança.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-bd15', 'bd-prog', 'Comando SQL para excluir registros?', 'DELETE FROM tabela WHERE condição; sem WHERE apaga todas as linhas.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-bd16', 'bd-prog', 'Comando SQL para criar tabela?', 'CREATE TABLE nome (colunas e tipos).')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-bd17', 'bd-prog', 'DELETE x TRUNCATE x DROP?', 'DELETE remove linhas (aceita WHERE); TRUNCATE esvazia a tabela; DROP apaga a estrutura inteira.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-bd18', 'bd-prog', 'O que é índice em banco de dados?', 'Estrutura que acelera buscas, ao custo de espaço e de escrita mais lenta.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-bd19', 'bd-prog', 'O que significa ACID?', 'Atomicidade, Consistência, Isolamento e Durabilidade: propriedades de transações.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-bd20', 'bd-prog', 'O que é MER?', 'Modelo Entidade-Relacionamento: modelo conceitual com entidades, atributos e relacionamentos.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-bd21', 'bd-prog', 'O que é um SGBD?', 'Sistema de Gerenciamento de Banco de Dados, como MySQL, PostgreSQL e SQL Server.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-bd22', 'bd-prog', 'Para que serve GROUP BY?', 'Agrupar linhas para aplicar funções de agregação, como SUM, COUNT e AVG.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ia13', 'ia', 'O que é uma rede neural?', 'Modelo computacional inspirado em neurônios, organizado em camadas que aprendem padrões.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ia14', 'ia', 'O que é deep learning?', 'Aprendizado profundo: redes neurais com muitas camadas, capazes de aprender padrões complexos.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ia15', 'ia', 'O que é aprendizado não supervisionado?', 'Treinamento sem rótulos; o modelo descobre padrões e agrupamentos nos dados.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ia16', 'ia', 'O que é aprendizado por reforço?', 'Agente que aprende por tentativa e erro, recebendo recompensas e punições.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ia17', 'ia', 'O que é um token em LLM?', 'Unidade de texto (parte de palavra) que o modelo processa e usa para prever o próximo token.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ia18', 'ia', 'O que é engenharia de prompt?', 'Técnica de elaborar instruções claras e contextualizadas para obter melhores respostas da IA.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ia19', 'ia', 'Fine-tuning x RAG?', 'Fine-tuning ajusta o modelo com dados próprios; RAG busca em uma base de conhecimento antes de responder.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ia20', 'ia', 'IA discriminativa x generativa?', 'Discriminativa classifica/decide; generativa cria novos conteúdos (texto, imagem, código).')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-sp14', 'suporte', 'O que é NOC?', 'Network Operations Center: central que monitora redes e infraestrutura em tempo real.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-sp15', 'suporte', 'O que é help desk?', 'Central de atendimento que registra e resolve demandas dos usuários de TI.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-sp16', 'suporte', 'O que é um problema no ITIL?', 'Causa desconhecida de um ou mais incidentes; seu objetivo é eliminar a causa raiz.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-sp17', 'suporte', 'O que é uma mudança (change) no ITIL?', 'Alteração planejada e controlada em um serviço ou ambiente de TI.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-sp18', 'suporte', 'SLA x OLA?', 'SLA é o acordo com o cliente; OLA é o acordo interno de nível operacional entre equipes.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-sp19', 'suporte', 'O que é CMDB?', 'Base de dados de gerenciamento de configuração, com os itens de configuração e suas relações.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-sp20', 'suporte', 'O que é escalonamento de chamado?', 'Encaminhar o chamado a um nível superior quando não é resolvido no nível atual.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-sp21', 'suporte', 'O que é dado anonimizado na LGPD?', 'Dado que não permite identificar o titular; nesse caso, a LGPD não se aplica a ele.')
 on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
 
 commit;

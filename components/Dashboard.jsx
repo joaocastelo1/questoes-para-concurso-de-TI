@@ -130,6 +130,13 @@ export default function Dashboard({
           >
             Revisar flashcards
           </button>
+          <button
+            type="button"
+            onClick={() => onGoTab("bizus")}
+            className="rounded-xl border border-white/30 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-white/10"
+          >
+            Bizus e banca
+          </button>
         </div>
       </section>
 

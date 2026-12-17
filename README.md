@@ -8,6 +8,7 @@ Plataforma de estudos para o **Concurso Unificado do Piauí (COPESE/UFPI)** — 
 - **Questões comentadas** com filtros por disciplina, dificuldade, busca e favoritas
 - **Quiz** com questões embaralhadas e correção comentada
 - **Flashcards** com modo de revisão e marcação de domínio
+- **Bizus & Banca** com macetes, pegadinhas clássicas, perfil da COPESE/UFPI e estratégia de prova
 - **Banco de questões online** via Supabase (com fallback para os dados locais)
 - Tema claro/escuro e progresso salvo no navegador (localStorage)
 
