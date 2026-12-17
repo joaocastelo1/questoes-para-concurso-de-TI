@@ -1,5 +1,5 @@
 -- Gerado automaticamente por scripts/generate-seed.mjs
--- 405 questões e 221 flashcards
+-- 495 questões e 221 flashcards
 
 begin;
 
@@ -1621,6 +1621,366 @@ on conflict (id) do update set topic = excluded.topic, difficulty = excluded.dif
 
 insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
 values ('ptw18', 'pt-reescrita', 'Fácil', 'Assinale a frase com pontuação correta.', '["Maria minha amiga chegou.","Maria, minha amiga chegou.","Maria, minha amiga, chegou.","Maria minha amiga, chegou."]'::jsonb, 2, 'O aposto explicativo ''minha amiga'' deve ser isolado por vírgulas: ''Maria, minha amiga, chegou.''')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('hw34', 'hardware', 'Fácil', 'Qual componente é responsável por armazenar dados de forma permanente, mantendo-os mesmo com o computador desligado?', '["Memória RAM","Memória cache","Unidade de armazenamento (SSD ou HD)","Registradores da CPU"]'::jsonb, 2, 'RAM, cache e registradores são memórias voláteis (perdem os dados sem energia). O armazenamento secundário (SSD/HD) mantém os dados de forma persistente.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('hw35', 'hardware', 'Médio', 'A memória cache da CPU caracteriza-se por:', '["Ser lenta e de grande capacidade, como um HD externo","Ser uma memória volátil, rápida e pequena, que reduz a latência entre a CPU e a RAM","Armazenar arquivos permanentemente","Substituir a fonte de alimentação"]'::jsonb, 1, 'A cache é volátil, muito rápida e pequena, armazenando dados e instruções frequentemente acessados para diminuir a espera da CPU.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('hw36', 'hardware', 'Médio', 'Qual firmware é responsável por inicializar o hardware ao ligar o computador e dar início ao carregamento do sistema operacional?', '["BIOS/UEFI","Driver de dispositivo","Gerenciador de tarefas","Interpretador de comandos"]'::jsonb, 0, 'BIOS/UEFI realiza o POST, inicializa dispositivos e localiza o carregador de boot do SO. Drivers controlam dispositivos após o SO iniciar.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('hw37', 'hardware', 'Médio', 'A principal função do barramento PCI Express (PCIe) é:', '["Armazenar arquivos do usuário","Interligar dispositivos de alta velocidade, como placas de vídeo e SSDs NVMe, à placa-mãe","Converter corrente alternada em contínua","Gerenciar permissões de usuários"]'::jsonb, 1, 'PCIe é um barramento serial de alta largura de banda para expansão (GPU, SSD NVMe, placas de rede). Armazenamento é função do SSD/HD e a conversão CA/CC é da fonte.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('hw38', 'hardware', 'Difícil', 'Sobre os SSDs, o que significa NVMe?', '["Um padrão de formatação de arquivos","Um tipo de memória volátil","Um conector exclusivo de HDs magnéticos","Um protocolo de comunicação de alto desempenho e baixa latência, tipicamente usado sobre PCIe"]'::jsonb, 3, 'NVMe (Non-Volatile Memory Express) é um protocolo otimizado para memória flash, via PCIe. Não é formato de arquivo (NTFS/ext4) nem conector físico (M.2 é formato/conector).')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('hw39', 'hardware', 'Fácil', 'Qual dispositivo converte a corrente alternada (CA) da rede elétrica em corrente contínua (CC) utilizada pelos componentes do computador?', '["Fonte de alimentação","No-break","Estabilizador","Placa-mãe"]'::jsonb, 0, 'A fonte (PSU) retifica CA em CC e fornece tensões reguladas. O estabilizador ajusta a tensão e o no-break fornece reserva de energia, mas não são os responsáveis pela conversão CA/CC dos componentes.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('so33', 'so', 'Fácil', 'Qual é a principal função de um sistema operacional?', '["Compilar programas-fonte","Gerenciar os recursos de hardware e oferecer abstração e interface para programas e usuários","Armazenar dados permanentemente","Executar apenas cálculos matemáticos"]'::jsonb, 1, 'O SO gerencia CPU, memória, arquivos e dispositivos, servindo de intermediário entre hardware e aplicações. Compilar é tarefa de compiladores e armazenar dados é do armazenamento.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('so34', 'so', 'Médio', 'Em sistemas operacionais, um processo é:', '["Um programa em execução, com contexto, memória e recursos associados","Um arquivo de configuração do kernel","Um tipo de memória cache","Um dispositivo de entrada e saída"]'::jsonb, 0, 'Programa é um arquivo estático; processo é o programa em execução, com PCB, espaço de endereçamento e recursos alocados.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('so35', 'so', 'Médio', 'Sobre threads de um mesmo processo, é correto afirmar:', '["Não compartilham nenhum dado entre si","Compartilham o espaço de endereçamento e recursos do processo, mas possuem pilha e contexto de execução próprios","Correspondem sempre a processos independentes","São inevitavelmente mais lentas que processos"]'::jsonb, 1, 'Threads do mesmo processo compartilham memória global, arquivos abertos e código, mas cada uma tem pilha, registradores e estado próprios. São mais leves que processos.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('so36', 'so', 'Médio', 'Qual é a função do escalonador (scheduler) de CPU?', '["Traduzir endereços virtuais em físicos","Controlar permissões de acesso a arquivos","Decidir qual processo ou thread pronto usará a CPU e por quanto tempo","Compactar dados na memória"]'::jsonb, 2, 'O escalonador escolhe o próximo processo pronto conforme a política (ex.: round-robin, prioridade). Tradução de endereços é da MMU e permissões são do sistema de arquivos.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('so37', 'so', 'Médio', 'O fenômeno do thrashing (trepidação) ocorre quando:', '["O SO passa a maior parte do tempo movimentando páginas entre RAM e disco devido à escassez de memória física, degradando o desempenho","O processador aumenta a frequência de clock","O disco rígido é substituído por SSD","Vários usuários acessam o mesmo arquivo simultaneamente"]'::jsonb, 0, 'Com pouca memória física, o SO faz swap excessivo de páginas, levando a CPU a esperar E/S quase o tempo todo. O desempenho cai drasticamente.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('so38', 'so', 'Difícil', 'Em sistemas operacionais, um deadlock caracteriza-se por:', '["Um erro de gravação no disco","Uma situação em que processos ficam bloqueados permanentemente à espera de recursos retidos por outros processos do ciclo","Um tipo de interrupção de hardware","Uma técnica de paginação"]'::jsonb, 1, 'Deadlock surge com condições como exclusão mútua, posse e espera, não preempção e espera circular. Diferente de starvation, o bloqueio é permanente no ciclo.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('rd35', 'redes', 'Fácil', 'Qual protocolo fornece automaticamente endereços IP e outras configurações de rede aos dispositivos?', '["DNS","HTTP","DHCP","FTP"]'::jsonb, 2, 'DHCP atribui IP, máscara, gateway e DNS dinamicamente. DNS resolve nomes, HTTP transfere páginas e FTP transfere arquivos.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('rd36', 'redes', 'Fácil', 'A principal função do DNS é:', '["Traduzir nomes de domínio em endereços IP","Atribuir endereços MAC aos dispositivos","Criptografar o tráfego da rede","Enviar e receber e-mails"]'::jsonb, 0, 'DNS (Domain Name System) resolve nomes como www.gov.br para endereços IP. Endereços MAC são atribuídos na fabricação e criptografia é função do TLS, por exemplo.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('rd37', 'redes', 'Médio', 'No modelo TCP/IP, os protocolos TCP e IP atuam, respectivamente, nas camadas:', '["Aplicação e transporte","Transporte e internet","Internet e transporte","Enlace e física"]'::jsonb, 1, 'TCP pertence à camada de transporte (portas, conexão, confiabilidade); IP pertence à camada de internet (endereçamento lógico e roteamento).')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('rd38', 'redes', 'Médio', 'Comparando TCP e UDP, assinale a afirmação correta.', '["Ambos são orientados a conexão e garantem a entrega","UDP é orientado a conexão e confiável; TCP não","TCP é orientado a conexão e confiável; UDP não é orientado a conexão e não garante entrega","TCP é usado em streaming por ter menor latência que UDP"]'::jsonb, 2, 'TCP usa handshake, confirmações e retransmissão (confiável). UDP não estabelece conexão e tem menor overhead/latência, sendo usado em streaming, VoIP e DNS.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('rd39', 'redes', 'Médio', 'Qual é a função típica de um switch de camada 2?', '["Roteiar pacotes entre redes distintas com base em endereços IP","Encaminhar quadros Ethernet com base em endereços MAC dentro de uma LAN","Converter sinais analógicos em digitais","Atribuir endereços IP automaticamente"]'::jsonb, 1, 'O switch L2 aprende MACs e encaminha quadros na mesma rede local. Roteamento por IP é função do roteador (camada 3); DHCP é serviço de servidor.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('rd40', 'redes', 'Difícil', 'Sobre a rede 192.168.1.0/24, é correto afirmar:', '["Possui 254 endereços utilizáveis para hosts, pois rede (.0) e broadcast (.255) são reservados","Possui 256 endereços utilizáveis, todos para hosts","Sua máscara de sub-rede é 255.255.0.0","Pertence à classe A de endereçamento"]'::jsonb, 0, '/24 corresponde a 255.255.255.0, com 2^8 = 256 endereços; 254 utilizáveis para hosts (excluem-se endereço de rede e broadcast). É classe C (privada).')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ae34', 'escritorio', 'Fácil', 'No Microsoft Word (ou LibreOffice Writer), qual recurso facilita a padronização de títulos e a geração automática de sumário?', '["Mala direta","Controle de alterações","Estilos e títulos (Títulos/Heading + Sumário automático)","Quebra de página"]'::jsonb, 2, 'Aplicar estilos de título permite gerar e atualizar o sumário automaticamente, mantendo a padronização. Mala direta cria documentos personalizados em massa.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ae35', 'escritorio', 'Médio', 'No Excel/Calc, qual função soma os valores de um intervalo que atendem a um critério?', '["SOMA (SUM)","SOMASE (SUMIF)","CONT.NÚM (COUNT)","MÉDIA (AVERAGE)"]'::jsonb, 1, 'SOMASE/SUMIF soma apenas as células que satisfazem o critério. Para vários critérios, usa-se SOMASES/SUMIFS.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ae36', 'escritorio', 'Médio', 'No Excel/Calc, a referência $A$1 é uma referência:', '["Relativa, que muda ao copiar a fórmula","Mista, que fixa apenas a coluna","Absoluta, que mantém coluna e linha ao copiar a fórmula","Externa, que aponta para outra pasta de trabalho"]'::jsonb, 2, 'O cifrão antes da coluna e da linha ($A$1) fixa ambas na cópia da fórmula. $A1 seria mista (fixa coluna) e A$1 também mista (fixa linha).')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ae37', 'escritorio', 'Médio', 'No PowerPoint/Impress, qual recurso permite definir layout, fontes e cores para serem aplicados de forma consistente a todos os slides?', '["Comentários","Transições","Slide Mestre (Slide Master)","Mala direta"]'::jsonb, 2, 'O Slide Mestre concentra os estilos e layouts que os slides herdam, garantindo padronização. Transições são efeitos entre slides.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ae38', 'escritorio', 'Médio', 'No Excel, o que faz a função PROCV (VLOOKUP)?', '["Soma valores de uma coluna","Procura um valor na primeira coluna de um intervalo e retorna um valor da mesma linha em outra coluna","Conta células vazias","Ordena a planilha automaticamente"]'::jsonb, 1, 'PROCV/VLOOKUP pesquisa um valor na primeira coluna do intervalo e retorna o dado da coluna especificada na mesma linha. Para busca em qualquer direção, há ÍNDICE+CORRESP/XLOOKUP.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ae39', 'escritorio', 'Fácil', 'Qual é o formato padrão de arquivo de planilha do LibreOffice Calc?', '[".docx",".ods",".pptx",".odt"]'::jsonb, 1, '.ods é o formato OpenDocument Spreadsheet. .odt é texto, .docx e .pptx são formatos do Microsoft Office.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('in33', 'internet', 'Fácil', 'O que caracteriza o HTTPS em relação ao HTTP?', '["É um protocolo exclusivo para e-mails","É um formato de imagem","É o HTTP com criptografia via TLS/SSL, protegendo os dados em trânsito","É um protocolo de rede sem fio"]'::jsonb, 2, 'HTTPS = HTTP sobre TLS/SSL, garantindo confidencialidade e integridade entre navegador e servidor. Não significa que o site seja confiável em conteúdo.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('in34', 'internet', 'Médio', 'No contexto da navegação web, o que são cookies?', '["Vírus que apagam arquivos do computador","Componentes físicos do computador","Pequenos dados armazenados pelo navegador a pedido do site, usados para sessão, preferências ou rastreamento","Um tipo de firewall"]'::jsonb, 2, 'Cookies são arquivos de texto/dados do site no navegador. Podem ser necessários (sessão) ou usados para rastreamento/publicidade, exigindo controle de privacidade.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('in35', 'internet', 'Fácil', 'Na URL https://www.gov.br/pi/pt-br/assuntos/noticias, qual parte corresponde ao domínio?', '["https","www.gov.br","/pi/pt-br/assuntos/noticias","noticias"]'::jsonb, 1, 'O domínio é www.gov.br. ''https'' é o esquema/protocolo e o restante é o caminho do recurso.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('in36', 'internet', 'Médio', 'Qual método HTTP envia dados no corpo da requisição, em vez de anexá-los à URL?', '["GET","HEAD","DELETE","POST"]'::jsonb, 3, 'POST envia dados no corpo (ex.: formulários), evitando exposição na URL. GET envia parâmetros na query string. Nenhum dos dois é cifrado por si só — isso depende do HTTPS.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('in37', 'internet', 'Médio', 'Ao receber um e-mail dizendo que sua senha expirou e pedindo para clicar em um link, a conduta mais segura é:', '["Clicar no link e digitar a senha imediatamente","Responder ao e-mail informando a senha","Não clicar no link e acessar o serviço diretamente pelo endereço oficial, conferindo o remetente","Encaminhar o e-mail para todos os contatos"]'::jsonb, 2, 'É um padrão de phishing. Acessar o site oficialmente e verificar o remetente evita a captura de credenciais. Nunca envie senha por e-mail.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('in38', 'internet', 'Fácil', 'Em um mecanismo de busca, qual operador é usado para procurar uma expressão exata?', '["-","OR","*","Aspas duplas (''expressão'')"]'::jsonb, 3, 'Aspas duplas delimitam a expressão exata. O sinal de menos exclui um termo, OR alterna termos e o asterisco costuma ser curinga.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('sg33', 'seguranca', 'Fácil', 'Phishing é um golpe que consiste em:', '["Aumentar a velocidade da rede","Enganar o usuário com mensagens ou sites falsos para obter dados sensíveis","Criptografar o disco rígido","Fazer backup dos dados"]'::jsonb, 1, 'Phishing simula comunicações legítimas (bancos, órgãos públicos) para capturar senhas e dados. Criptografia de disco não tem relação com o golpe.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('sg34', 'seguranca', 'Médio', 'A principal função de um firewall é:', '["Aumentar a largura de banda da internet","Armazenar senhas de forma segura","Filtrar o tráfego de rede conforme regras de segurança","Realizar backup automático em nuvem"]'::jsonb, 2, 'Firewall controla pacotes/conexões de entrada e saída com base em regras (portas, IPs, aplicações). Não elimina vírus nem substitui antivírus/backup.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('sg35', 'seguranca', 'Médio', 'Sobre VPN (Virtual Private Network), é correto afirmar:', '["Torna o computador imune a malwares","Substitui o antivírus e o firewall","Cria um túnel criptografado entre o dispositivo e a rede, protegendo os dados em trânsito","É um tipo de senha de acesso"]'::jsonb, 2, 'A VPN cifra o tráfego do dispositivo até o servidor VPN, protegendo dados em redes públicas. Não impede infecção por malware nem substitui outras camadas de segurança.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('sg36', 'seguranca', 'Médio', 'A regra de backup 3-2-1 recomenda:', '["3 cópias dos dados, em 2 mídias diferentes, com 1 cópia fora do local (offsite)","3 senhas, 2 usuários e 1 computador","3 antivírus, 2 firewalls e 1 VPN","3 backups por mês, 2 em nuvem e 1 local"]'::jsonb, 0, '3 cópias, em 2 tipos de mídia distintos, sendo 1 externa (offsite) reduz riscos de perda por falha, ataque ou desastre local.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('sg37', 'seguranca', 'Médio', 'Em um sistema, a forma adequada de armazenar senhas no banco de dados é:', '["Texto puro","Codificação Base64","Criptografia simétrica reversível simples","Hash forte com salt (ex.: bcrypt ou Argon2)"]'::jsonb, 3, 'Hash é irreversível e o salt dificulta ataques de tabela/rainbow. Base64 é codificação, não proteção; criptografia reversível permite recuperar a senha.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('sg38', 'seguranca', 'Difícil', 'Qual é a diferença entre autenticação e autorização?', '["São conceitos sinônimos","Autenticação verifica a identidade; autorização define o que o usuário autenticado pode acessar/fazer","Autorização verifica a identidade; autenticação define permissões","Ambas tratam apenas da criptografia dos dados em repouso"]'::jsonb, 1, 'Autenticação = ''quem é você'' (senha, token, biometria). Autorização = ''o que você pode fazer'' (permissões/papéis).')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('bd36', 'bd-prog', 'Fácil', 'Em um banco de dados relacional, a chave primária (PK) de uma tabela tem a função de:', '["Permitir valores nulos","Criar backup automático","Definir o índice de compressão","Identificar unicamente cada registro"]'::jsonb, 3, 'A PK identifica cada linha de forma única e não admite nulos. Garante integridade de entidade.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('bd37', 'bd-prog', 'Fácil', 'Qual comando SQL altera dados já existentes em uma tabela?', '["SELECT","CREATE","ALTER","UPDATE"]'::jsonb, 3, 'UPDATE modifica registros existentes (geralmente com WHERE). ALTER altera a estrutura da tabela; CREATE cria objetos; SELECT consulta.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('bd38', 'bd-prog', 'Médio', 'Em SQL, o INNER JOIN entre duas tabelas retorna:', '["Todos os registros da tabela da esquerda, com nulos quando não há correspondência","Todos os registros de ambas as tabelas sem condição","Apenas os registros que atendem à condição de junção nas duas tabelas","Somente as colunas da tabela da direita"]'::jsonb, 2, 'INNER JOIN retorna a interseção conforme a condição ON. LEFT JOIN mantém todos da esquerda; CROSS JOIN combina todos sem condição.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('bd39', 'bd-prog', 'Médio', 'Para que uma tabela esteja na Terceira Forma Normal (3FN), é necessário:', '["Que não exista chave primária","Que todos os campos sejam multivalorados","Que exista apenas uma tabela no banco","Que esteja na 2FN e não possua dependências transitivas de atributos não-chave em relação à chave"]'::jsonb, 3, '3FN = 2FN + eliminação de dependências transitivas (atributo não-chave dependendo de outro não-chave). Multivalorados remetem à 1FN.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('bd40', 'bd-prog', 'Médio', 'Nas propriedades ACID de transações, a Durabilidade (D) garante que:', '["As alterações confirmadas (commit) permanecem persistidas mesmo após falha ou reinício do SGBD","A transação nunca falha","As transações sejam executadas em paralelo sem bloqueios","Os dados são apagados após o commit"]'::jsonb, 0, 'Durabilidade = após o commit, os dados são persistentes (via logs/journal). Atomicidade = tudo ou nada; Consistência = regras respeitadas; Isolamento = transações concorrentes não interferem entre si.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('bd41', 'bd-prog', 'Difícil', 'Qual é o principal efeito da criação de um índice em uma coluna de tabela?', '["Garante automaticamente a unicidade da coluna","Elimina a necessidade de chave primária","Acelera consultas que filtram ou ordenam por essa coluna, com custo adicional de espaço e em operações de escrita","Reduz o tamanho físico da tabela"]'::jsonb, 2, 'Índices aceleram leituras (WHERE/ORDER BY/JOIN), mas consomem espaço e tornam INSERT/UPDATE/DELETE mais lentos. Unicidade só é automática em índice UNIQUE/constraint.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ia33', 'ia', 'Fácil', 'O aprendizado de máquina supervisionado caracteriza-se por:', '["Agrupar dados sem qualquer rótulo","Treinar com dados rotulados, em que as saídas esperadas são conhecidas","Usar apenas regras fixas programadas manualmente","Dispensar dados de treinamento"]'::jsonb, 1, 'No supervisionado há pares entrada-saída (rótulos) para o modelo aprender a mapear. O não supervisionado trabalha sem rótulos (ex.: agrupamento).')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ia34', 'ia', 'Médio', 'A tarefa de agrupar clientes semelhantes sem rótulos prévios é exemplo de:', '["Aprendizado supervisionado","Aprendizado não supervisionado (clustering)","Programação orientada a objetos","Compilação"]'::jsonb, 1, 'Clustering é aprendizado não supervisionado, pois descobre grupos pela similaridade sem respostas conhecidas.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ia35', 'ia', 'Médio', 'O overfitting (sobreajuste) ocorre quando o modelo:', '["Não consegue aprender nem os dados de treino","Tem desempenho perfeito em qualquer conjunto","Aprende demais os dados de treino, inclusive ruído, e generaliza mal para dados novos","É treinado sem dados"]'::jsonb, 2, 'Overfitting = baixo erro no treino e alto erro em validação/teste. Combate-se com mais dados, regularização, validação cruzada e modelos mais simples.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ia36', 'ia', 'Médio', 'Sobre modelos de linguagem de grande porte (LLMs), é correto afirmar que:', '["Suas respostas são sempre verdadeiras e dispensam verificação","Geram texto a partir de padrões aprendidos e podem produzir informações incorretas (alucinações)","Não utilizam dados de treinamento","Funcionam apenas com regras if/else"]'::jsonb, 1, 'LLMs produzem texto estatisticamente plausível, não uma base de fatos garantida; por isso podem ''alucinar'' e exigem checagem.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ia37', 'ia', 'Fácil', 'Em IA generativa, um prompt é:', '["O arquivo executável do modelo","Um tipo de placa de vídeo","O texto ou instrução fornecido ao modelo para orientar a resposta","O resultado do treinamento"]'::jsonb, 2, 'Prompt é a entrada/instrução do usuário (pergunta, contexto, formato desejado). A saída é a resposta gerada.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ia38', 'ia', 'Difícil', 'Em uma classificação binária com classes desbalanceadas (ex.: 95% negativos e 5% positivos), qual avaliação é mais adequada?', '["Apenas acurácia","Precisão, recall, F1-score e matriz de confusão","Tamanho do arquivo do modelo","Tempo de treinamento"]'::jsonb, 1, 'A acurácia pode ser alta apenas por sempre prever a classe majoritária. Precisão, recall, F1 e matriz de confusão mostram o desempenho na classe minoritária.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('sp35', 'suporte', 'Fácil', 'Na ITIL, qual é a diferença entre incidente e problema?', '["São sinônimos","Incidente é a interrupção ou degradação de um serviço; problema é a causa raiz de um ou mais incidentes","Problema é sempre mais simples que um incidente","Incidente é uma mudança planejada"]'::jsonb, 1, 'Incidente afeta o serviço agora e deve ser restaurado rapidamente; problema investiga a causa raiz para evitar recorrência.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('sp36', 'suporte', 'Médio', 'Em gestão de serviços de TI, o que é um SLA?', '["Um tipo de antivírus","Um protocolo de rede","Um acordo que define níveis de serviço acordados, como prazos e disponibilidade","Uma linguagem de programação"]'::jsonb, 2, 'SLA (Service Level Agreement) formaliza metas de atendimento (tempo de resposta/solução, disponibilidade) entre a TI e o cliente.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('sp37', 'suporte', 'Fácil', 'Qual é uma boa prática no registro de um chamado de suporte?', '["Fechar o chamado sem registrar a solução","Culpar o usuário no relatório","Omitir o status do atendimento","Registrar descrição do problema, ações realizadas e solução final"]'::jsonb, 3, 'O registro completo garante rastreabilidade, histórico para problemas recorrentes e continuidade do atendimento por outros níveis.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('sp38', 'suporte', 'Médio', 'A manutenção preventiva de computadores tem como objetivo:', '["Corrigir falhas somente depois que o equipamento quebra","Aumentar os custos de suporte","Formatar as máquinas mensalmente","Evitar falhas por meio de verificações, limpezas e atualizações periódicas"]'::jsonb, 3, 'Preventiva antecipa problemas (poeira, atualizações, disco, backups). Corretiva atua após a falha; preditiva monitora indicadores.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('sp39', 'suporte', 'Médio', 'Na gestão de incidentes, o escalonamento (escalation) consiste em:', '["Excluir o chamado do sistema","Encaminhar o atendimento a um nível mais especializado ou autorizado quando necessário","Transferir o problema para o usuário","Reiniciar o computador do cliente"]'::jsonb, 1, 'Escalonamento funcional leva o caso a especialistas; hierárquico envolve gestores/fornecedores. Serve para cumprir prazos e resolver casos complexos.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('sp40', 'suporte', 'Difícil', 'Sobre a documentação de suporte (tickets), é correto afirmar que:', '["Serve apenas para fins contábeis","Pode ser descartada assim que o usuário desliga o computador","Deve conter informações rastreáveis e status atualizado, permitindo acompanhamento e histórico","Não precisa identificar o usuário ou o equipamento"]'::jsonb, 2, 'Tickets rastreáveis (solicitante, ativo, histórico, status) permitem gestão, auditoria e base de conhecimento. São registros do serviço, não simples contabilidade.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl19', 'pt-leitura', 'Fácil', 'Realizar uma leitura crítica de um texto significa:', '["Aceitar integralmente o que o autor afirma","Memorizar o texto para repeti-lo","Questionar argumentos, identificar pressupostos e avaliar a consistência das informações","Ler apenas o título e o primeiro parágrafo"]'::jsonb, 2, 'Leitura crítica examina o que está dito, como está dito e o que se pretende com isso, avaliando argumentos e possíveis intenções.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl20', 'pt-leitura', 'Médio', 'Em ''O aluno que não entregou o trabalho ficou de recuperação'', a informação de que o aluno não entregou o trabalho é:', '["Explícita, pois está afirmada no texto","Uma inferência sem pista linguística","Contrária ao texto","Uma pressuposição não afirmada"]'::jsonb, 0, 'A oração ''que não entregou o trabalho'' está escrita no enunciado: é informação explícita. Não confunda com inferência (dedução a partir do dito).')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl21', 'pt-leitura', 'Médio', 'Leia: ''Depois de três horas de reunião, todos saíram sem uma decisão.'' O trecho permite inferir que:', '["A reunião terminou sem que se chegasse a uma decisão","A reunião foi cancelada","Todos decidiram rapidamente","A decisão foi unânime"]'::jsonb, 0, 'A expressão ''saíram sem uma decisão'' indica que o objetivo de decidir não foi alcançado, embora a reunião tenha ocorrido por três horas.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl22', 'pt-leitura', 'Médio', 'A pressuposição presente em ''Pedro parou de fumar'' é que:', '["Pedro nunca fumou","Pedro fumava anteriormente","Pedro vai começar a fumar","Pedro detesta cigarros"]'::jsonb, 1, 'O verbo ''parar de'' pressupõe que a ação era praticada antes. A pressuposição é uma informação tomada como verdadeira pelo enunciador.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl23', 'pt-leitura', 'Difícil', 'Em ''A empresa cresceu, mas demitiu funcionários'', o conectivo ''mas'' indica que o segundo fato:', '["Confirma o primeiro","Contraria a expectativa positiva criada pelo primeiro","É consequência lógica do primeiro","Indica a causa do primeiro"]'::jsonb, 1, '''Crescer'' cria expectativa de geração de empregos; ''demitiu'' quebra essa expectativa. ''Mas'' marca oposição/contraste argumentativo.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl24', 'pt-leitura', 'Médio', 'Para localizar uma informação específica em um texto longo, a estratégia mais adequada é:', '["Ler palavra por palavra desde o início sem objetivo","Ler apenas a última linha do texto","Leitura seletiva (skimming/scanning), usando palavras-chave e títulos","Ignorar subtítulos e negritos"]'::jsonb, 2, 'Skimming dá visão geral; scanning busca termos específicos. Títulos, negritos e palavras-chave orientam a localização rápida da informação.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptg19', 'pt-generos', 'Médio', 'Em relação à notícia, a reportagem costuma:', '["Ser mais curta e sem título","Aprofundar o tema com contextualização, dados e possíveis fontes variadas","Não apresentar fatos","Ser escrita apenas em versos"]'::jsonb, 1, 'A notícia é mais objetiva e breve; a reportagem amplia o tema com entrevistas, dados, antecedentes e consequências.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptg20', 'pt-generos', 'Médio', 'O requerimento é um gênero textual pertencente ao domínio:', '["Jornalístico","Publicitário","Literário","Administrativo/oficial"]'::jsonb, 3, 'Requerimento é um documento administrativo formal para solicitar algo a uma autoridade/instituição. Segue estrutura como identificação, exposição do pedido, data e assinatura.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptg21', 'pt-generos', 'Fácil', 'A finalidade predominante de uma receita culinária é:', '["Emocionar o leitor","Narrar uma história de ficção","Defender uma opinião","Instruir sobre o modo de preparo de um prato"]'::jsonb, 3, 'Receita é gênero instrucional: apresenta ingredientes e sequência de procedimentos (verbos no imperativo/infinitivo).')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptg22', 'pt-generos', 'Médio', 'A carta do leitor caracteriza-se por:', '["Ser escrita por um leitor a um veículo de comunicação, comentando ou opinando sobre conteúdo publicado","Ser uma obra literária extensa","Ser um documento exclusivamente jurídico","Nunca expressar opinião"]'::jsonb, 0, 'É gênero argumentativo do domínio jornalístico: o leitor manifesta concordância, discordância ou esclarecimento sobre matéria publicada.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptg23', 'pt-generos', 'Médio', 'O post de blog é um gênero digital que geralmente apresenta:', '["Linguagem técnica sem interação","Obrigatoriamente formato impresso","Estrutura fixa de requerimento","Título chamativo, texto de extensão variável e possibilidade de comentários"]'::jsonb, 3, 'Posts de blog são publicações digitais, muitas vezes com tom pessoal/informal, links, imagens e espaço para comentários.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptg24', 'pt-generos', 'Difícil', 'Assinale a associação correta entre gênero e finalidade.', '["Verbete de dicionário — definir/explicar o significado de um termo","Notícia — defender a opinião do autor","Crônica — instruir sobre montagem de móveis","Editorial — narrar uma lenda"]'::jsonb, 0, 'Verbete define termos. Notícia informa, editorial opina, crônica aborda fatos do cotidiano com estilo literário e manual instrui.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptc19', 'pt-coesao', 'Médio', 'Em ''O candidato estudou bastante. Assim, conseguiu a aprovação.'', o conectivo ''assim'' introduz:', '["Finalidade","Concessão","Alternância","Conclusão"]'::jsonb, 3, '''Assim'' equivale a ''portanto, por isso'': tira uma conclusão do que foi dito antes. Finalidade seria ''para que''; concessão, ''embora''.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptc20', 'pt-coesao', 'Médio', 'Assinale a alternativa em que o conectivo expressa CONDIÇÃO.', '["Porque choveu, a prova foi adiada.","Caso chova, a prova será adiada.","Embora chova, a prova ocorrerá.","Choveu, portanto a prova foi adiada."]'::jsonb, 1, '''Caso'' equivale a ''se'': introduz condição. ''Porque'' é causa, ''embora'' é concessão e ''portanto'' é conclusão.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptc21', 'pt-coesao', 'Médio', 'No período ''Trabalhou tanto que adoeceu'', a expressão ''tanto que'' indica:', '["Causa","Finalidade","Concessão","Consequência"]'::jsonb, 3, 'A oração ''que adoeceu'' é consequência da intensidade de trabalho (''tanto que''). Causa seria ''porque trabalhou''.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptc22', 'pt-coesao', 'Difícil', 'Em ''O governo anunciou medidas. Estas, porém, não agradaram à população.'', o pronome ''estas'' refere-se a:', '["À população","Ao governo","Às medidas anunciadas","Às consequências futuras"]'::jsonb, 2, '''Estas'' é anafórico e retoma ''medidas'' (termo mais próximo e compatível). ''Porém'' marca oposição entre o anúncio e a reação.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptc23', 'pt-coesao', 'Médio', 'Em ''Maria foi ao mercado; comprou frutas e legumes; voltou para casa.'', qual recurso de coesão atua nas orações seguintes?', '["Catáfora","Hipérbole","Metonímia","Elipse do sujeito ''Maria''"]'::jsonb, 3, 'O sujeito ''Maria'' fica subentendido nas orações seguintes (elipse), mantendo a continuidade sem repetição. Catáfora é a referência antecipada.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptc24', 'pt-coesao', 'Médio', 'Em ''Ainda que seja difícil, vale a pena tentar'', a locução ''ainda que'' estabelece relação de:', '["Concessão","Causa","Condição","Consequência"]'::jsonb, 0, '''Ainda que'' equivale a ''embora'': admite um obstáculo que não impede a conclusão principal. Condição seria ''desde que''/''se''.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptr19', 'pt-recursos', 'Médio', 'Em ''Li Machado de Assis no ensino médio'', a figura de linguagem é:', '["Hipérbole","Comparação","Metonímia (autor pela obra)","Antítese"]'::jsonb, 2, 'Usa-se o autor para indicar a obra. Na metáfora há comparação implícita; na hipérbole, exagero.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptr20', 'pt-recursos', 'Médio', 'Em ''Ele correu como um foguete'', ocorre:', '["Metáfora","Comparação (símile)","Metonímia","Personificação"]'::jsonb, 1, 'A presença do conectivo comparativo ''como'' caracteriza comparação. Sem ''como'' (''Ele é um foguete''), seria metáfora.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptr21', 'pt-recursos', 'Médio', 'A figura que suaviza uma expressão desagradável, como em ''ele passou desta para melhor'', é:', '["Ironia","Pleonasmo","Sinestesia","Eufemismo"]'::jsonb, 3, 'Eufemismo substitui termos duros/desagradáveis por expressões mais suaves (morreu → passou desta para melhor).')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptr22', 'pt-recursos', 'Médio', 'A construção ''subir para cima'' é exemplo de:', '["Antítese","Hipérbole","Onomatopeia","Pleonasmo vicioso (redundância)"]'::jsonb, 3, 'Há redundância desnecessária, pois ''subir'' já indica movimento para cima. Pleonasmo literário, por sua vez, pode ser intencional e expressivo.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptr23', 'pt-recursos', 'Médio', 'Dizer ''Que bela chuva!'' durante uma tempestade que alagou a cidade é exemplo de:', '["Eufemismo","Metonímia","Pleonasmo","Ironia"]'::jsonb, 3, 'A ironia expressa o contrário do que se diz literalmente, apoiada no contexto.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptr24', 'pt-recursos', 'Médio', 'Em ''A guerra e a paz dividem o mundo'', a figura que contrapõe ideias opostas é:', '["Pleonasmo","Metonímia","Eufemismo","Antítese"]'::jsonb, 3, 'Antítese contrapõe termos/ideias de sentidos opostos (''guerra'' x ''paz'').')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptv19', 'pt-variacao', 'Médio', 'A variação situacional (diafásica) manifesta-se quando o falante:', '["Altera o registro conforme a situação formal ou informal","Muda de região geográfica","Modifica a língua ao longo dos séculos","Pertence a diferentes grupos sociais"]'::jsonb, 0, 'Diafásica = estilo/registro conforme a situação (formal x informal). Diatópica é regional; diacrônica é histórica; diastrática é social.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptv20', 'pt-variacao', 'Fácil', 'Assinale a alternativa adequada a uma comunicação formal, como um ofício.', '["E aí, mano, beleza?","Valeu, falou!","Tô na correria, depois a gente vê.","Prezado senhor, solicito a gentileza de informar..."]'::jsonb, 3, 'Ofício exige norma padrão, tratamento respeitoso e clareza. Gírias e abreviações são inadequadas nesse contexto.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptv21', 'pt-variacao', 'Médio', 'Sobre norma-padrão e variedades linguísticas, é correto afirmar:', '["Somente a norma-padrão é correta","Todas as variedades são legítimas, mas a norma-padrão é exigida em determinados contextos formais","Quem fala variedades não padrão não consegue se comunicar","A linguagem informal deveria ser proibida"]'::jsonb, 1, 'Não há variedade ''sem regras''; todas cumprem função comunicativa. A norma-padrão é a variedade de prestígio exigida em situações formais.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptv22', 'pt-variacao', 'Médio', 'A variação diacrônica (histórica) é exemplificada por:', '["Sotaques de diferentes regiões","Gírias de grupos jovens","Uso de linguagem formal em um ofício","Palavras que mudaram de forma ou sentido com o tempo, como ''botica'' e ''farmácia''"]'::jsonb, 3, 'Diacronia = mudança ao longo do tempo. Sotaques regionais são diatópicos, gírias são diastráticas e o registro formal é diafásico.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptv23', 'pt-variacao', 'Difícil', 'Uma campanha que ridicularize o modo de falar de uma região comete:', '["Preconceito linguístico","Adequação diafásica","Mudança diacrônica","Variação regional legítima"]'::jsonb, 0, 'Tratar a variedade de uma região como inferior/engraçada é preconceito linguístico, pois hierarquiza variedades legítimas.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptv24', 'pt-variacao', 'Médio', 'O uso de gírias em letras de música e redes sociais evidencia que:', '["A língua portuguesa está se degradando","As gírias são erros que devem ser eliminados","A língua não possui norma padrão","A língua se adapta a contextos informais e a grupos sociais, o que é próprio da variação linguística"]'::jsonb, 3, 'Gírias são manifestação de variação (social/situacional) adequada a certos contextos. Não representam empobrecimento nem ausência de norma.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptw19', 'pt-reescrita', 'Médio', 'Assinale a alternativa com concordância verbal correta.', '["Faltou poucos minutos para o fim.","Faltaram poucos minutos para o fim.","Houveram falhas no sistema.","Fazem dois anos que ele saiu."]'::jsonb, 1, 'Em ''faltar'' com sentido de ''restar'', o verbo concorda com o sujeito ''poucos minutos'' → ''Faltaram''. ''Haver'' e ''fazer'' indicando existência/tempo são impessoais: ''Houve falhas'', ''Faz dois anos''.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptw20', 'pt-reescrita', 'Médio', 'Assinale a alternativa com emprego correto de ''por que / porque / porquê''.', '["Não sei porquê ele saiu.","Ele saiu porquê estava cansado.","Não sei por que ele saiu.","Ele saiu por que estava cansado."]'::jsonb, 2, '''Por que'' separado = preposição + pronome interrogativo (''Não sei por que ele saiu''). ''Porque'' junto = conjunção causal; ''porquê'' = substantivo (''o porquê''); ''por quê'' = fim da frase.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptw21', 'pt-reescrita', 'Difícil', 'Assinale a frase com emprego correto da crase.', '["Vou à Bahia amanhã.","Vou a Bahia amanhã.","Vou à Brasília amanhã.","Entreguei o livro à ele."]'::jsonb, 0, '''Bahia'' admite artigo (a Bahia), logo a + a = à. ''Brasília'' não admite artigo (''a Brasília''); antes de pronome pessoal (''a ele'') não há crase.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptw22', 'pt-reescrita', 'Médio', 'Assinale a alternativa com regência verbal correta conforme a norma padrão.', '["Assisti o filme ontem.","Assisti ao filme ontem.","Obedeceu o regulamento.","Preferiu mais estudar do que trabalhar."]'::jsonb, 1, '''Assistir'' no sentido de ver pede preposição ''a'' (assistir ao filme). ''Obedecer'' pede ''a'' (ao regulamento) e ''preferir'' pede ''a'' (preferir estudar a trabalhar), sem ''mais... do que''.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptw23', 'pt-reescrita', 'Fácil', 'Assinale a frase com concordância nominal correta.', '["Segue anexo as planilhas.","As planilhas segue anexa.","Anexo seguem as planilhas.","Seguem anexas as planilhas."]'::jsonb, 3, '''Anexo'' concorda com o substantivo (''anexas'' com ''planilhas'') e o verbo concorda com o sujeito ''as planilhas'' → ''Seguem anexas''.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptw24', 'pt-reescrita', 'Médio', 'Assinale a reescrita que preserva o sentido de ''Ele estudou muito, por isso foi aprovado''.', '["Ele estudou muito, embora tenha sido aprovado.","Ele foi aprovado, mas estudou muito.","Ele estudou muito, ou foi aprovado.","Ele foi aprovado porque estudou muito."]'::jsonb, 3, '''Por isso'' indica consequência/causa: estudar muito → ser aprovado. ''Porque'' mantém a relação causal. ''Embora'' e ''mas'' mudariam o sentido.')
 on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
 
 insert into public.flashcards (id, topic, front, back)
