@@ -15,6 +15,7 @@ const DEFAULT_STATE = {
   favorites: [],
   knownCards: [],
   quizHistory: [],
+  answerLog: [],
   theme: "light",
 };
 
@@ -57,10 +58,25 @@ export default function StudyApp() {
   }, [state, ready]);
 
   const answerQuestion = (id, choice) => {
-    setState((s) => ({
-      ...s,
-      answered: { ...s.answered, [id]: choice },
-    }));
+    setState((s) => {
+      const question = questions.find((q) => q.id === id);
+      const logEntry = question
+        ? {
+            date: new Date().toISOString(),
+            questionId: id,
+            topic: question.topic,
+            correct: choice === question.answer,
+          }
+        : null;
+      const answerLog = logEntry
+        ? [...(s.answerLog || []), logEntry].slice(-2000)
+        : s.answerLog || [];
+      return {
+        ...s,
+        answered: { ...s.answered, [id]: choice },
+        answerLog,
+      };
+    });
   };
 
   const resetQuestion = (id) => {

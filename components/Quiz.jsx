@@ -193,7 +193,15 @@ export default function Quiz({ onFinish, questions = QUESTIONS }) {
             <p className="text-lg font-bold">
               {result.correct} de {result.total} corretas
             </p>
-            <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">{message}</p>
+            <p className="mt-1.5 flex flex-wrap justify-center gap-2 text-xs font-semibold sm:justify-start">
+              <span className="rounded-full bg-emerald-50 px-2.5 py-1 text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-300">
+                {result.correct} acerto(s)
+              </span>
+              <span className="rounded-full bg-rose-50 px-2.5 py-1 text-rose-700 dark:bg-rose-500/10 dark:text-rose-300">
+                {result.total - result.correct} erro(s)
+              </span>
+            </p>
+            <p className="mt-1.5 text-sm text-slate-500 dark:text-slate-400">{message}</p>
           </div>
           <div className="flex flex-wrap gap-2 sm:ml-auto">
             <button

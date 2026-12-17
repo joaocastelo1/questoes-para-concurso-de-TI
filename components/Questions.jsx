@@ -54,6 +54,22 @@ export default function Questions({
     setOnlyFav(false);
   };
 
+  const answeredFiltered = filtered.filter(
+    (q) => state.answered[q.id] !== undefined
+  );
+  const correctFiltered = answeredFiltered.filter(
+    (q) => state.answered[q.id] === q.answer
+  ).length;
+  const wrongFiltered = answeredFiltered.length - correctFiltered;
+  const filteredAccuracy = answeredFiltered.length
+    ? Math.round((correctFiltered / answeredFiltered.length) * 100)
+    : 0;
+  const allDone = filtered.length > 0 && answeredFiltered.length === filtered.length;
+
+  const redoFiltered = () => {
+    answeredFiltered.forEach((q) => onReset(q.id));
+  };
+
   return (
     <div className="animate-fade-in">
       <div className="flex flex-wrap items-end justify-between gap-3">
@@ -122,6 +138,60 @@ export default function Questions({
           Limpar
         </button>
       </div>
+
+      {filtered.length > 0 && (
+        <div className="mt-4 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm">
+            <span className="font-semibold text-slate-700 dark:text-slate-200">
+              Seu progresso neste filtro
+            </span>
+            <span className="text-slate-500 dark:text-slate-400">
+              {answeredFiltered.length} de {filtered.length} respondida(s)
+            </span>
+            <span className="font-semibold text-emerald-600 dark:text-emerald-400">
+              {correctFiltered} acerto(s)
+            </span>
+            <span className="font-semibold text-rose-600 dark:text-rose-400">
+              {wrongFiltered} erro(s)
+            </span>
+            {answeredFiltered.length > 0 && (
+              <span className="text-slate-500 dark:text-slate-400">
+                {filteredAccuracy}% de aproveitamento
+              </span>
+            )}
+            {answeredFiltered.length > 0 && (
+              <button
+                type="button"
+                onClick={redoFiltered}
+                className="ml-auto rounded-lg border border-slate-200 px-3 py-1.5 text-xs font-semibold text-slate-600 transition hover:bg-slate-100 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800"
+              >
+                Refazer respondidas
+              </button>
+            )}
+          </div>
+          <div className="mt-3 h-2 w-full overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800">
+            <div
+              className="h-full rounded-full bg-gradient-to-r from-blue-500 to-violet-500 transition-all"
+              style={{
+                width: `${filtered.length ? (answeredFiltered.length / filtered.length) * 100 : 0}%`,
+              }}
+            />
+          </div>
+          {allDone && (
+            <div className="mt-3 rounded-xl border border-emerald-300 bg-emerald-50 p-3 text-sm dark:border-emerald-500/40 dark:bg-emerald-500/10">
+              <p className="font-bold text-emerald-800 dark:text-emerald-200">
+                Você concluiu estas questões!
+              </p>
+              <p className="mt-1 text-emerald-700 dark:text-emerald-300">
+                Foram {filtered.length} questões:{" "}
+                <strong>{correctFiltered} acerto(s)</strong> e{" "}
+                <strong>{wrongFiltered} erro(s)</strong> — aproveitamento de{" "}
+                {filteredAccuracy}%.
+              </p>
+            </div>
+          )}
+        </div>
+      )}
 
       {filtered.length === 0 ? (
         <div className="mt-8 rounded-2xl border border-dashed border-slate-300 p-10 text-center dark:border-slate-700">

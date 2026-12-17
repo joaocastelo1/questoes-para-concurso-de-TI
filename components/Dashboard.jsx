@@ -22,6 +22,36 @@ function formatDate(value) {
   }
 }
 
+function dayKey(date) {
+  const y = date.getFullYear();
+  const m = String(date.getMonth() + 1).padStart(2, "0");
+  const d = String(date.getDate()).padStart(2, "0");
+  return `${y}-${m}-${d}`;
+}
+
+const LEVELS = {
+  strong: {
+    label: "Ponto forte",
+    badge: "bg-emerald-50 text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-300",
+    bar: "from-emerald-500 to-teal-500",
+  },
+  developing: {
+    label: "Em desenvolvimento",
+    badge: "bg-amber-50 text-amber-700 dark:bg-amber-500/10 dark:text-amber-300",
+    bar: "from-amber-500 to-orange-500",
+  },
+  weak: {
+    label: "Ponto fraco",
+    badge: "bg-rose-50 text-rose-700 dark:bg-rose-500/10 dark:text-rose-300",
+    bar: "from-rose-500 to-red-500",
+  },
+  none: {
+    label: "Não iniciado",
+    badge: "bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300",
+    bar: "from-blue-500 to-violet-500",
+  },
+};
+
 export default function Dashboard({
   state,
   onOpenTopic,
@@ -62,6 +92,53 @@ export default function Dashboard({
     : 0;
   const quizQuestions = quizzes.reduce((acc, h) => acc + h.total, 0);
   const quizCorrect = quizzes.reduce((acc, h) => acc + h.correct, 0);
+
+  const answerLog = Array.isArray(state.answerLog) ? state.answerLog : [];
+  const logTotal = answerLog.length;
+  const logCorrect = answerLog.filter((e) => e.correct).length;
+  const logWrong = logTotal - logCorrect;
+  const logAccuracy = logTotal ? Math.round((logCorrect / logTotal) * 100) : 0;
+
+  const now = new Date();
+  const evolutionDays = [];
+  for (let i = 6; i >= 0; i--) {
+    const d = new Date(now.getFullYear(), now.getMonth(), now.getDate() - i);
+    const key = dayKey(d);
+    const dayEntries = answerLog.filter((e) => dayKey(new Date(e.date)) === key);
+    const dayCorrect = dayEntries.filter((e) => e.correct).length;
+    evolutionDays.push({
+      key,
+      label: d.toLocaleDateString("pt-BR", { day: "2-digit", month: "2-digit" }),
+      total: dayEntries.length,
+      correct: dayCorrect,
+    });
+  }
+  const maxDayTotal = Math.max(1, ...evolutionDays.map((d) => d.total));
+
+  const topicStats = TOPICS.map((topic) => {
+    const topicQuestions = questions.filter((q) => q.topic === topic.id);
+    const total = topicQuestions.length;
+    const doneList = topicQuestions.filter((q) => state.answered[q.id] !== undefined);
+    const done = doneList.length;
+    const correct = doneList.filter((q) => state.answered[q.id] === q.answer).length;
+    const wrong = done - correct;
+    const acc = done ? Math.round((correct / done) * 100) : 0;
+    const progress = total ? Math.round((done / total) * 100) : 0;
+    let level = "none";
+    if (done > 0) {
+      if (acc >= 70) level = "strong";
+      else if (acc >= 50) level = "developing";
+      else level = "weak";
+    }
+    return { ...topic, total, done, correct, wrong, acc, progress, level };
+  });
+
+  const strengths = topicStats
+    .filter((t) => t.level === "strong")
+    .sort((a, b) => b.acc - a.acc || b.done - a.done);
+  const weaknesses = topicStats
+    .filter((t) => t.level === "weak")
+    .sort((a, b) => a.acc - b.acc || b.done - a.done);
 
   const stats = [
     {
@@ -294,6 +371,146 @@ export default function Dashboard({
       </section>
 
       <section className="mt-10">
+        <h2 className="text-xl font-bold sm:text-2xl">Monitoramento do desenvolvimento</h2>
+        <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
+          Acompanhe sua evolução ao longo dos dias e descubra onde focar os estudos.
+        </p>
+
+        <div className="mt-4 grid gap-4 lg:grid-cols-3">
+          <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900 lg:col-span-2">
+            <div className="flex flex-wrap items-start justify-between gap-2">
+              <div>
+                <h3 className="text-sm font-bold text-slate-800 dark:text-slate-100">
+                  Evolução nos últimos 7 dias
+                </h3>
+                <p className="text-xs text-slate-500 dark:text-slate-400">
+                  Cada barra mostra acertos (verde) e erros (vermelho) por dia.
+                </p>
+              </div>
+              <div className="flex flex-wrap gap-2 text-[11px] font-semibold">
+                <span className="rounded-full bg-emerald-50 px-2.5 py-1 text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-300">
+                  {logCorrect} acerto(s)
+                </span>
+                <span className="rounded-full bg-rose-50 px-2.5 py-1 text-rose-700 dark:bg-rose-500/10 dark:text-rose-300">
+                  {logWrong} erro(s)
+                </span>
+                <span className="rounded-full bg-slate-100 px-2.5 py-1 text-slate-600 dark:bg-slate-800 dark:text-slate-300">
+                  {logTotal ? `${logAccuracy}% de aproveitamento` : "sem registros"}
+                </span>
+              </div>
+            </div>
+
+            <div className="mt-5 flex h-40 items-end gap-2">
+              {evolutionDays.map((day) => {
+                const height = day.total
+                  ? Math.max((day.total / maxDayTotal) * 100, 8)
+                  : 4;
+                const correctPct = day.total
+                  ? (day.correct / day.total) * 100
+                  : 0;
+                return (
+                  <div
+                    key={day.key}
+                    className="flex h-full flex-1 flex-col items-center justify-end gap-1.5"
+                    title={`${day.total} resposta(s), ${day.correct} acerto(s)`}
+                  >
+                    <span className="text-[10px] font-semibold text-slate-400 dark:text-slate-500">
+                      {day.total || ""}
+                    </span>
+                    <div className="flex h-28 w-full items-end">
+                      <div
+                        className="relative w-full overflow-hidden rounded-t-lg bg-slate-100 dark:bg-slate-800"
+                        style={{ height: `${height}%` }}
+                      >
+                        {day.total > 0 && (
+                          <>
+                            <div
+                              className="absolute inset-x-0 bottom-0 bg-rose-400"
+                              style={{ height: `${100 - correctPct}%` }}
+                            />
+                            <div
+                              className="absolute inset-x-0 bottom-0 bg-emerald-500"
+                              style={{ height: `${correctPct}%` }}
+                            />
+                          </>
+                        )}
+                      </div>
+                    </div>
+                    <span className="text-[10px] font-medium text-slate-500 dark:text-slate-400">
+                      {day.label}
+                    </span>
+                  </div>
+                );
+              })}
+            </div>
+
+            {logTotal === 0 && (
+              <p className="mt-3 text-xs text-slate-400 dark:text-slate-500">
+                Responda questões na aba Questões para começar a registrar sua evolução.
+              </p>
+            )}
+          </div>
+
+          <div className="grid gap-4">
+            <div className="rounded-2xl border border-emerald-200 bg-emerald-50/50 p-4 dark:border-emerald-500/30 dark:bg-emerald-500/5">
+              <h3 className="text-sm font-bold text-emerald-800 dark:text-emerald-200">
+                Pontos fortes
+              </h3>
+              {strengths.length === 0 ? (
+                <p className="mt-2 text-xs text-emerald-700/70 dark:text-emerald-300/70">
+                  Ainda sem pontos fortes: acerte 70% ou mais em uma disciplina para aparecer aqui.
+                </p>
+              ) : (
+                <ul className="mt-2 space-y-2">
+                  {strengths.slice(0, 4).map((t) => (
+                    <li key={t.id} className="flex items-center gap-2 text-sm">
+                      <span className="flex-1 truncate font-medium text-slate-700 dark:text-slate-200">
+                        {t.name}
+                      </span>
+                      <span className="rounded-full bg-emerald-100 px-2 py-0.5 text-[11px] font-bold text-emerald-700 dark:bg-emerald-500/15 dark:text-emerald-300">
+                        {t.acc}%
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
+
+            <div className="rounded-2xl border border-rose-200 bg-rose-50/50 p-4 dark:border-rose-500/30 dark:bg-rose-500/5">
+              <h3 className="text-sm font-bold text-rose-800 dark:text-rose-200">
+                Pontos fracos
+              </h3>
+              {weaknesses.length === 0 ? (
+                <p className="mt-2 text-xs text-rose-700/70 dark:text-rose-300/70">
+                  Nenhum ponto fraco registrado até agora. Continue treinando!
+                </p>
+              ) : (
+                <ul className="mt-2 space-y-2">
+                  {weaknesses.slice(0, 4).map((t) => (
+                    <li key={t.id} className="flex items-center gap-2 text-sm">
+                      <span className="flex-1 truncate font-medium text-slate-700 dark:text-slate-200">
+                        {t.name}
+                      </span>
+                      <span className="rounded-full bg-rose-100 px-2 py-0.5 text-[11px] font-bold text-rose-700 dark:bg-rose-500/15 dark:text-rose-300">
+                        {t.acc}%
+                      </span>
+                      <button
+                        type="button"
+                        onClick={() => onOpenTopic(t.id)}
+                        className="rounded-lg bg-rose-600 px-2 py-1 text-[11px] font-semibold text-white transition hover:bg-rose-700"
+                      >
+                        Treinar
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="mt-10">
         <div className="flex items-end justify-between gap-3">
           <div>
             <h2 className="text-xl font-bold sm:text-2xl">Trilhas por disciplina</h2>
@@ -311,18 +528,8 @@ export default function Dashboard({
         </div>
 
         <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {TOPICS.map((topic) => {
-            const topicQuestions = questions.filter((q) => q.topic === topic.id);
-            const total = topicQuestions.length;
-            const done = topicQuestions.filter(
-              (q) => state.answered[q.id] !== undefined
-            ).length;
-            const correct = topicQuestions.filter(
-              (q) => state.answered[q.id] === q.answer
-            ).length;
-            const pct = total ? Math.round((done / total) * 100) : 0;
-            const acc = done ? Math.round((correct / done) * 100) : 0;
-
+          {topicStats.map((topic) => {
+            const levelInfo = LEVELS[topic.level];
             return (
               <button
                 key={topic.id}
@@ -337,28 +544,32 @@ export default function Dashboard({
                   >
                     {topic.abbr}
                   </span>
-                  <span className="font-semibold leading-snug group-hover:text-blue-700 dark:group-hover:text-blue-300">
+                  <span className="flex-1 font-semibold leading-snug group-hover:text-blue-700 dark:group-hover:text-blue-300">
                     {topic.name}
                   </span>
                 </div>
 
-                <div className="mt-4 flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
-                  <span>{total} questões</span>
+                <div className="mt-4 flex items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400">
+                  <span>{topic.total} questões</span>
                   <span>
-                    {done} resolvida{done === 1 ? "" : "s"} · {pct}%
+                    {topic.done} resolvida{topic.done === 1 ? "" : "s"} · {topic.progress}%
                   </span>
                 </div>
 
                 <div className="mt-1.5 h-1.5 w-full overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800">
                   <div
-                    className="h-full rounded-full bg-gradient-to-r from-blue-500 to-violet-500 transition-all"
-                    style={{ width: `${pct}%` }}
+                    className={`h-full rounded-full bg-gradient-to-r ${levelInfo.bar} transition-all`}
+                    style={{ width: `${topic.progress}%` }}
                   />
                 </div>
 
-                <div className="mt-2 flex items-center justify-between text-[11px] text-slate-400 dark:text-slate-500">
-                  <span>{correct} acerto(s)</span>
-                  <span>{done ? `${acc}% de acerto` : "não iniciado"}</span>
+                <div className="mt-2.5 flex flex-wrap items-center justify-between gap-2 text-[11px]">
+                  <span className="text-slate-500 dark:text-slate-400">
+                    {topic.done ? `${topic.acc}% de acerto · ${topic.correct} acerto(s) / ${topic.wrong} erro(s)` : "não iniciado"}
+                  </span>
+                  <span className={`rounded-full px-2 py-0.5 font-semibold ${levelInfo.badge}`}>
+                    {levelInfo.label}
+                  </span>
                 </div>
               </button>
             );
@@ -380,8 +591,8 @@ export default function Dashboard({
               Resetar progresso
             </h2>
             <p className="mt-1 text-sm text-rose-700/80 dark:text-rose-300/80">
-              Apaga questões respondidas, favoritas, flashcards dominados e o histórico de
-              simulados. O tema claro/escuro é mantido.
+              Apaga questões respondidas, favoritas, flashcards dominados, histórico de
+              simulados e o monitoramento de evolução. O tema claro/escuro é mantido.
             </p>
           </div>
           <button
