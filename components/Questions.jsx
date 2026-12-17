@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { TOPICS, QUESTIONS } from "@/lib/data";
+import { getSubtopic, getSubtopicsForTopic } from "@/lib/subtopics";
 
 const LETTERS = ["A", "B", "C", "D"];
 
@@ -29,12 +30,29 @@ export default function Questions({
   const [difficulty, setDifficulty] = useState("all");
   const [search, setSearch] = useState("");
   const [onlyFav, setOnlyFav] = useState(false);
+  const [subtopic, setSubtopic] = useState("all");
+
+  const subtopicOptions = getSubtopicsForTopic(topic);
+  const escritorioQuestions = useMemo(
+    () => questions.filter((q) => q.topic === "escritorio"),
+    [questions]
+  );
+  const subtopicCounts = useMemo(() => {
+    const counts = {};
+    for (const s of subtopicOptions) {
+      counts[s] = escritorioQuestions.filter((q) => getSubtopic(q) === s).length;
+    }
+    return counts;
+  }, [escritorioQuestions, subtopicOptions]);
 
   const filtered = useMemo(() => {
     const term = search.trim().toLowerCase();
 
     return questions.filter((q) => {
       if (topic !== "all" && q.topic !== topic) return false;
+      if (topic === "escritorio" && subtopic !== "all" && getSubtopic(q) !== subtopic) {
+        return false;
+      }
       if (difficulty !== "all" && q.difficulty !== difficulty) return false;
       if (onlyFav && !state.favorites.includes(q.id)) return false;
       if (term) {
@@ -45,13 +63,14 @@ export default function Questions({
       }
       return true;
     });
-  }, [topic, difficulty, onlyFav, search, state.favorites, questions]);
+  }, [topic, subtopic, difficulty, onlyFav, search, state.favorites, questions]);
 
   const resetFilters = () => {
     onTopicChange("all");
     setDifficulty("all");
     setSearch("");
     setOnlyFav(false);
+    setSubtopic("all");
   };
 
   const answeredFiltered = filtered.filter(
@@ -87,7 +106,10 @@ export default function Questions({
       <div className="mt-5 flex flex-col gap-3 rounded-2xl border border-slate-200 bg-white p-3 shadow-sm dark:border-slate-800 dark:bg-slate-900 sm:flex-row sm:flex-wrap sm:items-center">
         <select
           value={topic}
-          onChange={(e) => onTopicChange(e.target.value)}
+          onChange={(e) => {
+            onTopicChange(e.target.value);
+            setSubtopic("all");
+          }}
           className={selectClass}
           aria-label="Filtrar por disciplina"
         >
@@ -138,6 +160,41 @@ export default function Questions({
           Limpar
         </button>
       </div>
+
+      {subtopicOptions.length > 0 && (
+        <div className="mt-3 rounded-2xl border border-slate-200 bg-white p-3 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="mr-1 text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">
+              Assunto
+            </span>
+            <button
+              type="button"
+              onClick={() => setSubtopic("all")}
+              className={`rounded-full border px-3 py-1.5 text-xs font-semibold transition ${
+                subtopic === "all"
+                  ? "border-blue-600 bg-blue-600 text-white"
+                  : "border-slate-200 text-slate-600 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800"
+              }`}
+            >
+              Todos ({escritorioQuestions.length})
+            </button>
+            {subtopicOptions.map((s) => (
+              <button
+                key={s}
+                type="button"
+                onClick={() => setSubtopic(s)}
+                className={`rounded-full border px-3 py-1.5 text-xs font-semibold transition ${
+                  subtopic === s
+                    ? "border-blue-600 bg-blue-600 text-white"
+                    : "border-slate-200 text-slate-600 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800"
+                }`}
+              >
+                {s} ({subtopicCounts[s] || 0})
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
 
       {filtered.length > 0 && (
         <div className="mt-4 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900">
@@ -206,6 +263,7 @@ export default function Questions({
         <div className="mt-5 space-y-4">
           {filtered.map((q, idx) => {
             const topicInfo = TOPICS.find((t) => t.id === q.topic);
+            const questionSubtopic = getSubtopic(q);
             const answered = state.answered[q.id];
             const isAnswered = answered !== undefined;
             const isCorrect = answered === q.answer;
@@ -230,6 +288,11 @@ export default function Questions({
                   >
                     {q.difficulty}
                   </span>
+                  {questionSubtopic && (
+                    <span className="rounded-full bg-slate-100 px-2.5 py-1 text-[11px] font-semibold text-slate-600 dark:bg-slate-800 dark:text-slate-300">
+                      {questionSubtopic}
+                    </span>
+                  )}
 
                   <button
                     type="button"

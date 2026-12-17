@@ -5,7 +5,7 @@ Plataforma de estudos para o **Concurso Unificado do Piauí (COPESE/UFPI)** — 
 ## Funcionalidades
 
 - **Painel** com progresso por disciplina, monitoramento de evolução, pontos fortes/fracos e assuntos ordenados por probabilidade de cair na prova
-- **Questões comentadas** com filtros por disciplina, dificuldade, busca e favoritas
+- **Questões comentadas** com filtros por disciplina, dificuldade, busca e favoritas (Aplicativos de Escritório divididos por assunto: Excel/Calc, Word/Writer, PowerPoint/Impress e Office/Geral)
 - **Língua Portuguesa** organizada pelos tópicos do edital (leitura, gêneros, coesão, recursos linguísticos, variação e reescrita)
 - **Quiz** com questões embaralhadas e correção comentada
 - **Flashcards** com modo de revisão e marcação de domínio

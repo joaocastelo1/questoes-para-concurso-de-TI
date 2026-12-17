@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { TOPICS, QUESTIONS } from "@/lib/data";
+import { getSubtopic, getSubtopicsForTopic } from "@/lib/subtopics";
 
 const LETTERS = ["A", "B", "C", "D"];
 
@@ -20,6 +21,7 @@ function shuffle(array) {
 export default function Quiz({ onFinish, questions = QUESTIONS }) {
   const [phase, setPhase] = useState("setup");
   const [topic, setTopic] = useState("all");
+  const [subtopic, setSubtopic] = useState("all");
   const [difficulty, setDifficulty] = useState("all");
   const [count, setCount] = useState("10");
   const [list, setList] = useState([]);
@@ -28,14 +30,17 @@ export default function Quiz({ onFinish, questions = QUESTIONS }) {
   const [answers, setAnswers] = useState([]);
   const [result, setResult] = useState(null);
 
+  const subtopicOptions = getSubtopicsForTopic(topic);
+
   const pool = useMemo(
     () =>
       questions.filter(
         (q) =>
           (topic === "all" || q.topic === topic) &&
+          (topic !== "escritorio" || subtopic === "all" || getSubtopic(q) === subtopic) &&
           (difficulty === "all" || q.difficulty === difficulty)
       ),
-    [topic, difficulty, questions]
+    [topic, subtopic, difficulty, questions]
   );
 
   const begin = (questions) => {
@@ -101,7 +106,14 @@ export default function Quiz({ onFinish, questions = QUESTIONS }) {
               <label className="mb-1.5 block text-sm font-medium text-slate-600 dark:text-slate-300">
                 Disciplina
               </label>
-              <select value={topic} onChange={(e) => setTopic(e.target.value)} className={selectClass}>
+              <select
+                value={topic}
+                onChange={(e) => {
+                  setTopic(e.target.value);
+                  setSubtopic("all");
+                }}
+                className={selectClass}
+              >
                 <option value="all">Todas as disciplinas</option>
                 {TOPICS.map((t) => (
                   <option key={t.id} value={t.id}>
@@ -110,6 +122,26 @@ export default function Quiz({ onFinish, questions = QUESTIONS }) {
                 ))}
               </select>
             </div>
+
+            {subtopicOptions.length > 0 && (
+              <div>
+                <label className="mb-1.5 block text-sm font-medium text-slate-600 dark:text-slate-300">
+                  Assunto (Pacote Office / LibreOffice)
+                </label>
+                <select
+                  value={subtopic}
+                  onChange={(e) => setSubtopic(e.target.value)}
+                  className={selectClass}
+                >
+                  <option value="all">Todos os assuntos</option>
+                  {subtopicOptions.map((s) => (
+                    <option key={s} value={s}>
+                      {s}
+                    </option>
+                  ))}
+                </select>
+              </div>
+            )}
 
             <div>
               <label className="mb-1.5 block text-sm font-medium text-slate-600 dark:text-slate-300">
@@ -301,6 +333,11 @@ export default function Quiz({ onFinish, questions = QUESTIONS }) {
           <span className="rounded-full bg-slate-100 px-2.5 py-1 text-[11px] font-semibold text-slate-600 dark:bg-slate-800 dark:text-slate-300">
             {q.difficulty}
           </span>
+          {getSubtopic(q) && (
+            <span className="rounded-full bg-slate-100 px-2.5 py-1 text-[11px] font-semibold text-slate-600 dark:bg-slate-800 dark:text-slate-300">
+              {getSubtopic(q)}
+            </span>
+          )}
         </div>
 
         <p className="mt-4 text-base font-semibold leading-relaxed">{q.question}</p>
