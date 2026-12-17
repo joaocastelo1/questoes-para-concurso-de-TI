@@ -52,6 +52,12 @@ const LEVELS = {
   },
 };
 
+const PROB_STYLE = {
+  "Muito alta": "bg-rose-50 text-rose-700 dark:bg-rose-500/10 dark:text-rose-300",
+  Alta: "bg-amber-50 text-amber-700 dark:bg-amber-500/10 dark:text-amber-300",
+  Média: "bg-blue-50 text-blue-700 dark:bg-blue-500/10 dark:text-blue-300",
+};
+
 export default function Dashboard({
   state,
   onOpenTopic,
@@ -511,11 +517,61 @@ export default function Dashboard({
       </section>
 
       <section className="mt-10">
+        <h2 className="text-xl font-bold sm:text-2xl">
+          Assuntos por probabilidade de cair na prova
+        </h2>
+        <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
+          Ordem estimada com base no padrão de incidência da banca COPESE/UFPI para
+          Técnico de Informática. Estude de cima para baixo e clique para treinar.
+        </p>
+
+        <ol className="mt-4 space-y-2">
+          {TOPICS.map((topic) => (
+            <li key={topic.id}>
+              <button
+                type="button"
+                onClick={() => onOpenTopic(topic.id)}
+                className="flex w-full flex-wrap items-center gap-3 rounded-2xl border border-slate-200 bg-white p-3.5 text-left shadow-sm transition hover:-translate-y-0.5 hover:border-blue-300 hover:shadow-md dark:border-slate-800 dark:bg-slate-900 dark:hover:border-blue-700"
+              >
+                <span className="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-slate-100 text-xs font-black text-slate-600 dark:bg-slate-800 dark:text-slate-300">
+                  {topic.priority}º
+                </span>
+                <span
+                  className="grid h-9 w-9 shrink-0 place-items-center rounded-xl text-[11px] font-bold text-white"
+                  style={{ backgroundColor: topic.color }}
+                >
+                  {topic.abbr}
+                </span>
+                <span className="min-w-0 flex-1">
+                  <span className="block font-semibold text-slate-800 dark:text-slate-100">
+                    {topic.name}
+                  </span>
+                  <span className="mt-0.5 block text-xs leading-relaxed text-slate-500 dark:text-slate-400">
+                    {topic.note}
+                  </span>
+                </span>
+                <span
+                  className={`shrink-0 rounded-full px-2.5 py-1 text-[11px] font-semibold ${PROB_STYLE[topic.probability] || ""}`}
+                >
+                  {topic.probability}
+                </span>
+              </button>
+            </li>
+          ))}
+        </ol>
+
+        <p className="mt-3 text-xs text-slate-400 dark:text-slate-500">
+          Estimativa pedagógica baseada no edital e no histórico da banca; confirme os pesos
+          e o conteúdo programático no edital oficial.
+        </p>
+      </section>
+
+      <section className="mt-10">
         <div className="flex items-end justify-between gap-3">
           <div>
             <h2 className="text-xl font-bold sm:text-2xl">Trilhas por disciplina</h2>
             <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
-              Conteúdo conforme o edital. Clique para filtrar as questões.
+              Conteúdo conforme o edital, na ordem de probabilidade. Clique para filtrar as questões.
             </p>
           </div>
           <button
@@ -547,9 +603,20 @@ export default function Dashboard({
                   <span className="flex-1 font-semibold leading-snug group-hover:text-blue-700 dark:group-hover:text-blue-300">
                     {topic.name}
                   </span>
+                  <span className="rounded-lg bg-slate-100 px-2 py-1 text-[11px] font-bold text-slate-600 dark:bg-slate-800 dark:text-slate-300">
+                    {topic.priority}º
+                  </span>
                 </div>
 
-                <div className="mt-4 flex items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400">
+                <div className="mt-2.5">
+                  <span
+                    className={`rounded-full px-2 py-0.5 text-[11px] font-semibold ${PROB_STYLE[topic.probability] || ""}`}
+                  >
+                    Probabilidade {topic.probability.toLowerCase()}
+                  </span>
+                </div>
+
+                <div className="mt-3 flex items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400">
                   <span>{topic.total} questões</span>
                   <span>
                     {topic.done} resolvida{topic.done === 1 ? "" : "s"} · {topic.progress}%

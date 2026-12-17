@@ -105,7 +105,7 @@ export default function Quiz({ onFinish, questions = QUESTIONS }) {
                 <option value="all">Todas as disciplinas</option>
                 {TOPICS.map((t) => (
                   <option key={t.id} value={t.id}>
-                    {t.name}
+                    {t.priority}º · {t.name}
                   </option>
                 ))}
               </select>
