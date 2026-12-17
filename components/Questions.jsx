@@ -33,24 +33,24 @@ export default function Questions({
   const [subtopic, setSubtopic] = useState("all");
 
   const subtopicOptions = getSubtopicsForTopic(topic);
-  const escritorioQuestions = useMemo(
-    () => questions.filter((q) => q.topic === "escritorio"),
-    [questions]
+  const topicQuestions = useMemo(
+    () => questions.filter((q) => q.topic === topic),
+    [questions, topic]
   );
   const subtopicCounts = useMemo(() => {
     const counts = {};
     for (const s of subtopicOptions) {
-      counts[s] = escritorioQuestions.filter((q) => getSubtopic(q) === s).length;
+      counts[s] = topicQuestions.filter((q) => getSubtopic(q) === s).length;
     }
     return counts;
-  }, [escritorioQuestions, subtopicOptions]);
+  }, [topicQuestions, subtopicOptions]);
 
   const filtered = useMemo(() => {
     const term = search.trim().toLowerCase();
 
     return questions.filter((q) => {
       if (topic !== "all" && q.topic !== topic) return false;
-      if (topic === "escritorio" && subtopic !== "all" && getSubtopic(q) !== subtopic) {
+      if (subtopic !== "all" && getSubtopic(q) !== subtopic) {
         return false;
       }
       if (difficulty !== "all" && q.difficulty !== difficulty) return false;
@@ -176,7 +176,7 @@ export default function Questions({
                   : "border-slate-200 text-slate-600 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800"
               }`}
             >
-              Todos ({escritorioQuestions.length})
+              Todos ({topicQuestions.length})
             </button>
             {subtopicOptions.map((s) => (
               <button

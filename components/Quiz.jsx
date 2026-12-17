@@ -37,7 +37,7 @@ export default function Quiz({ onFinish, questions = QUESTIONS }) {
       questions.filter(
         (q) =>
           (topic === "all" || q.topic === topic) &&
-          (topic !== "escritorio" || subtopic === "all" || getSubtopic(q) === subtopic) &&
+          (subtopic === "all" || getSubtopic(q) === subtopic) &&
           (difficulty === "all" || q.difficulty === difficulty)
       ),
     [topic, subtopic, difficulty, questions]
@@ -126,7 +126,7 @@ export default function Quiz({ onFinish, questions = QUESTIONS }) {
             {subtopicOptions.length > 0 && (
               <div>
                 <label className="mb-1.5 block text-sm font-medium text-slate-600 dark:text-slate-300">
-                  Assunto (Pacote Office / LibreOffice)
+                  Assunto
                 </label>
                 <select
                   value={subtopic}
