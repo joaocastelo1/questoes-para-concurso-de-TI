@@ -1,5 +1,5 @@
 -- Gerado automaticamente por scripts/generate-seed.mjs
--- 189 questões e 185 flashcards
+-- 225 questões e 221 flashcards
 
 begin;
 
@@ -759,6 +759,150 @@ insert into public.questions (id, topic, difficulty, question, options, answer, 
 values ('sp22', 'suporte', 'Fácil', 'Qual é uma boa prática no atendimento de suporte ao usuário?', '["Registrar o chamado no sistema de tickets, coletando informações e registrando a solicitação","Reiniciar o computador do usuário sem avisar","Compartilhar a senha do usuário com toda a equipe","Encerrar o atendimento sem registrar o que foi feito"]'::jsonb, 0, 'Registrar o chamado garante rastreabilidade, histórico e cumprimento de prazos. As demais alternativas violam boas práticas de atendimento e segurança.')
 on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
 
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl1', 'pt-leitura', 'Fácil', 'A diferença entre compreensão e interpretação de um texto está em que:', '["compreender é extrair o que está no texto; interpretar é construir sentidos a partir de informações explícitas e implícitas, sem fugir das pistas textuais","compreender é inventar sentidos; interpretar é copiar o texto","ambas se limitam a localizar palavras soltas","interpretar dispensa o texto e depende apenas da opinião do leitor"]'::jsonb, 0, 'Compreensão localiza e decifra informações; interpretação vai além, construindo sentidos a partir das pistas do texto e do contexto. Interpretar não é inventar: é preciso respeitar o que o texto autoriza.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl2', 'pt-leitura', 'Médio', 'Leia o trecho: ''Chovia forte naquela noite. João olhou para o guarda-chuva esquecido no canto e sorriu.'' Qual inferência é compatível com o texto?', '["João ficou preocupado porque não tinha guarda-chuva","O guarda-chuva poderia ser útil por causa da chuva","João não percebeu que estava chovendo","Chovia pouco e por isso João sorriu"]'::jsonb, 1, 'A chuva forte e o guarda-chuva esquecido permitem inferir que ele poderia ser útil. O texto não diz que João não tinha guarda-chuva (ele estava no canto), nem que não percebeu a chuva.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl3', 'pt-leitura', 'Médio', 'A finalidade principal de uma bula de medicamento é:', '["narrar uma história de superação","orientar o uso seguro e correto do medicamento","convencer o leitor a comprar o produto por meio da emoção","divulgar a opinião pessoal do autor sobre saúde"]'::jsonb, 1, 'A bula tem função orientadora/instrucional: informar composição, indicações, posologia, contraindicações e cuidados. Não confunda finalidade (para que serve) com assunto (sobre o que fala).')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl4', 'pt-leitura', 'Médio', 'Uma informação explícita, em um texto, é aquela que:', '["está claramente declarada na superfície textual","precisa ser deduzida de pistas do texto","depende apenas do conhecimento prévio do leitor","nunca aparece escrita no texto"]'::jsonb, 0, 'Informação explícita está declarada; informação implícita precisa ser inferida a partir de marcas textuais (conectivos, escolhas lexicais, contexto). A banca costuma trocar as duas.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl5', 'pt-leitura', 'Difícil', 'Considere o enunciado: ''Embora estivesse frio, Pedro foi à praia.'' Pode-se inferir do texto que:', '["Pedro não foi à praia","fazer frio e ir à praia podiam ser vistos como situações contrárias","a praia estava fechada","Pedro sentiu calor"]'::jsonb, 1, 'O conectivo ''embora'' marca concessão: indica fato que poderia impedir a ação principal, mas não impede. O texto afirma que Pedro foi à praia, apesar do frio. Nada diz sobre a praia estar fechada ou sobre calor.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl6', 'pt-leitura', 'Médio', 'O tema de um texto corresponde:', '["à ideia central sobre a qual o texto se desenvolve","à primeira palavra do texto","à opinião pessoal do leitor","aos exemplos isolados usados no texto"]'::jsonb, 0, 'Tema é o assunto/ideia central. Não confundir com título (que pode ser metafórico) nem com tese (ponto de vista defendido em textos argumentativos).')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptg1', 'pt-generos', 'Fácil', 'O gênero textual cuja finalidade predominante é instruir o leitor sobre como realizar uma tarefa, com verbos no imperativo e sequência de passos, é:', '["a receita culinária ou o manual de instruções","a crônica humorística","o poema lírico","a reportagem investigativa"]'::jsonb, 0, 'Gêneros instrucionais (receita, manual, bula, tutorial) apresentam organização sequencial e verbos no imperativo. A finalidade é orientar a execução de uma tarefa.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptg2', 'pt-generos', 'Médio', 'A notícia e a reportagem diferem, entre outros aspectos, porque:', '["a notícia é sempre ficcional; a reportagem é sempre em verso","a notícia costuma ser mais breve e centrada no fato, enquanto a reportagem aprofunda o tema com contextualização, dados e fontes","ambas dispensam a função informativa","a reportagem nunca apresenta opinião ou fontes"]'::jsonb, 1, 'Notícia: relato factual, objetivo e conciso, geralmente respondendo o quê, quem, quando, onde, como e por quê. Reportagem: aprofundamento, contexto, dados, entrevistas e, às vezes, análise.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptg3', 'pt-generos', 'Médio', 'Um texto dissertativo-argumentativo caracteriza-se por:', '["narrar uma sequência de acontecimentos com personagens e tempo","defender um ponto de vista com argumentos, organizado em tese, desenvolvimento e conclusão","descrever apenas características físicas de um objeto","listar passos para executar uma tarefa"]'::jsonb, 1, 'O dissertativo-argumentativo defende uma tese com argumentos e chega a uma conclusão. Narrar fatos é do tipo narrativo; caracterizar é do descritivo; ensinar procedimentos é do instrucional.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptg4', 'pt-generos', 'Médio', 'A coerência textual diz respeito:', '["apenas à correção ortográfica das palavras","ao uso de conectivos na superfície do texto","ao sentido global do texto, à relação lógica entre as ideias e à ausência de contradições","à quantidade de parágrafos"]'::jsonb, 2, 'Coerência é a lógica global do texto (ideias que se relacionam e não se contradizem). Coesão é a articulação na superfície (conectivos, pronomes, repetição, substituição). A banca troca as duas.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptg5', 'pt-generos', 'Médio', 'A sequência de acontecimentos de uma narração, com situação inicial, complicação, clímax e desfecho, é chamada de:', '["enredo","tese","argumento","descrição"]'::jsonb, 0, 'Enredo é a trama narrada, com seus conflitos e desfecho. Tese e argumento pertencem ao texto argumentativo; descrição caracteriza seres, objetos ou cenários.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptg6', 'pt-generos', 'Difícil', 'Sobre a organização de um texto argumentativo, assinale a alternativa correta.', '["A tese é sempre a conclusão e não pode aparecer no início","Os argumentos devem ser organizados de modo a sustentar a tese, com progressão e relação lógica entre as partes","A conclusão deve introduzir um assunto totalmente novo, sem relação com a tese","A coerência é dispensável desde que haja conectivos"]'::jsonb, 1, 'Os argumentos sustentam a tese e o texto precisa progredir de forma lógica. A tese pode aparecer no início ou no fim; a conclusão deve retomar a tese, sem trazer assunto desconectado; conectivos não substituem coerência.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptc1', 'pt-coesao', 'Fácil', 'Em ''Maria comprou um livro. Ela adora ler.'', o pronome ''Ela'' retoma:', '["o livro","Maria","a leitura","a compra"]'::jsonb, 1, 'O pronome ''Ela'' faz referência anafórica a Maria, termo já mencionado. A referenciação por pronomes evita repetições e garante a coesão do texto.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptc2', 'pt-coesao', 'Médio', 'No período ''Estudou muito, portanto foi aprovado'', o conectivo ''portanto'' estabelece relação de:', '["causa","conclusão","oposição","condição"]'::jsonb, 1, '''Portanto'' é conectivo conclusivo: apresenta uma conclusão em relação à ideia anterior. Causa seria ''porque''; oposição seria ''mas''; condição seria ''se''.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptc3', 'pt-coesao', 'Médio', 'Em ''Embora estivesse cansado, terminou o trabalho'', o conectivo ''embora'' introduz ideia de:', '["concessão","causa","finalidade","conclusão"]'::jsonb, 0, '''Embora'' marca concessão: um fato que poderia impedir a ação principal, mas não impede. É uma das relações mais cobradas em provas.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptc4', 'pt-coesao', 'Médio', 'Leia: ''O time jogou mal. Consequentemente, perdeu a partida.'' O conectivo ''consequentemente'' indica:', '["oposição","consequência","alternância","explicação"]'::jsonb, 1, '''Consequentemente'' e ''por isso'' indicam consequência do que foi dito antes. Oposição seria ''mas''; alternância seria ''ou''; explicação seria ''pois''.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptc5', 'pt-coesao', 'Médio', 'Assinale a alternativa em que o conectivo foi empregado com valor de CAUSA.', '["Saiu cedo, mas chegou atrasado.","Como choveu forte, as aulas foram suspensas.","Se estudar, será aprovado.","Apesar do frio, saiu de casa."]'::jsonb, 1, 'Em ''Como choveu forte, as aulas foram suspensas'', ''como'' tem valor causal (porque choveu forte). ''Mas'' e ''apesar'' indicam oposição/concessão; ''se'' indica condição.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptc6', 'pt-coesao', 'Difícil', 'Em ''João disse a Pedro que seu carro estava sujo'', há ambiguidade no pronome ''seu'', pois:', '["não está claro se o carro é de João ou de Pedro","o pronome não existe em português","o verbo não aceita complemento","a frase não tem sujeito"]'::jsonb, 0, 'O possessivo ''seu'' pode remeter tanto a João quanto a Pedro, gerando ambiguidade. É um problema de coesão/referenciação, que uma reescrita pode resolver (ex.: o carro de Pedro).')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptr1', 'pt-recursos', 'Médio', 'Em ''Não posso deixar de dizer que você está errado'', a expressão ''não posso deixar de'' produz o sentido de:', '["negar que você esteja errado","reforçar o dever de dizer que você está errado","indicar dúvida","expressar concessão"]'::jsonb, 1, 'A dupla negação ''não... deixar de'' não anula a afirmação: equivale a ''tenho de dizer'', reforçando a obrigação de dizer. A banca explora o sentido resultante da combinação de negativas.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptr2', 'pt-recursos', 'Médio', 'Em ''O menino que correu ganhou a prova'', o vocábulo ''que'' retoma:', '["a prova","o menino","correu","ganhou"]'::jsonb, 1, '''Que'' é pronome relativo e retoma o antecedente ''o menino'' (o menino correu / o menino ganhou a prova). Nem todo ''que'' é pronome relativo: também pode ser conjunção.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptr3', 'pt-recursos', 'Médio', 'Em ''O professor, que era exigente, aprovou todos'', as vírgulas indicam que a oração ''que era exigente'':', '["restringe o sentido, indicando que só o professor exigente aprovou","explica/acrescenta informação sobre o professor, sendo uma oração adjetiva explicativa","enumera vários professores","é um vocativo"]'::jsonb, 1, 'Com vírgulas, a oração adjetiva é explicativa (acrescenta informação). Sem vírgulas, ''O professor que era exigente aprovou todos'' seria restritiva, limitando o antecedente. A pontuação muda o sentido.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptr4', 'pt-recursos', 'Médio', 'Em ''Farei o relatório amanhã'', a forma verbal ''farei'' expressa:', '["ação concluída no passado","ação futura em relação ao momento da fala","ação habitual no presente","hipótese irreal no passado"]'::jsonb, 1, '''Farei'' é futuro do presente do indicativo, indicando ação posterior ao momento da fala. ''Ação habitual'' seria presente; ''concluída no passado'' seria pretérito perfeito.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptr5', 'pt-recursos', 'Médio', 'No período ''Choveu muito; as ruas ficaram alagadas.'', o ponto e vírgula foi usado para:', '["separar apenas itens de uma enumeração","separar orações relacionadas, marcando pausa intermediária e ligação de sentido","introduzir uma explicação","encerrar o texto"]'::jsonb, 1, 'O ponto e vírgula separa orações ou itens, com pausa maior que a vírgula e menor que o ponto, mantendo a relação de sentido. Aqui há relação de consequência entre as orações.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptr6', 'pt-recursos', 'Difícil', 'Em ''Se eu tivesse estudado, teria passado'', as formas verbais ''tivesse estudado'' e ''teria passado'' expressam, respectivamente:', '["fato real no presente e futuro","hipótese irreal no passado e consequência hipotética","ação habitual e ordem","certeza do passado e presente"]'::jsonb, 1, '''Tivesse estudado'' (pretérito mais-que-perfeito composto do subjuntivo) aponta hipótese não realizada no passado; ''teria passado'' (futuro do pretérito composto) indica a consequência hipotética.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptv1', 'pt-variacao', 'Fácil', 'A variação linguística que ocorre quando uma pessoa muda a forma de falar conforme a situação (formal ou informal) é chamada de variação:', '["diatópica (regional)","diastrática (social)","diafásica (estilo/situação)","histórica"]'::jsonb, 2, 'Diafásica = registro/estilo conforme a situação comunicativa. Diatópica = região; diastrática = grupo social; histórica = mudança ao longo do tempo.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptv2', 'pt-variacao', 'Médio', 'Em uma redação oficial, espera-se o uso de:', '["gírias e abreviações típicas da internet","norma padrão, clareza e adequação ao contexto formal","linguagem regional fechada, incompreensível aos demais","frases incompletas e ambíguas"]'::jsonb, 1, 'A redação oficial exige norma padrão, clareza, objetividade e adequação à situação formal. Gírias, abreviações e ambiguidades comprometem a comunicação institucional.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptv3', 'pt-variacao', 'Médio', 'Dizer que ''não existe erro na fala, mas inadequação à norma'' significa que:', '["todas as variedades são legítimas como sistemas linguísticos, mas a norma padrão é exigida em contextos formais","ninguém precisa aprender a norma padrão","a fala dos jovens é sempre errada","a escrita deve reproduzir exatamente a oralidade"]'::jsonb, 0, 'Cada variedade tem regras próprias e é legítima. O que existe é adequação ou inadequação ao contexto (formal/informal). Em situações que exigem o padrão, espera-se a norma prestigiada.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptv4', 'pt-variacao', 'Médio', 'O preconceito linguístico caracteriza-se por:', '["valorizar a diversidade de variedades","julgar negativamente determinadas variedades com base em critérios sociais, e não linguísticos","descrever cientificamente as regras da língua","adequar a linguagem ao contexto"]'::jsonb, 1, 'Preconceito linguístico é o julgamento negativo de uma variedade (sotaque, gíria, fala rural) por razões sociais, tratando diferença como inferioridade. Não se confunde com adequação ao contexto.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptv5', 'pt-variacao', 'Médio', 'Assinale a alternativa em que há adequação da linguagem à situação comunicativa.', '["Mensagem a um ministro: ''E aí, mano, tá tudo certo?''","E-mail a um professor: ''Prezado professor, envio em anexo o trabalho solicitado.''","Relatório técnico: ''O bagulho deu ruim.''","Prova oficial: ''Vou te mandar a resposta depois.''"]'::jsonb, 1, 'O e-mail ao professor usa registro formal e cortês, adequado à situação. As demais alternativas empregam linguagem incompatível com o contexto institucional ou acadêmico.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptv6', 'pt-variacao', 'Médio', 'Sobre oralidade e escrita, assinale a alternativa correta.', '["A escrita é apenas a transcrição mecânica da fala","Oralidade e escrita são modalidades distintas, com características próprias, e não há hierarquia de valor entre elas","A fala é sempre mais complexa que a escrita","Não existe variação na língua escrita"]'::jsonb, 1, 'Fala e escrita são modalidades diferentes, cada uma com estratégias próprias; nenhuma é superior à outra. A escrita não é mera transcrição da fala e também apresenta variação.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptw1', 'pt-reescrita', 'Médio', 'Parafrasear um texto significa:', '["copiá-lo integralmente","reescrevê-lo com outras palavras, preservando o sentido essencial","resumi-lo a uma única palavra","mudar seu sentido intencionalmente"]'::jsonb, 1, 'Paráfrase é a reescrita que mantém o sentido essencial com outras palavras e construções. Copiar é transcrição; alterar o sentido desvirtua a paráfrase.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptw2', 'pt-reescrita', 'Médio', 'Assinale a frase com concordância verbal correta.', '["Fazem dez anos que ele partiu.","Faz dez anos que ele partiu.","Houveram muitos acidentes na estrada.","Aconteceram um acidente na estrada."]'::jsonb, 1, '''Fazer'' indicando tempo decorrido e ''haver'' indicando existência são impessoais e ficam no singular: ''Faz dez anos'', ''Houve muitos acidentes''. Já ''acontecer'' concorda com o sujeito: ''Aconteceu um acidente''.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptw3', 'pt-reescrita', 'Médio', 'Assinale a alternativa em que o acento grave (crase) está empregado corretamente.', '["Vou à escola.","Vou à pé.","Entreguei o livro à ele.","Fui à Brasília."]'::jsonb, 0, 'Crase = preposição ''a'' + artigo ''a'' antes de palavra feminina determinada: ''Vou à escola''. Não há crase antes de palavra masculina (''a pé''), de pronome pessoal (''a ele'') nem de nome de cidade sem artigo (''a Brasília'').')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptw4', 'pt-reescrita', 'Médio', 'Assinale a frase em que a vírgula está empregada corretamente.', '["Mesmo cansado, o aluno terminou a prova.","O aluno, terminou a prova mesmo cansado.","Terminou, a prova mesmo cansado o aluno.","Mesmo, cansado o aluno terminou a prova."]'::jsonb, 0, 'A oração adverbial deslocada (''Mesmo cansado'') é separada por vírgula. As demais vírgulas separam indevidamente sujeito e verbo ou verbo e complemento.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptw5', 'pt-reescrita', 'Médio', 'Assinale a alternativa com regência verbal correta conforme a norma padrão.', '["Assisti o filme ontem.","Assisti ao filme ontem.","Preferi mais estudar do que descansar.","Obedeceu seu pai."]'::jsonb, 1, 'No sentido de ver/presenciar, ''assistir'' exige a preposição ''a'': ''Assisti ao filme''. ''Preferir'' não admite ''mais'' (preferir X a Y); ''obedecer'' pede ''a'' (obedeceu ao pai).')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptw6', 'pt-reescrita', 'Difícil', 'Considere: ''Não se pode negar que os avanços tecnológicos trouxeram benefícios, mas também geraram desafios.'' Qual reescrita preserva o sentido original?', '["Os avanços tecnológicos trouxeram apenas benefícios, sem desafios.","Embora os avanços tecnológicos tenham trazido benefícios, também geraram desafios.","Os avanços tecnológicos não trouxeram benefícios, portanto geraram desafios.","Os avanços tecnológicos geraram desafios, pois não trouxeram benefícios."]'::jsonb, 1, 'O original reconhece benefícios e, ao mesmo tempo, desafios (oposição/adição). ''Embora... também'' mantém esse contraste com adição. As demais alternativas distorcem o sentido (só benefícios ou nenhum benefício).')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
 insert into public.flashcards (id, topic, front, back)
 values ('f-hw1', 'hardware', 'Qual a função da CPU?', 'Executar instruções e realizar operações aritméticas e lógicas. É o processador do computador.')
 on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
@@ -1497,6 +1641,150 @@ on conflict (id) do update set topic = excluded.topic, front = excluded.front, b
 
 insert into public.flashcards (id, topic, front, back)
 values ('f-sp21', 'suporte', 'O que é dado anonimizado na LGPD?', 'Dado que não permite identificar o titular; nesse caso, a LGPD não se aplica a ele.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ptl1', 'pt-leitura', 'Compreensão x interpretação de texto?', 'Compreensão extrai informações explícitas e implícitas do texto; interpretação constrói sentidos a partir das pistas textuais e do contexto, sem fugir do texto.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ptl2', 'pt-leitura', 'Informação explícita x implícita?', 'Explícita está declarada no texto; implícita é inferida a partir de pistas (conectivos, palavras, contexto).')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ptl3', 'pt-leitura', 'O que é o tema de um texto?', 'A ideia ou assunto central sobre o qual o texto se desenvolve.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ptl4', 'pt-leitura', 'O que é a finalidade de um texto?', 'Sua função comunicativa predominante: informar, convencer, instruir, narrar, emocionar.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ptl5', 'pt-leitura', 'O que é inferência?', 'Conclusão autorizada pelas pistas do texto, mesmo sem estar escrita literalmente.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ptl6', 'pt-leitura', 'O que é tese?', 'A ideia/opinião central defendida em um texto argumentativo.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ptg1', 'pt-generos', 'Notícia x reportagem?', 'Notícia: breve, factual e concisa. Reportagem: aprofunda o tema com contexto, dados e entrevistas.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ptg2', 'pt-generos', 'Narrar, descrever, dissertar e instruir?', 'Narrar conta fatos; descrever caracteriza; dissertar expõe/defende ideias; instruir ensina procedimentos.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ptg3', 'pt-generos', 'O que é coerência textual?', 'O sentido global do texto, a relação lógica entre as ideias e a ausência de contradições.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ptg4', 'pt-generos', 'Coesão x coerência?', 'Coesão é a articulação na superfície (conectivos, pronomes, repetição, substituição). Coerência é a lógica global do sentido.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ptg5', 'pt-generos', 'Estrutura do texto dissertativo-argumentativo?', 'Tese (introdução) + desenvolvimento com argumentos + conclusão. A tese pode aparecer no início ou no fim.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ptg6', 'pt-generos', 'Elementos da narração?', 'Personagens, tempo, espaço, enredo (situação inicial, complicação, clímax, desfecho) e narrador.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ptc1', 'pt-coesao', 'O que é coesão textual?', 'A ligação entre as partes do texto por conectivos, pronomes, repetição e substituição lexical.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ptc2', 'pt-coesao', 'O que é referenciação anafórica?', 'Retomada de termo já mencionado (ex.: Maria comprou um livro. Ela adora ler).')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ptc3', 'pt-coesao', 'O que é catáfora?', 'Referência a algo que ainda será dito (ex.: Eis o plano: estudar).')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ptc4', 'pt-coesao', 'Que relação o conectivo ''portanto'' indica?', 'Conclusão. Outros: ''mas'' = oposição; ''porque'' = causa; ''embora'' = concessão.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ptc5', 'pt-coesao', 'Que relação o conectivo ''embora'' indica?', 'Concessão: fato que poderia impedir a ação principal, mas não impede.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ptc6', 'pt-coesao', 'Sinonímia x antonímia?', 'Sinônimos têm sentido semelhante; antônimos têm sentido oposto.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ptr1', 'pt-recursos', 'Denotação x conotação?', 'Denotação é o sentido literal/dicionário; conotação é o sentido figurado, dependente do contexto.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ptr2', 'pt-recursos', 'O que é polissemia?', 'Uma mesma palavra com vários sentidos possíveis conforme o contexto.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ptr3', 'pt-recursos', 'O que são pronomes relativos?', 'Palavras como ''que'', ''qual'' e ''onde'' que retomam um antecedente (ex.: o livro que li).')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ptr4', 'pt-recursos', 'Oração adjetiva explicativa x restritiva?', 'Com vírgulas = explicativa (acrescenta informação); sem vírgulas = restritiva (limita o antecedente).')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ptr5', 'pt-recursos', 'O que indica o futuro do presente do indicativo?', 'Ação futura em relação ao momento da fala (farei, irei, estudarei).')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ptr6', 'pt-recursos', 'Que relação ''apesar de'' indica?', 'Concessão/contraste: ideia contrária que não impede o fato principal.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ptv1', 'pt-variacao', 'Variação diatópica, diastrática e diafásica?', 'Diatópica = região; diastrática = grupo social; diafásica = situação/estilo.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ptv2', 'pt-variacao', 'Variedade prestigiada x estigmatizada?', 'Prestigiada é a de grupos de maior prestígio social; estigmatizada sofre preconceito, o que não a torna linguisticamente inferior.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ptv3', 'pt-variacao', 'O que é preconceito linguístico?', 'Julgar uma variedade como ''errada'' com base em critérios sociais, e não linguísticos.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ptv4', 'pt-variacao', 'O que é adequação linguística?', 'Escolher o registro (formal/informal) conforme a situação comunicativa, o interlocutor e a finalidade.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ptv5', 'pt-variacao', 'Oralidade x escrita?', 'Modalidades distintas, com características próprias; não há hierarquia de valor entre elas.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ptv6', 'pt-variacao', 'Quando se exige a norma padrão?', 'Em contextos formais: redação oficial, textos escolares/acadêmicos e situações profissionais que pedem registro formal.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ptw1', 'pt-reescrita', 'O que é paráfrase?', 'Reescrever um texto com outras palavras, preservando o sentido original.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ptw2', 'pt-reescrita', 'Concordância com ''fazer'' indicando tempo?', 'Fica no singular: ''Faz dez anos que ele partiu''.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ptw3', 'pt-reescrita', 'Quando ocorre crase?', 'Quando há preposição ''a'' + artigo/pronome ''a'' diante de feminino determinado: ''Vou à escola''.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ptw4', 'pt-reescrita', '''Assisti ao filme'' x ''Assisti o filme''?', 'A norma padrão pede ''Assisti ao filme'' (assistir no sentido de ver exige a preposição ''a'').')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ptw5', 'pt-reescrita', 'Vírgula em oração adverbial deslocada?', 'Separa-se por vírgula: ''Mesmo cansado, o aluno terminou a prova''.')
+on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
+
+insert into public.flashcards (id, topic, front, back)
+values ('f-ptw6', 'pt-reescrita', 'Concordância com ''haver'' indicando existência?', 'Fica no singular: ''Havia muitos alunos'', ''Houve problemas''.')
 on conflict (id) do update set topic = excluded.topic, front = excluded.front, back = excluded.back;
 
 commit;
