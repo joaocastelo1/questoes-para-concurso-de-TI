@@ -5,8 +5,9 @@ Plataforma de estudos para o **Concurso Unificado do Piauí (COPESE/UFPI)** — 
 ## Funcionalidades
 
 - **Painel** com progresso por disciplina, monitoramento de evolução, pontos fortes/fracos e assuntos ordenados por probabilidade de cair na prova
-- **Questões comentadas** (585 questões) com filtros por disciplina, assunto, dificuldade, busca e favoritas — todas as disciplinas divididas em subtemas
+- **Questões comentadas** (665 questões) com filtros por disciplina, assunto, dificuldade, busca e favoritas — todas as disciplinas divididas em subtemas
 - **Língua Portuguesa** organizada pelos tópicos do edital (leitura, gêneros, coesão, recursos linguísticos, variação e reescrita)
+- **Blocos no padrão COPESE/UFPI**: Língua Portuguesa com 4 blocos completos de 10 questões (texto-base, 5 alternativas A-E, julgamento de itens I/II/III) e 40 novas questões de Informática no estilo da banca
 - **Quiz** com questões embaralhadas, filtro por assunto e correção comentada
 - **Simulados completos** no padrão COPESE/UFPI: 50 questões, 4 horas, cartão-resposta, cronômetro, correção automática com mínimos por bloco, revisão comentada e histórico — 5 provas prontas + simulado personalizado
 - **Flashcards** com modo de revisão e marcação de domínio

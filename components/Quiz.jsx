@@ -3,8 +3,9 @@
 import { useMemo, useState } from "react";
 import { TOPICS, QUESTIONS } from "@/lib/data";
 import { getSubtopic, getSubtopicsForTopic } from "@/lib/subtopics";
+import QuestionText from "./QuestionText";
 
-const LETTERS = ["A", "B", "C", "D"];
+const LETTERS = ["A", "B", "C", "D", "E"];
 
 const selectClass =
   "w-full rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-sm text-slate-700 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200";
@@ -263,16 +264,19 @@ export default function Quiz({ onFinish, questions = QUESTIONS }) {
                 key={q.id}
                 className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900"
               >
-                <p className="text-sm font-semibold">
-                  <span
-                    className={`mr-2 inline-grid h-5 w-5 place-items-center rounded-full text-[11px] font-bold text-white ${
-                      ok ? "bg-emerald-500" : "bg-rose-500"
-                    }`}
-                  >
-                    {i + 1}
-                  </span>
-                  {q.question}
-                </p>
+                <QuestionText
+                  text={q.question}
+                  prefix={
+                    <span
+                      className={`mr-2 inline-grid h-5 w-5 place-items-center rounded-full text-[11px] font-bold text-white ${
+                        ok ? "bg-emerald-500" : "bg-rose-500"
+                      }`}
+                    >
+                      {i + 1}
+                    </span>
+                  }
+                  className="text-sm font-semibold"
+                />
                 <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">
                   Sua resposta:{" "}
                   <strong className={ok ? "text-emerald-600 dark:text-emerald-400" : "text-rose-600 dark:text-rose-400"}>
@@ -340,7 +344,9 @@ export default function Quiz({ onFinish, questions = QUESTIONS }) {
           )}
         </div>
 
-        <p className="mt-4 text-base font-semibold leading-relaxed">{q.question}</p>
+        <div className="mt-4">
+          <QuestionText text={q.question} className="text-base font-semibold leading-relaxed" />
+        </div>
 
         <ul className="mt-5 grid gap-2.5">
           {q.options.map((opt, i) => {

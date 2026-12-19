@@ -3,8 +3,9 @@
 import { useMemo, useState } from "react";
 import { TOPICS, QUESTIONS } from "@/lib/data";
 import { getSubtopic, getSubtopicsForTopic } from "@/lib/subtopics";
+import QuestionText from "./QuestionText";
 
-const LETTERS = ["A", "B", "C", "D"];
+const LETTERS = ["A", "B", "C", "D", "E"];
 
 const DIFF_STYLE = {
   "Fácil":
@@ -310,10 +311,13 @@ export default function Questions({
                   </button>
                 </div>
 
-                <p className="mt-3 text-[15px] font-semibold leading-relaxed">
-                  <span className="mr-1 text-slate-400">{idx + 1}.</span>
-                  {q.question}
-                </p>
+                <div className="mt-3">
+                  <QuestionText
+                    text={q.question}
+                    prefix={<span className="mr-1 text-slate-400">{idx + 1}.</span>}
+                    className="text-[15px] font-semibold leading-relaxed"
+                  />
+                </div>
 
                 <ul className="mt-4 grid gap-2">
                   {q.options.map((opt, i) => {

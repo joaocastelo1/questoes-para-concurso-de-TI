@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { TOPICS } from "@/lib/data";
 import { getSubtopic } from "@/lib/subtopics";
+import QuestionText from "./QuestionText";
 import {
   SIMULADO_BLOCKS,
   SIMULADO_PRESETS,
@@ -412,7 +413,7 @@ export default function Simulados({ questions = [], history = [], onFinish }) {
                 Questões
               </p>
               <p className="mt-0.5 text-lg font-black">{SIMULADO_RULES.totalQuestions}</p>
-              <p className="text-xs text-slate-400 dark:text-slate-500">objetivas, 4 alternativas</p>
+                  <p className="text-xs text-slate-400 dark:text-slate-500">objetivas, até 5 alternativas</p>
             </div>
             <div>
               <p className="text-xs font-medium uppercase tracking-wide text-slate-500 dark:text-slate-400">
@@ -713,9 +714,12 @@ export default function Simulados({ questions = [], history = [], onFinish }) {
               )}
             </div>
 
-            <p className="mt-4 text-base font-semibold leading-relaxed sm:text-[17px]">
-              {question.question}
-            </p>
+            <div className="mt-4">
+              <QuestionText
+                text={question.question}
+                className="text-base font-semibold leading-relaxed sm:text-[17px]"
+              />
+            </div>
 
             <ul className="mt-5 grid gap-2.5">
               {question.options.map((option, optionIndex) => {
@@ -1110,7 +1114,9 @@ export default function Simulados({ questions = [], history = [], onFinish }) {
                     </span>
                   </div>
 
-                  <p className="mt-2 text-sm font-semibold leading-relaxed">{item.question}</p>
+                  <div className="mt-2">
+                    <QuestionText text={item.question} className="text-sm font-semibold leading-relaxed" />
+                  </div>
 
                   <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">
                     Sua resposta:{" "}

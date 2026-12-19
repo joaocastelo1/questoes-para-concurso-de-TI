@@ -1,5 +1,5 @@
 -- Gerado automaticamente por scripts/generate-seed.mjs
--- 585 questões e 221 flashcards
+-- 665 questões e 221 flashcards
 
 begin;
 
@@ -2341,6 +2341,810 @@ on conflict (id) do update set topic = excluded.topic, difficulty = excluded.dif
 
 insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
 values ('ptw30', 'pt-reescrita', 'Médio', 'Assinale a reescrita que preserva o sentido de ''O servidor foi elogiado por ter cumprido o prazo''.', '["O servidor foi elogiado porque cumpriu o prazo.","O servidor foi elogiado, embora tenha cumprido o prazo.","O servidor foi elogiado, mas cumpriu o prazo.","O servidor foi elogiado para cumprir o prazo."]'::jsonb, 0, '''Por ter cumprido'' indica causa; ''porque cumpriu'' mantém a relação causal. ''Embora'' e ''mas'' mudariam o sentido.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl31', 'pt-leitura', 'Médio', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+Enchentes no Piauí: solidariedade e críticas a demora no auxílio às vítimas
+
+Nas últimas semanas, as fortes chuvas que atingiram o município deixaram centenas de famílias desabrigadas. A Defesa Civil, que havia sido avisada com antecedência, organizou abrigos em escolas e ginásios, mas o auxílio às vítimas chegou lentamente. Moradores afirmam que vários bairros permaneceram sem energia elétrica por mais de três dias e que ninguém esperava uma cheia daquele nível. No último dia 5, o rio que corta a cidade atingiu a maior cota já registrada.
+
+Segundo a prefeitura, responsável pela contratação das equipes de resgate, o atraso decorreu da falta de barcos e de veículos apropriados. Ainda assim, voluntários de cidades vizinhas passaram a organizar campanhas de doação e distribuíram água, alimentos e roupas aos desabrigados. ''Não podemos esperar tudo do poder público'', disse a professora Maria Alves, uma das coordenadoras do movimento. Histórias de solidariedade multiplicaram-se nas redes sociais, embora o país inteiro acompanhasse as imagens com apreensão.
+
+Especialistas ouvidos pela reportagem explicam que a prevenção é possível e relativamente fácil: mapear áreas de risco, manter sistemas de alerta em funcionamento e treinar moradores para agir nas primeiras horas de uma emergência. Para eles, o país já dispõe de conhecimento técnico suficiente; falta, muitas vezes, transformar esse conhecimento em políticas públicas permanentes.
+
+No título do texto, há um desvio quanto:', '["ao uso de pontuação.","ao uso de letra maiúscula.","ao uso de letra minúscula.","ao uso da crase.","à concordância nominal."]'::jsonb, 3, 'No título, ''críticas a demora'' deveria ser ''críticas à demora'': a preposição ''a'', exigida por ''críticas'', funde-se com o artigo definido ''a'' que antecede o substantivo feminino ''demora''. As demais construções do título estão corretas.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl32', 'pt-leitura', 'Fácil', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+Enchentes no Piauí: solidariedade e críticas a demora no auxílio às vítimas
+
+Nas últimas semanas, as fortes chuvas que atingiram o município deixaram centenas de famílias desabrigadas. A Defesa Civil, que havia sido avisada com antecedência, organizou abrigos em escolas e ginásios, mas o auxílio às vítimas chegou lentamente. Moradores afirmam que vários bairros permaneceram sem energia elétrica por mais de três dias e que ninguém esperava uma cheia daquele nível. No último dia 5, o rio que corta a cidade atingiu a maior cota já registrada.
+
+Segundo a prefeitura, responsável pela contratação das equipes de resgate, o atraso decorreu da falta de barcos e de veículos apropriados. Ainda assim, voluntários de cidades vizinhas passaram a organizar campanhas de doação e distribuíram água, alimentos e roupas aos desabrigados. ''Não podemos esperar tudo do poder público'', disse a professora Maria Alves, uma das coordenadoras do movimento. Histórias de solidariedade multiplicaram-se nas redes sociais, embora o país inteiro acompanhasse as imagens com apreensão.
+
+Especialistas ouvidos pela reportagem explicam que a prevenção é possível e relativamente fácil: mapear áreas de risco, manter sistemas de alerta em funcionamento e treinar moradores para agir nas primeiras horas de uma emergência. Para eles, o país já dispõe de conhecimento técnico suficiente; falta, muitas vezes, transformar esse conhecimento em políticas públicas permanentes.
+
+O assunto principal do texto é:', '["as causas meteorológicas das enchentes na região.","a atuação desastrosa dos voluntários durante as chuvas.","a demora no auxílio às vítimas das chuvas e a necessidade de prevenção.","a falta de escolas e ginásios para abrigar as famílias.","o trabalho da Defesa Civil em cidades vizinhas."]'::jsonb, 2, 'O texto centra-se na lentidão do auxílio oficial às vítimas das chuvas, na mobilização de voluntários e na defesa da prevenção como política permanente. As demais alternativas trazem informações secundárias ou não afirmadas pelo texto.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl33', 'pt-leitura', 'Médio', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+Enchentes no Piauí: solidariedade e críticas a demora no auxílio às vítimas
+
+Nas últimas semanas, as fortes chuvas que atingiram o município deixaram centenas de famílias desabrigadas. A Defesa Civil, que havia sido avisada com antecedência, organizou abrigos em escolas e ginásios, mas o auxílio às vítimas chegou lentamente. Moradores afirmam que vários bairros permaneceram sem energia elétrica por mais de três dias e que ninguém esperava uma cheia daquele nível. No último dia 5, o rio que corta a cidade atingiu a maior cota já registrada.
+
+Segundo a prefeitura, responsável pela contratação das equipes de resgate, o atraso decorreu da falta de barcos e de veículos apropriados. Ainda assim, voluntários de cidades vizinhas passaram a organizar campanhas de doação e distribuíram água, alimentos e roupas aos desabrigados. ''Não podemos esperar tudo do poder público'', disse a professora Maria Alves, uma das coordenadoras do movimento. Histórias de solidariedade multiplicaram-se nas redes sociais, embora o país inteiro acompanhasse as imagens com apreensão.
+
+Especialistas ouvidos pela reportagem explicam que a prevenção é possível e relativamente fácil: mapear áreas de risco, manter sistemas de alerta em funcionamento e treinar moradores para agir nas primeiras horas de uma emergência. Para eles, o país já dispõe de conhecimento técnico suficiente; falta, muitas vezes, transformar esse conhecimento em políticas públicas permanentes.
+
+Levando-se em conta o trecho ''as fortes chuvas que atingiram o município deixaram centenas de famílias desabrigadas'', julgue os itens abaixo:
+I. As formas verbais ''atingiram'' e ''deixaram'' estão na terceira pessoa do plural, em concordância com o sujeito ''as fortes chuvas''.
+II. Em ''centenas de famílias desabrigadas'', o adjetivo ''desabrigadas'' concorda em gênero e número com o substantivo ''famílias''.
+III. Em ''A Defesa Civil, que havia sido avisada com antecedência'', a locução verbal ''havia sido avisada'' concorda com o sujeito ''A Defesa Civil''.
+Marque a opção CORRETA:', '["Somente o item I está correto.","Somente o item II está correto.","Somente o item III está correto.","Todos os itens estão corretos.","Todos os itens estão incorretos."]'::jsonb, 3, 'Os três itens estão corretos: ''atingiram'' e ''deixaram'' concordam com ''as fortes chuvas''; ''desabrigadas'' concorda com ''famílias''; e a locução passiva ''havia sido avisada'' concorda com o sujeito ''A Defesa Civil''.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl34', 'pt-leitura', 'Médio', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+Enchentes no Piauí: solidariedade e críticas a demora no auxílio às vítimas
+
+Nas últimas semanas, as fortes chuvas que atingiram o município deixaram centenas de famílias desabrigadas. A Defesa Civil, que havia sido avisada com antecedência, organizou abrigos em escolas e ginásios, mas o auxílio às vítimas chegou lentamente. Moradores afirmam que vários bairros permaneceram sem energia elétrica por mais de três dias e que ninguém esperava uma cheia daquele nível. No último dia 5, o rio que corta a cidade atingiu a maior cota já registrada.
+
+Segundo a prefeitura, responsável pela contratação das equipes de resgate, o atraso decorreu da falta de barcos e de veículos apropriados. Ainda assim, voluntários de cidades vizinhas passaram a organizar campanhas de doação e distribuíram água, alimentos e roupas aos desabrigados. ''Não podemos esperar tudo do poder público'', disse a professora Maria Alves, uma das coordenadoras do movimento. Histórias de solidariedade multiplicaram-se nas redes sociais, embora o país inteiro acompanhasse as imagens com apreensão.
+
+Especialistas ouvidos pela reportagem explicam que a prevenção é possível e relativamente fácil: mapear áreas de risco, manter sistemas de alerta em funcionamento e treinar moradores para agir nas primeiras horas de uma emergência. Para eles, o país já dispõe de conhecimento técnico suficiente; falta, muitas vezes, transformar esse conhecimento em políticas públicas permanentes.
+
+O uso das vírgulas no trecho ''A Defesa Civil, que havia sido avisada com antecedência, organizou abrigos em escolas e ginásios'' tem função:', '["apositiva.","distributiva.","explicativa.","exemplificativa.","enumerativa."]'::jsonb, 2, 'As vírgulas isolam a oração subordinada adjetiva explicativa ''que havia sido avisada com antecedência'', que acrescenta uma informação sobre a Defesa Civil.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl35', 'pt-leitura', 'Médio', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+Enchentes no Piauí: solidariedade e críticas a demora no auxílio às vítimas
+
+Nas últimas semanas, as fortes chuvas que atingiram o município deixaram centenas de famílias desabrigadas. A Defesa Civil, que havia sido avisada com antecedência, organizou abrigos em escolas e ginásios, mas o auxílio às vítimas chegou lentamente. Moradores afirmam que vários bairros permaneceram sem energia elétrica por mais de três dias e que ninguém esperava uma cheia daquele nível. No último dia 5, o rio que corta a cidade atingiu a maior cota já registrada.
+
+Segundo a prefeitura, responsável pela contratação das equipes de resgate, o atraso decorreu da falta de barcos e de veículos apropriados. Ainda assim, voluntários de cidades vizinhas passaram a organizar campanhas de doação e distribuíram água, alimentos e roupas aos desabrigados. ''Não podemos esperar tudo do poder público'', disse a professora Maria Alves, uma das coordenadoras do movimento. Histórias de solidariedade multiplicaram-se nas redes sociais, embora o país inteiro acompanhasse as imagens com apreensão.
+
+Especialistas ouvidos pela reportagem explicam que a prevenção é possível e relativamente fácil: mapear áreas de risco, manter sistemas de alerta em funcionamento e treinar moradores para agir nas primeiras horas de uma emergência. Para eles, o país já dispõe de conhecimento técnico suficiente; falta, muitas vezes, transformar esse conhecimento em políticas públicas permanentes.
+
+A única palavra abaixo que é acentuada exatamente pela mesma regra de ''responsável'' é:', '["nível","país","último","histórias","ninguém"]'::jsonb, 0, '''responsável'' e ''nível'' são paroxítonas terminadas em L. ''país'' é oxítona terminada em i(s); ''último'' é proparoxítona; ''histórias'' é paroxítona terminada em ditongo; ''ninguém'' é oxítona terminada em EM.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl36', 'pt-leitura', 'Médio', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+Enchentes no Piauí: solidariedade e críticas a demora no auxílio às vítimas
+
+Nas últimas semanas, as fortes chuvas que atingiram o município deixaram centenas de famílias desabrigadas. A Defesa Civil, que havia sido avisada com antecedência, organizou abrigos em escolas e ginásios, mas o auxílio às vítimas chegou lentamente. Moradores afirmam que vários bairros permaneceram sem energia elétrica por mais de três dias e que ninguém esperava uma cheia daquele nível. No último dia 5, o rio que corta a cidade atingiu a maior cota já registrada.
+
+Segundo a prefeitura, responsável pela contratação das equipes de resgate, o atraso decorreu da falta de barcos e de veículos apropriados. Ainda assim, voluntários de cidades vizinhas passaram a organizar campanhas de doação e distribuíram água, alimentos e roupas aos desabrigados. ''Não podemos esperar tudo do poder público'', disse a professora Maria Alves, uma das coordenadoras do movimento. Histórias de solidariedade multiplicaram-se nas redes sociais, embora o país inteiro acompanhasse as imagens com apreensão.
+
+Especialistas ouvidos pela reportagem explicam que a prevenção é possível e relativamente fácil: mapear áreas de risco, manter sistemas de alerta em funcionamento e treinar moradores para agir nas primeiras horas de uma emergência. Para eles, o país já dispõe de conhecimento técnico suficiente; falta, muitas vezes, transformar esse conhecimento em políticas públicas permanentes.
+
+A partir do trecho ''Ainda assim, voluntários de cidades vizinhas passaram a organizar campanhas de doação e distribuíram água, alimentos e roupas aos desabrigados'', julgue os itens abaixo:
+I. Em ''passaram a organizar'', o ''a'' é preposição e não recebe acento grave por anteceder verbo no infinitivo.
+II. Em ''aos desabrigados'', o acento grave é obrigatório, pois se trata de preposição seguida de artigo definido.
+III. O conectivo ''Ainda assim'' introduz uma relação de causa em relação ao período anterior.
+Marque a opção CORRETA:', '["Somente o item I está correto.","Somente o item II está correto.","Somente o item III está correto.","Todos os itens estão corretos.","Todos os itens estão incorretos."]'::jsonb, 0, 'Somente o item I está correto: não há crase antes de verbo no infinitivo. Em ''aos desabrigados'' ocorre apenas a contração da preposição ''a'' com o artigo masculino plural ''os'', sem acento grave. ''Ainda assim'' expressa concessão/contraste, não causa.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl37', 'pt-leitura', 'Difícil', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+Enchentes no Piauí: solidariedade e críticas a demora no auxílio às vítimas
+
+Nas últimas semanas, as fortes chuvas que atingiram o município deixaram centenas de famílias desabrigadas. A Defesa Civil, que havia sido avisada com antecedência, organizou abrigos em escolas e ginásios, mas o auxílio às vítimas chegou lentamente. Moradores afirmam que vários bairros permaneceram sem energia elétrica por mais de três dias e que ninguém esperava uma cheia daquele nível. No último dia 5, o rio que corta a cidade atingiu a maior cota já registrada.
+
+Segundo a prefeitura, responsável pela contratação das equipes de resgate, o atraso decorreu da falta de barcos e de veículos apropriados. Ainda assim, voluntários de cidades vizinhas passaram a organizar campanhas de doação e distribuíram água, alimentos e roupas aos desabrigados. ''Não podemos esperar tudo do poder público'', disse a professora Maria Alves, uma das coordenadoras do movimento. Histórias de solidariedade multiplicaram-se nas redes sociais, embora o país inteiro acompanhasse as imagens com apreensão.
+
+Especialistas ouvidos pela reportagem explicam que a prevenção é possível e relativamente fácil: mapear áreas de risco, manter sistemas de alerta em funcionamento e treinar moradores para agir nas primeiras horas de uma emergência. Para eles, o país já dispõe de conhecimento técnico suficiente; falta, muitas vezes, transformar esse conhecimento em políticas públicas permanentes.
+
+A partir do trecho ''Segundo a prefeitura, responsável pela contratação das equipes de resgate, o atraso decorreu da falta de barcos e de veículos apropriados'', julgue os itens abaixo:
+I. Em ''decorreu da falta'', o verbo ''decorrer'' foi empregado como transitivo direto, sem preposição.
+II. As vírgulas isolam um termo de valor explicativo que qualifica ''a prefeitura''.
+III. O vocábulo ''Segundo'', no contexto, introduz uma relação de causa.
+Marque a opção CORRETA:', '["Somente o item I está correto.","Somente o item II está correto.","Somente o item III está correto.","Todos os itens estão corretos.","Todos os itens estão incorretos."]'::jsonb, 1, 'Somente o item II está correto: as vírgulas isolam ''responsável pela contratação das equipes de resgate'', explicação sobre a prefeitura. ''Decorrer de'' é transitivo indireto (rege a preposição ''de''), e ''Segundo'' indica conformidade, não causa.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl38', 'pt-leitura', 'Difícil', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+Enchentes no Piauí: solidariedade e críticas a demora no auxílio às vítimas
+
+Nas últimas semanas, as fortes chuvas que atingiram o município deixaram centenas de famílias desabrigadas. A Defesa Civil, que havia sido avisada com antecedência, organizou abrigos em escolas e ginásios, mas o auxílio às vítimas chegou lentamente. Moradores afirmam que vários bairros permaneceram sem energia elétrica por mais de três dias e que ninguém esperava uma cheia daquele nível. No último dia 5, o rio que corta a cidade atingiu a maior cota já registrada.
+
+Segundo a prefeitura, responsável pela contratação das equipes de resgate, o atraso decorreu da falta de barcos e de veículos apropriados. Ainda assim, voluntários de cidades vizinhas passaram a organizar campanhas de doação e distribuíram água, alimentos e roupas aos desabrigados. ''Não podemos esperar tudo do poder público'', disse a professora Maria Alves, uma das coordenadoras do movimento. Histórias de solidariedade multiplicaram-se nas redes sociais, embora o país inteiro acompanhasse as imagens com apreensão.
+
+Especialistas ouvidos pela reportagem explicam que a prevenção é possível e relativamente fácil: mapear áreas de risco, manter sistemas de alerta em funcionamento e treinar moradores para agir nas primeiras horas de uma emergência. Para eles, o país já dispõe de conhecimento técnico suficiente; falta, muitas vezes, transformar esse conhecimento em políticas públicas permanentes.
+
+A partir do trecho ''Para eles, o país já dispõe de conhecimento técnico suficiente; falta, muitas vezes, transformar esse conhecimento em políticas públicas permanentes'', julgue os itens abaixo:
+I. Em ''dispõe de conhecimento'', o verbo ''dispor'' está empregado como transitivo direto.
+II. As vírgulas em ''falta, muitas vezes, transformar'' isolam a locução adverbial ''muitas vezes'', deslocada.
+III. Em ''transformar esse conhecimento em políticas públicas'', o termo ''políticas públicas permanentes'' é o sujeito do verbo ''transformar''.
+Marque a opção CORRETA:', '["Somente o item I está correto.","Somente o item II está correto.","Somente o item III está correto.","Todos os itens estão corretos.","Todos os itens estão incorretos."]'::jsonb, 1, 'Somente o item II está correto. ''Dispor de'' é transitivo indireto (rege a preposição ''de''); em ''transformar esse conhecimento em políticas públicas'', ''políticas públicas permanentes'' é complemento preposicionado do verbo, e o sujeito de ''falta'' é a oração ''transformar esse conhecimento em políticas públicas permanentes''.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl39', 'pt-leitura', 'Fácil', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+Enchentes no Piauí: solidariedade e críticas a demora no auxílio às vítimas
+
+Nas últimas semanas, as fortes chuvas que atingiram o município deixaram centenas de famílias desabrigadas. A Defesa Civil, que havia sido avisada com antecedência, organizou abrigos em escolas e ginásios, mas o auxílio às vítimas chegou lentamente. Moradores afirmam que vários bairros permaneceram sem energia elétrica por mais de três dias e que ninguém esperava uma cheia daquele nível. No último dia 5, o rio que corta a cidade atingiu a maior cota já registrada.
+
+Segundo a prefeitura, responsável pela contratação das equipes de resgate, o atraso decorreu da falta de barcos e de veículos apropriados. Ainda assim, voluntários de cidades vizinhas passaram a organizar campanhas de doação e distribuíram água, alimentos e roupas aos desabrigados. ''Não podemos esperar tudo do poder público'', disse a professora Maria Alves, uma das coordenadoras do movimento. Histórias de solidariedade multiplicaram-se nas redes sociais, embora o país inteiro acompanhasse as imagens com apreensão.
+
+Especialistas ouvidos pela reportagem explicam que a prevenção é possível e relativamente fácil: mapear áreas de risco, manter sistemas de alerta em funcionamento e treinar moradores para agir nas primeiras horas de uma emergência. Para eles, o país já dispõe de conhecimento técnico suficiente; falta, muitas vezes, transformar esse conhecimento em políticas públicas permanentes.
+
+No trecho ''Histórias de solidariedade multiplicaram-se nas redes sociais, embora o país inteiro acompanhasse as imagens com apreensão'', o conectivo ''embora'' introduz uma ideia de:', '["concessão.","causa.","conclusão.","finalidade.","comparação."]'::jsonb, 0, '''Embora'' é conjunção subordinativa concessiva: admite um fato contrário ao que se poderia esperar (mesmo que o país acompanhasse tudo com apreensão, as histórias de solidariedade se multiplicaram).')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl40', 'pt-leitura', 'Médio', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+Enchentes no Piauí: solidariedade e críticas a demora no auxílio às vítimas
+
+Nas últimas semanas, as fortes chuvas que atingiram o município deixaram centenas de famílias desabrigadas. A Defesa Civil, que havia sido avisada com antecedência, organizou abrigos em escolas e ginásios, mas o auxílio às vítimas chegou lentamente. Moradores afirmam que vários bairros permaneceram sem energia elétrica por mais de três dias e que ninguém esperava uma cheia daquele nível. No último dia 5, o rio que corta a cidade atingiu a maior cota já registrada.
+
+Segundo a prefeitura, responsável pela contratação das equipes de resgate, o atraso decorreu da falta de barcos e de veículos apropriados. Ainda assim, voluntários de cidades vizinhas passaram a organizar campanhas de doação e distribuíram água, alimentos e roupas aos desabrigados. ''Não podemos esperar tudo do poder público'', disse a professora Maria Alves, uma das coordenadoras do movimento. Histórias de solidariedade multiplicaram-se nas redes sociais, embora o país inteiro acompanhasse as imagens com apreensão.
+
+Especialistas ouvidos pela reportagem explicam que a prevenção é possível e relativamente fácil: mapear áreas de risco, manter sistemas de alerta em funcionamento e treinar moradores para agir nas primeiras horas de uma emergência. Para eles, o país já dispõe de conhecimento técnico suficiente; falta, muitas vezes, transformar esse conhecimento em políticas públicas permanentes.
+
+No trecho ''Para eles, o país já dispõe de conhecimento técnico suficiente'', o pronome ''eles'' retoma:', '["os especialistas ouvidos pela reportagem.","os voluntários de cidades vizinhas.","os moradores dos bairros atingidos.","as equipes de resgate contratadas pela prefeitura.","as famílias desabrigadas."]'::jsonb, 0, 'O parágrafo anterior diz ''Especialistas ouvidos pela reportagem explicam que...''. O pronome ''eles'' retoma esse grupo: são os especialistas que defendem a prevenção e afirmam que falta transformar conhecimento em políticas públicas.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl41', 'pt-leitura', 'Médio', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+Inclusão digital de idosos: um direito, que ainda precisa sair do papel
+
+Nas últimas décadas, o acesso a serviços bancários, à marcação de consultas de saúde e até à compra de passagens passou a depender de aplicativos e sítios eletrônicos. Para milhões de idosos, essa mudança, aparentemente simples, transformou-se em obstáculo diário. Muitos não têm familiaridade com telas, ícones e senhas, embora saibam usar o celular para telefonar e trocar mensagens; também raramente contam com apoio para resolver dúvidas.
+
+Pesquisadores da área de educação defendem que a inclusão digital não se resume a distribuir aparelhos. É preciso oferecer formação contínua, com linguagem acessível e acompanhamento, pois o aprendizado de novas ferramentas exige paciência e prática. Em centros comunitários de várias cidades, oficinas gratuitas ensinam, passo a passo, desde como acessar a internet até como evitar golpes virtuais. Para os instrutores, embora pareça fácil aos mais jovens, manusear aplicativos exige tempo e repetição.
+
+Os resultados, segundo os organizadores, aparecem rapidamente: participantes passam a resolver sozinhos tarefas que antes dependiam de filhos ou vizinhos. Além disso, ganham autonomia para consultar resultados de exames, pagar contas e conversar com familiares distantes. A tecnologia, nesse contexto, deixa de ser obstáculo e torna-se instrumento de cidadania.
+
+No título do texto, há um desvio quanto:', '["ao uso de pontuação.","ao uso de letra maiúscula.","ao uso de letra minúscula.","ao uso da crase.","à concordância nominal."]'::jsonb, 0, 'No título, a vírgula antes de ''que ainda precisa sair do papel'' separa indevidamente o termo ''um direito'' de sua oração adjetiva restritiva; nesse caso, não se usa vírgula. Não há erro de crase, concordância nem de maiúsculas/minúsculas.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl42', 'pt-leitura', 'Fácil', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+Inclusão digital de idosos: um direito, que ainda precisa sair do papel
+
+Nas últimas décadas, o acesso a serviços bancários, à marcação de consultas de saúde e até à compra de passagens passou a depender de aplicativos e sítios eletrônicos. Para milhões de idosos, essa mudança, aparentemente simples, transformou-se em obstáculo diário. Muitos não têm familiaridade com telas, ícones e senhas, embora saibam usar o celular para telefonar e trocar mensagens; também raramente contam com apoio para resolver dúvidas.
+
+Pesquisadores da área de educação defendem que a inclusão digital não se resume a distribuir aparelhos. É preciso oferecer formação contínua, com linguagem acessível e acompanhamento, pois o aprendizado de novas ferramentas exige paciência e prática. Em centros comunitários de várias cidades, oficinas gratuitas ensinam, passo a passo, desde como acessar a internet até como evitar golpes virtuais. Para os instrutores, embora pareça fácil aos mais jovens, manusear aplicativos exige tempo e repetição.
+
+Os resultados, segundo os organizadores, aparecem rapidamente: participantes passam a resolver sozinhos tarefas que antes dependiam de filhos ou vizinhos. Além disso, ganham autonomia para consultar resultados de exames, pagar contas e conversar com familiares distantes. A tecnologia, nesse contexto, deixa de ser obstáculo e torna-se instrumento de cidadania.
+
+O assunto principal do texto é:', '["os golpes virtuais aplicados em centros comunitários.","as dificuldades dos idosos no uso de tecnologias digitais e a importância da inclusão digital.","a substituição do atendimento presencial por aplicativos bancários.","o uso do celular exclusivamente para telefonar e trocar mensagens.","a criação de novos aplicativos voltados apenas para crianças."]'::jsonb, 1, 'O texto trata dos obstáculos enfrentados por idosos diante da digitalização de serviços e defende a inclusão digital por meio de formação contínua e acompanhamento. As demais alternativas focalizam detalhes ou não são sustentadas pelo texto.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl43', 'pt-leitura', 'Difícil', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+Inclusão digital de idosos: um direito, que ainda precisa sair do papel
+
+Nas últimas décadas, o acesso a serviços bancários, à marcação de consultas de saúde e até à compra de passagens passou a depender de aplicativos e sítios eletrônicos. Para milhões de idosos, essa mudança, aparentemente simples, transformou-se em obstáculo diário. Muitos não têm familiaridade com telas, ícones e senhas, embora saibam usar o celular para telefonar e trocar mensagens; também raramente contam com apoio para resolver dúvidas.
+
+Pesquisadores da área de educação defendem que a inclusão digital não se resume a distribuir aparelhos. É preciso oferecer formação contínua, com linguagem acessível e acompanhamento, pois o aprendizado de novas ferramentas exige paciência e prática. Em centros comunitários de várias cidades, oficinas gratuitas ensinam, passo a passo, desde como acessar a internet até como evitar golpes virtuais. Para os instrutores, embora pareça fácil aos mais jovens, manusear aplicativos exige tempo e repetição.
+
+Os resultados, segundo os organizadores, aparecem rapidamente: participantes passam a resolver sozinhos tarefas que antes dependiam de filhos ou vizinhos. Além disso, ganham autonomia para consultar resultados de exames, pagar contas e conversar com familiares distantes. A tecnologia, nesse contexto, deixa de ser obstáculo e torna-se instrumento de cidadania.
+
+Levando-se em conta o trecho ''o acesso a serviços bancários, à marcação de consultas de saúde e até à compra de passagens passou a depender de aplicativos e sítios eletrônicos'', julgue os itens abaixo:
+I. Em ''o acesso a serviços bancários'', o ''a'' deveria receber acento grave, pois ''serviços'' está no plural.
+II. Em ''à marcação de consultas de saúde'', o acento grave está incorreto, pois ''marcação'' é palavra masculina.
+III. A forma verbal ''passou'', em ''passou a depender'', concorda com o sujeito ''o acesso'', que está colocado antes do verbo.
+Marque a opção CORRETA:', '["Somente o item I está correto.","Somente o item II está correto.","Somente o item III está correto.","Todos os itens estão corretos.","Todos os itens estão incorretos."]'::jsonb, 2, 'Somente o item III está correto. Em ''acesso a serviços bancários'' não há crase porque ''a'' é apenas preposição (não há artigo feminino); ''marcação'' é substantivo feminino, de modo que ''à marcação'' está correto; o sujeito de ''passou'' é ''o acesso'' (singular).')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl44', 'pt-leitura', 'Médio', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+Inclusão digital de idosos: um direito, que ainda precisa sair do papel
+
+Nas últimas décadas, o acesso a serviços bancários, à marcação de consultas de saúde e até à compra de passagens passou a depender de aplicativos e sítios eletrônicos. Para milhões de idosos, essa mudança, aparentemente simples, transformou-se em obstáculo diário. Muitos não têm familiaridade com telas, ícones e senhas, embora saibam usar o celular para telefonar e trocar mensagens; também raramente contam com apoio para resolver dúvidas.
+
+Pesquisadores da área de educação defendem que a inclusão digital não se resume a distribuir aparelhos. É preciso oferecer formação contínua, com linguagem acessível e acompanhamento, pois o aprendizado de novas ferramentas exige paciência e prática. Em centros comunitários de várias cidades, oficinas gratuitas ensinam, passo a passo, desde como acessar a internet até como evitar golpes virtuais. Para os instrutores, embora pareça fácil aos mais jovens, manusear aplicativos exige tempo e repetição.
+
+Os resultados, segundo os organizadores, aparecem rapidamente: participantes passam a resolver sozinhos tarefas que antes dependiam de filhos ou vizinhos. Além disso, ganham autonomia para consultar resultados de exames, pagar contas e conversar com familiares distantes. A tecnologia, nesse contexto, deixa de ser obstáculo e torna-se instrumento de cidadania.
+
+No trecho ''oficinas gratuitas ensinam, passo a passo, desde como acessar a internet até como evitar golpes virtuais'', as vírgulas que isolam ''passo a passo'' têm função de:', '["isolar aposto explicativo.","isolar expressão adverbial intercalada de valor modal.","separar orações coordenadas.","isolar vocativo.","indicar enumeração de itens."]'::jsonb, 1, '''Passo a passo'' é locução adverbial de modo, deslocada no meio da oração; as vírgulas isolam esse termo intercalado. Não é aposto, vocativo nem enumeração.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl45', 'pt-leitura', 'Médio', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+Inclusão digital de idosos: um direito, que ainda precisa sair do papel
+
+Nas últimas décadas, o acesso a serviços bancários, à marcação de consultas de saúde e até à compra de passagens passou a depender de aplicativos e sítios eletrônicos. Para milhões de idosos, essa mudança, aparentemente simples, transformou-se em obstáculo diário. Muitos não têm familiaridade com telas, ícones e senhas, embora saibam usar o celular para telefonar e trocar mensagens; também raramente contam com apoio para resolver dúvidas.
+
+Pesquisadores da área de educação defendem que a inclusão digital não se resume a distribuir aparelhos. É preciso oferecer formação contínua, com linguagem acessível e acompanhamento, pois o aprendizado de novas ferramentas exige paciência e prática. Em centros comunitários de várias cidades, oficinas gratuitas ensinam, passo a passo, desde como acessar a internet até como evitar golpes virtuais. Para os instrutores, embora pareça fácil aos mais jovens, manusear aplicativos exige tempo e repetição.
+
+Os resultados, segundo os organizadores, aparecem rapidamente: participantes passam a resolver sozinhos tarefas que antes dependiam de filhos ou vizinhos. Além disso, ganham autonomia para consultar resultados de exames, pagar contas e conversar com familiares distantes. A tecnologia, nesse contexto, deixa de ser obstáculo e torna-se instrumento de cidadania.
+
+A única palavra abaixo que é acentuada exatamente pela mesma regra de ''acessível'' é:', '["sítios","paciência","também","fácil","saúde"]'::jsonb, 3, '''acessível'' e ''fácil'' são paroxítonas terminadas em L. ''sítios'' e ''paciência'' são paroxítonas terminadas em ditongo; ''também'' é oxítona terminada em EM; ''saúde'' é acentuada por apresentar hiato com U tônico.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl46', 'pt-leitura', 'Médio', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+Inclusão digital de idosos: um direito, que ainda precisa sair do papel
+
+Nas últimas décadas, o acesso a serviços bancários, à marcação de consultas de saúde e até à compra de passagens passou a depender de aplicativos e sítios eletrônicos. Para milhões de idosos, essa mudança, aparentemente simples, transformou-se em obstáculo diário. Muitos não têm familiaridade com telas, ícones e senhas, embora saibam usar o celular para telefonar e trocar mensagens; também raramente contam com apoio para resolver dúvidas.
+
+Pesquisadores da área de educação defendem que a inclusão digital não se resume a distribuir aparelhos. É preciso oferecer formação contínua, com linguagem acessível e acompanhamento, pois o aprendizado de novas ferramentas exige paciência e prática. Em centros comunitários de várias cidades, oficinas gratuitas ensinam, passo a passo, desde como acessar a internet até como evitar golpes virtuais. Para os instrutores, embora pareça fácil aos mais jovens, manusear aplicativos exige tempo e repetição.
+
+Os resultados, segundo os organizadores, aparecem rapidamente: participantes passam a resolver sozinhos tarefas que antes dependiam de filhos ou vizinhos. Além disso, ganham autonomia para consultar resultados de exames, pagar contas e conversar com familiares distantes. A tecnologia, nesse contexto, deixa de ser obstáculo e torna-se instrumento de cidadania.
+
+A partir do trecho ''Pesquisadores da área de educação defendem que a inclusão digital não se resume a distribuir aparelhos'', julgue os itens abaixo:
+I. Em ''não se resume'', o pronome ''se'' está em posição proclítica, atraído pelo advérbio de negação ''não''.
+II. A forma verbal ''defendem'' tem como sujeito ''Pesquisadores da área de educação''.
+III. A oração introduzida por ''que'' completa o sentido do verbo ''defendem'', funcionando como objeto direto.
+Marque a opção CORRETA:', '["Somente o item I está correto.","Somente o item II está correto.","Somente o item III está correto.","Todos os itens estão corretos.","Todos os itens estão incorretos."]'::jsonb, 3, 'Os três itens estão corretos: a negação atrai o pronome oblíquo (''não se resume''); ''Pesquisadores da área de educação'' é o sujeito de ''defendem''; e ''que a inclusão digital não se resume a distribuir aparelhos'' é oração subordinada substantiva objetiva direta.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl47', 'pt-leitura', 'Médio', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+Inclusão digital de idosos: um direito, que ainda precisa sair do papel
+
+Nas últimas décadas, o acesso a serviços bancários, à marcação de consultas de saúde e até à compra de passagens passou a depender de aplicativos e sítios eletrônicos. Para milhões de idosos, essa mudança, aparentemente simples, transformou-se em obstáculo diário. Muitos não têm familiaridade com telas, ícones e senhas, embora saibam usar o celular para telefonar e trocar mensagens; também raramente contam com apoio para resolver dúvidas.
+
+Pesquisadores da área de educação defendem que a inclusão digital não se resume a distribuir aparelhos. É preciso oferecer formação contínua, com linguagem acessível e acompanhamento, pois o aprendizado de novas ferramentas exige paciência e prática. Em centros comunitários de várias cidades, oficinas gratuitas ensinam, passo a passo, desde como acessar a internet até como evitar golpes virtuais. Para os instrutores, embora pareça fácil aos mais jovens, manusear aplicativos exige tempo e repetição.
+
+Os resultados, segundo os organizadores, aparecem rapidamente: participantes passam a resolver sozinhos tarefas que antes dependiam de filhos ou vizinhos. Além disso, ganham autonomia para consultar resultados de exames, pagar contas e conversar com familiares distantes. A tecnologia, nesse contexto, deixa de ser obstáculo e torna-se instrumento de cidadania.
+
+A partir do trecho ''Os resultados, segundo os organizadores, aparecem rapidamente: participantes passam a resolver sozinhos tarefas que antes dependiam de filhos ou vizinhos'', julgue os itens abaixo:
+I. Em ''passam a resolver'', o ''a'' é preposição, sem acento grave, por anteceder verbo no infinitivo.
+II. As vírgulas em ''Os resultados, segundo os organizadores, aparecem rapidamente'' isolam o sujeito da oração principal.
+III. Em ''tarefas que antes dependiam de filhos ou vizinhos'', o pronome relativo ''que'' retoma ''filhos ou vizinhos''.
+Marque a opção CORRETA:', '["Somente o item I está correto.","Somente o item II está correto.","Somente o item III está correto.","Todos os itens estão corretos.","Todos os itens estão incorretos."]'::jsonb, 0, 'Somente o item I está correto. As vírgulas isolam o adjunto adverbial de conformidade ''segundo os organizadores''; o pronome relativo ''que'' retoma ''tarefas'' (sujeito de ''dependiam''), e não ''filhos ou vizinhos''.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl48', 'pt-leitura', 'Fácil', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+Inclusão digital de idosos: um direito, que ainda precisa sair do papel
+
+Nas últimas décadas, o acesso a serviços bancários, à marcação de consultas de saúde e até à compra de passagens passou a depender de aplicativos e sítios eletrônicos. Para milhões de idosos, essa mudança, aparentemente simples, transformou-se em obstáculo diário. Muitos não têm familiaridade com telas, ícones e senhas, embora saibam usar o celular para telefonar e trocar mensagens; também raramente contam com apoio para resolver dúvidas.
+
+Pesquisadores da área de educação defendem que a inclusão digital não se resume a distribuir aparelhos. É preciso oferecer formação contínua, com linguagem acessível e acompanhamento, pois o aprendizado de novas ferramentas exige paciência e prática. Em centros comunitários de várias cidades, oficinas gratuitas ensinam, passo a passo, desde como acessar a internet até como evitar golpes virtuais. Para os instrutores, embora pareça fácil aos mais jovens, manusear aplicativos exige tempo e repetição.
+
+Os resultados, segundo os organizadores, aparecem rapidamente: participantes passam a resolver sozinhos tarefas que antes dependiam de filhos ou vizinhos. Além disso, ganham autonomia para consultar resultados de exames, pagar contas e conversar com familiares distantes. A tecnologia, nesse contexto, deixa de ser obstáculo e torna-se instrumento de cidadania.
+
+A partir do trecho ''Muitos não têm familiaridade com telas, ícones e senhas, embora saibam usar o celular para telefonar e trocar mensagens'', julgue os itens abaixo:
+I. Em ''Muitos não têm familiaridade'', ''Muitos'' está substantivado e funciona como sujeito; o verbo ''ter'' está na terceira pessoa do plural.
+II. O conectivo ''embora'' introduz oração subordinada adverbial concessiva, e a forma ''saibam'' está no presente do subjuntivo.
+III. A expressão ''para telefonar e trocar mensagens'' introduz uma ideia de finalidade em relação ao uso do celular.
+Marque a opção CORRETA:', '["Somente o item I está correto.","Somente o item II está correto.","Somente o item III está correto.","Todos os itens estão corretos.","Todos os itens estão incorretos."]'::jsonb, 3, 'Os três itens estão corretos: ''Muitos'' é sujeito e o verbo concorda com ele; ''embora'' é conjunção concessiva e exige o subjuntivo (''saibam''); ''para + infinitivo'' expressa finalidade.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl49', 'pt-leitura', 'Fácil', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+Inclusão digital de idosos: um direito, que ainda precisa sair do papel
+
+Nas últimas décadas, o acesso a serviços bancários, à marcação de consultas de saúde e até à compra de passagens passou a depender de aplicativos e sítios eletrônicos. Para milhões de idosos, essa mudança, aparentemente simples, transformou-se em obstáculo diário. Muitos não têm familiaridade com telas, ícones e senhas, embora saibam usar o celular para telefonar e trocar mensagens; também raramente contam com apoio para resolver dúvidas.
+
+Pesquisadores da área de educação defendem que a inclusão digital não se resume a distribuir aparelhos. É preciso oferecer formação contínua, com linguagem acessível e acompanhamento, pois o aprendizado de novas ferramentas exige paciência e prática. Em centros comunitários de várias cidades, oficinas gratuitas ensinam, passo a passo, desde como acessar a internet até como evitar golpes virtuais. Para os instrutores, embora pareça fácil aos mais jovens, manusear aplicativos exige tempo e repetição.
+
+Os resultados, segundo os organizadores, aparecem rapidamente: participantes passam a resolver sozinhos tarefas que antes dependiam de filhos ou vizinhos. Além disso, ganham autonomia para consultar resultados de exames, pagar contas e conversar com familiares distantes. A tecnologia, nesse contexto, deixa de ser obstáculo e torna-se instrumento de cidadania.
+
+No trecho ''Os resultados, segundo os organizadores, aparecem rapidamente'', a expressão ''segundo os organizadores'' indica que a informação é:', '["atribuída aos organizadores do projeto.","contestada pelos pesquisadores da área de educação.","desconhecida pelos participantes das oficinas.","dirigida apenas aos familiares dos idosos.","comprovada por dados oficiais do governo."]'::jsonb, 0, '''Segundo os organizadores'' é um adjunto adverbial de conformidade que atribui a informação a eles (conforme dizem os organizadores), sem indicar contestação nem comprovação oficial.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl50', 'pt-leitura', 'Médio', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+Inclusão digital de idosos: um direito, que ainda precisa sair do papel
+
+Nas últimas décadas, o acesso a serviços bancários, à marcação de consultas de saúde e até à compra de passagens passou a depender de aplicativos e sítios eletrônicos. Para milhões de idosos, essa mudança, aparentemente simples, transformou-se em obstáculo diário. Muitos não têm familiaridade com telas, ícones e senhas, embora saibam usar o celular para telefonar e trocar mensagens; também raramente contam com apoio para resolver dúvidas.
+
+Pesquisadores da área de educação defendem que a inclusão digital não se resume a distribuir aparelhos. É preciso oferecer formação contínua, com linguagem acessível e acompanhamento, pois o aprendizado de novas ferramentas exige paciência e prática. Em centros comunitários de várias cidades, oficinas gratuitas ensinam, passo a passo, desde como acessar a internet até como evitar golpes virtuais. Para os instrutores, embora pareça fácil aos mais jovens, manusear aplicativos exige tempo e repetição.
+
+Os resultados, segundo os organizadores, aparecem rapidamente: participantes passam a resolver sozinhos tarefas que antes dependiam de filhos ou vizinhos. Além disso, ganham autonomia para consultar resultados de exames, pagar contas e conversar com familiares distantes. A tecnologia, nesse contexto, deixa de ser obstáculo e torna-se instrumento de cidadania.
+
+No trecho ''A tecnologia, nesse contexto, deixa de ser obstáculo e torna-se instrumento de cidadania'', a expressão ''nesse contexto'' retoma:', '["o conjunto de oficinas e resultados de inclusão digital descritos no texto.","a criação de novos aplicativos bancários.","as dificuldades financeiras dos centros comunitários.","o uso do celular apenas para telefonar.","a substituição dos instrutores por familiares."]'::jsonb, 0, '''Nesse contexto'' remete ao quadro apresentado no texto: oficinas gratuitas que ensinam o uso das tecnologias e resultados positivos, como autonomia para resolver tarefas do dia a dia. Nesse cenário, a tecnologia deixa de ser obstáculo.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl51', 'pt-leitura', 'Médio', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+Biblioteca escolar: a leitura que Transforma a sala de aula
+
+Em muitas escolas públicas, a biblioteca ainda é vista como um espaço secundário, quase sempre fechado ou utilizado apenas para guardar livros. Essa realidade, no entanto, vem mudando em unidades que transformaram o ambiente em ponto de encontro da comunidade escolar. Ali, alunos dos anos finais do ensino fundamental participam de rodas de leitura, clubes do livro e oficinas de escrita criativa.
+
+Coordenadoras desses projetos afirmam que o incentivo à leitura não depende apenas da quantidade de títulos disponíveis. O exemplo dos professores, o acesso livre às prateleiras e a possibilidade de escolher o que ler são fatores decisivos para formar leitores autônomos. Quando a criança percebe que sua opinião sobre um livro é valorizada, passa a enxergar a leitura como atividade prazerosa, e não como obrigação. É possível, assim, tornar a experiência de ler algo fácil e coletivo.
+
+Os benefícios, porém, não se limitam ao desempenho em língua portuguesa. Estudos mostram que leitores assíduos ampliam o vocabulário, compreendem melhor diferentes áreas do conhecimento e desenvolvem maior capacidade de argumentação. Para as coordenadoras, investir em bibliotecas escolares ativas é, antes de tudo, garantir um direito de aprendizagem.
+
+No título do texto, há um desvio quanto:', '["ao uso de pontuação.","ao uso de letra maiúscula.","ao uso de letra minúscula.","ao uso da crase.","à concordância nominal."]'::jsonb, 1, 'No título, o verbo ''Transforma'' está indevidamente com inicial maiúscula: no meio do título, só se usa maiúscula em nomes próprios. O restante do título está adequado.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl52', 'pt-leitura', 'Fácil', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+Biblioteca escolar: a leitura que Transforma a sala de aula
+
+Em muitas escolas públicas, a biblioteca ainda é vista como um espaço secundário, quase sempre fechado ou utilizado apenas para guardar livros. Essa realidade, no entanto, vem mudando em unidades que transformaram o ambiente em ponto de encontro da comunidade escolar. Ali, alunos dos anos finais do ensino fundamental participam de rodas de leitura, clubes do livro e oficinas de escrita criativa.
+
+Coordenadoras desses projetos afirmam que o incentivo à leitura não depende apenas da quantidade de títulos disponíveis. O exemplo dos professores, o acesso livre às prateleiras e a possibilidade de escolher o que ler são fatores decisivos para formar leitores autônomos. Quando a criança percebe que sua opinião sobre um livro é valorizada, passa a enxergar a leitura como atividade prazerosa, e não como obrigação. É possível, assim, tornar a experiência de ler algo fácil e coletivo.
+
+Os benefícios, porém, não se limitam ao desempenho em língua portuguesa. Estudos mostram que leitores assíduos ampliam o vocabulário, compreendem melhor diferentes áreas do conhecimento e desenvolvem maior capacidade de argumentação. Para as coordenadoras, investir em bibliotecas escolares ativas é, antes de tudo, garantir um direito de aprendizagem.
+
+O assunto principal do texto é:', '["a importância das bibliotecas escolares ativas para a formação de leitores.","a reforma dos prédios onde funcionam bibliotecas.","a obrigatoriedade da leitura de clássicos na escola.","o baixo desempenho dos alunos em língua portuguesa.","a quantidade de livros comprados pelas escolas."]'::jsonb, 0, 'O texto destaca como bibliotecas escolares ativas, com rodas de leitura, acesso livre e valorização da opinião dos alunos, contribuem para formar leitores autônomos e trazem benefícios para diversas áreas. As demais alternativas não correspondem à ideia central.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl53', 'pt-leitura', 'Médio', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+Biblioteca escolar: a leitura que Transforma a sala de aula
+
+Em muitas escolas públicas, a biblioteca ainda é vista como um espaço secundário, quase sempre fechado ou utilizado apenas para guardar livros. Essa realidade, no entanto, vem mudando em unidades que transformaram o ambiente em ponto de encontro da comunidade escolar. Ali, alunos dos anos finais do ensino fundamental participam de rodas de leitura, clubes do livro e oficinas de escrita criativa.
+
+Coordenadoras desses projetos afirmam que o incentivo à leitura não depende apenas da quantidade de títulos disponíveis. O exemplo dos professores, o acesso livre às prateleiras e a possibilidade de escolher o que ler são fatores decisivos para formar leitores autônomos. Quando a criança percebe que sua opinião sobre um livro é valorizada, passa a enxergar a leitura como atividade prazerosa, e não como obrigação. É possível, assim, tornar a experiência de ler algo fácil e coletivo.
+
+Os benefícios, porém, não se limitam ao desempenho em língua portuguesa. Estudos mostram que leitores assíduos ampliam o vocabulário, compreendem melhor diferentes áreas do conhecimento e desenvolvem maior capacidade de argumentação. Para as coordenadoras, investir em bibliotecas escolares ativas é, antes de tudo, garantir um direito de aprendizagem.
+
+Levando-se em conta o trecho ''Em muitas escolas públicas, a biblioteca ainda é vista como um espaço secundário, quase sempre fechado ou utilizado apenas para guardar livros'', julgue os itens abaixo:
+I. A locução ''é vista'' é uma construção passiva, em que ''a biblioteca'' é o sujeito paciente.
+II. A vírgula após ''públicas'' isola o sujeito ''a biblioteca'' do predicado.
+III. O adjetivo ''fechado'' deveria estar no feminino (''fechada'') para concordar com ''a biblioteca''.
+Marque a opção CORRETA:', '["Somente o item I está correto.","Somente o item II está correto.","Somente o item III está correto.","Todos os itens estão corretos.","Todos os itens estão incorretos."]'::jsonb, 0, 'Somente o item I está correto: ''é vista'' é voz passiva analítica e ''a biblioteca'' é sujeito paciente. A vírgula após ''públicas'' isola o adjunto adverbial deslocado ''Em muitas escolas públicas''; ''fechado'' concorda com ''um espaço secundário'', e não com ''a biblioteca''.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl54', 'pt-leitura', 'Médio', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+Biblioteca escolar: a leitura que Transforma a sala de aula
+
+Em muitas escolas públicas, a biblioteca ainda é vista como um espaço secundário, quase sempre fechado ou utilizado apenas para guardar livros. Essa realidade, no entanto, vem mudando em unidades que transformaram o ambiente em ponto de encontro da comunidade escolar. Ali, alunos dos anos finais do ensino fundamental participam de rodas de leitura, clubes do livro e oficinas de escrita criativa.
+
+Coordenadoras desses projetos afirmam que o incentivo à leitura não depende apenas da quantidade de títulos disponíveis. O exemplo dos professores, o acesso livre às prateleiras e a possibilidade de escolher o que ler são fatores decisivos para formar leitores autônomos. Quando a criança percebe que sua opinião sobre um livro é valorizada, passa a enxergar a leitura como atividade prazerosa, e não como obrigação. É possível, assim, tornar a experiência de ler algo fácil e coletivo.
+
+Os benefícios, porém, não se limitam ao desempenho em língua portuguesa. Estudos mostram que leitores assíduos ampliam o vocabulário, compreendem melhor diferentes áreas do conhecimento e desenvolvem maior capacidade de argumentação. Para as coordenadoras, investir em bibliotecas escolares ativas é, antes de tudo, garantir um direito de aprendizagem.
+
+No trecho ''Essa realidade, no entanto, vem mudando em unidades que transformaram o ambiente em ponto de encontro da comunidade escolar'', as vírgulas que isolam ''no entanto'' têm função de:', '["isolar vocativo.","separar orações coordenadas.","isolar conectivo de oposição deslocado.","indicar enumeração.","isolar aposto explicativo."]'::jsonb, 2, '''No entanto'' é um conectivo de oposição/contraste deslocado no interior da oração; as vírgulas isolam esse conectivo. Não há vocativo, aposto nem enumeração.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl55', 'pt-leitura', 'Médio', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+Biblioteca escolar: a leitura que Transforma a sala de aula
+
+Em muitas escolas públicas, a biblioteca ainda é vista como um espaço secundário, quase sempre fechado ou utilizado apenas para guardar livros. Essa realidade, no entanto, vem mudando em unidades que transformaram o ambiente em ponto de encontro da comunidade escolar. Ali, alunos dos anos finais do ensino fundamental participam de rodas de leitura, clubes do livro e oficinas de escrita criativa.
+
+Coordenadoras desses projetos afirmam que o incentivo à leitura não depende apenas da quantidade de títulos disponíveis. O exemplo dos professores, o acesso livre às prateleiras e a possibilidade de escolher o que ler são fatores decisivos para formar leitores autônomos. Quando a criança percebe que sua opinião sobre um livro é valorizada, passa a enxergar a leitura como atividade prazerosa, e não como obrigação. É possível, assim, tornar a experiência de ler algo fácil e coletivo.
+
+Os benefícios, porém, não se limitam ao desempenho em língua portuguesa. Estudos mostram que leitores assíduos ampliam o vocabulário, compreendem melhor diferentes áreas do conhecimento e desenvolvem maior capacidade de argumentação. Para as coordenadoras, investir em bibliotecas escolares ativas é, antes de tudo, garantir um direito de aprendizagem.
+
+A única palavra abaixo que é acentuada exatamente pela mesma regra de ''possível'' é:', '["públicas","secundário","fácil","autônomos","porém"]'::jsonb, 2, '''possível'' e ''fácil'' são paroxítonas terminadas em L. ''públicas'' e ''autônomos'' são proparoxítonas; ''secundário'' é paroxítona terminada em ditongo; ''porém'' é oxítona terminada em EM.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl56', 'pt-leitura', 'Médio', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+Biblioteca escolar: a leitura que Transforma a sala de aula
+
+Em muitas escolas públicas, a biblioteca ainda é vista como um espaço secundário, quase sempre fechado ou utilizado apenas para guardar livros. Essa realidade, no entanto, vem mudando em unidades que transformaram o ambiente em ponto de encontro da comunidade escolar. Ali, alunos dos anos finais do ensino fundamental participam de rodas de leitura, clubes do livro e oficinas de escrita criativa.
+
+Coordenadoras desses projetos afirmam que o incentivo à leitura não depende apenas da quantidade de títulos disponíveis. O exemplo dos professores, o acesso livre às prateleiras e a possibilidade de escolher o que ler são fatores decisivos para formar leitores autônomos. Quando a criança percebe que sua opinião sobre um livro é valorizada, passa a enxergar a leitura como atividade prazerosa, e não como obrigação. É possível, assim, tornar a experiência de ler algo fácil e coletivo.
+
+Os benefícios, porém, não se limitam ao desempenho em língua portuguesa. Estudos mostram que leitores assíduos ampliam o vocabulário, compreendem melhor diferentes áreas do conhecimento e desenvolvem maior capacidade de argumentação. Para as coordenadoras, investir em bibliotecas escolares ativas é, antes de tudo, garantir um direito de aprendizagem.
+
+A partir do trecho ''Ali, alunos dos anos finais do ensino fundamental participam de rodas de leitura, clubes do livro e oficinas de escrita criativa'', julgue os itens abaixo:
+I. O vocábulo ''Ali'' é um advérbio de lugar que retoma a ideia de espaço mencionada no período anterior: a biblioteca escolar.
+II. Os termos ''rodas de leitura'', ''clubes do livro'' e ''oficinas de escrita criativa'' completam o verbo ''participam'' como objetos diretos.
+III. As vírgulas entre ''leitura'', ''livro'' e ''criativa'' isolam um aposto explicativo.
+Marque a opção CORRETA:', '["Somente o item I está correto.","Somente o item II está correto.","Somente o item III está correto.","Todos os itens estão corretos.","Todos os itens estão incorretos."]'::jsonb, 0, 'Somente o item I está correto: ''Ali'' retoma o espaço da biblioteca escolar transformada em ponto de encontro. Os termos coordenados são objetos indiretos (participar DE algo), e as vírgulas separam itens de uma enumeração.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl57', 'pt-leitura', 'Médio', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+Biblioteca escolar: a leitura que Transforma a sala de aula
+
+Em muitas escolas públicas, a biblioteca ainda é vista como um espaço secundário, quase sempre fechado ou utilizado apenas para guardar livros. Essa realidade, no entanto, vem mudando em unidades que transformaram o ambiente em ponto de encontro da comunidade escolar. Ali, alunos dos anos finais do ensino fundamental participam de rodas de leitura, clubes do livro e oficinas de escrita criativa.
+
+Coordenadoras desses projetos afirmam que o incentivo à leitura não depende apenas da quantidade de títulos disponíveis. O exemplo dos professores, o acesso livre às prateleiras e a possibilidade de escolher o que ler são fatores decisivos para formar leitores autônomos. Quando a criança percebe que sua opinião sobre um livro é valorizada, passa a enxergar a leitura como atividade prazerosa, e não como obrigação. É possível, assim, tornar a experiência de ler algo fácil e coletivo.
+
+Os benefícios, porém, não se limitam ao desempenho em língua portuguesa. Estudos mostram que leitores assíduos ampliam o vocabulário, compreendem melhor diferentes áreas do conhecimento e desenvolvem maior capacidade de argumentação. Para as coordenadoras, investir em bibliotecas escolares ativas é, antes de tudo, garantir um direito de aprendizagem.
+
+A partir do trecho ''Quando a criança percebe que sua opinião sobre um livro é valorizada, passa a enxergar a leitura como atividade prazerosa, e não como obrigação'', julgue os itens abaixo:
+I. Em ''passa a enxergar'', o ''a'' é preposição e não recebe acento grave por anteceder verbo no infinitivo.
+II. O conectivo ''Quando'' introduz oração subordinada adverbial temporal.
+III. Em ''e não como obrigação'', o termo ''obrigação'' contrapõe-se a ''atividade prazerosa''.
+Marque a opção CORRETA:', '["Somente o item I está correto.","Somente o item II está correto.","Somente o item III está correto.","Todos os itens estão corretos.","Todos os itens estão incorretos."]'::jsonb, 3, 'Os três itens estão corretos: não há crase antes de infinitivo; ''Quando'' introduz oração adverbial temporal; e a estrutura ''e não como obrigação'' contrapõe ''obrigação'' a ''atividade prazerosa''.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl58', 'pt-leitura', 'Difícil', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+Biblioteca escolar: a leitura que Transforma a sala de aula
+
+Em muitas escolas públicas, a biblioteca ainda é vista como um espaço secundário, quase sempre fechado ou utilizado apenas para guardar livros. Essa realidade, no entanto, vem mudando em unidades que transformaram o ambiente em ponto de encontro da comunidade escolar. Ali, alunos dos anos finais do ensino fundamental participam de rodas de leitura, clubes do livro e oficinas de escrita criativa.
+
+Coordenadoras desses projetos afirmam que o incentivo à leitura não depende apenas da quantidade de títulos disponíveis. O exemplo dos professores, o acesso livre às prateleiras e a possibilidade de escolher o que ler são fatores decisivos para formar leitores autônomos. Quando a criança percebe que sua opinião sobre um livro é valorizada, passa a enxergar a leitura como atividade prazerosa, e não como obrigação. É possível, assim, tornar a experiência de ler algo fácil e coletivo.
+
+Os benefícios, porém, não se limitam ao desempenho em língua portuguesa. Estudos mostram que leitores assíduos ampliam o vocabulário, compreendem melhor diferentes áreas do conhecimento e desenvolvem maior capacidade de argumentação. Para as coordenadoras, investir em bibliotecas escolares ativas é, antes de tudo, garantir um direito de aprendizagem.
+
+A partir do trecho ''Coordenadoras desses projetos afirmam que o incentivo à leitura não depende apenas da quantidade de títulos disponíveis'', julgue os itens abaixo:
+I. Em ''incentivo à leitura'', o acento grave é facultativo.
+II. A forma verbal ''depende'' tem como sujeito ''Coordenadoras desses projetos''.
+III. A oração introduzida por ''que'' em ''afirmam que o incentivo...'' é subordinada adverbial conformativa.
+Marque a opção CORRETA:', '["Somente o item I está correto.","Somente o item II está correto.","Somente o item III está correto.","Todos os itens estão corretos.","Todos os itens estão incorretos."]'::jsonb, 4, 'Todos os itens estão incorretos. Em ''incentivo à leitura'', o acento grave é obrigatório (preposição ''a'' regida por ''incentivo'' + artigo ''a'' de ''leitura''); o sujeito de ''depende'' é ''o incentivo à leitura'' (e o de ''afirmam'' é ''Coordenadoras desses projetos''); a oração introduzida por ''que'' é subordinada substantiva objetiva direta.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl59', 'pt-leitura', 'Fácil', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+Biblioteca escolar: a leitura que Transforma a sala de aula
+
+Em muitas escolas públicas, a biblioteca ainda é vista como um espaço secundário, quase sempre fechado ou utilizado apenas para guardar livros. Essa realidade, no entanto, vem mudando em unidades que transformaram o ambiente em ponto de encontro da comunidade escolar. Ali, alunos dos anos finais do ensino fundamental participam de rodas de leitura, clubes do livro e oficinas de escrita criativa.
+
+Coordenadoras desses projetos afirmam que o incentivo à leitura não depende apenas da quantidade de títulos disponíveis. O exemplo dos professores, o acesso livre às prateleiras e a possibilidade de escolher o que ler são fatores decisivos para formar leitores autônomos. Quando a criança percebe que sua opinião sobre um livro é valorizada, passa a enxergar a leitura como atividade prazerosa, e não como obrigação. É possível, assim, tornar a experiência de ler algo fácil e coletivo.
+
+Os benefícios, porém, não se limitam ao desempenho em língua portuguesa. Estudos mostram que leitores assíduos ampliam o vocabulário, compreendem melhor diferentes áreas do conhecimento e desenvolvem maior capacidade de argumentação. Para as coordenadoras, investir em bibliotecas escolares ativas é, antes de tudo, garantir um direito de aprendizagem.
+
+No trecho ''Os benefícios, porém, não se limitam ao desempenho em língua portuguesa'', o conectivo ''porém'' introduz, em relação ao parágrafo anterior, uma ideia de:', '["explicação.","oposição com ampliação do que foi dito.","causa.","finalidade.","condição."]'::jsonb, 1, '''Porém'' marca oposição/contraste: os benefícios vão além do desempenho em língua portuguesa, ampliando o que foi afirmado antes sobre a leitura prazerosa. Não expressa causa, finalidade nem condição.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl60', 'pt-leitura', 'Médio', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+Biblioteca escolar: a leitura que Transforma a sala de aula
+
+Em muitas escolas públicas, a biblioteca ainda é vista como um espaço secundário, quase sempre fechado ou utilizado apenas para guardar livros. Essa realidade, no entanto, vem mudando em unidades que transformaram o ambiente em ponto de encontro da comunidade escolar. Ali, alunos dos anos finais do ensino fundamental participam de rodas de leitura, clubes do livro e oficinas de escrita criativa.
+
+Coordenadoras desses projetos afirmam que o incentivo à leitura não depende apenas da quantidade de títulos disponíveis. O exemplo dos professores, o acesso livre às prateleiras e a possibilidade de escolher o que ler são fatores decisivos para formar leitores autônomos. Quando a criança percebe que sua opinião sobre um livro é valorizada, passa a enxergar a leitura como atividade prazerosa, e não como obrigação. É possível, assim, tornar a experiência de ler algo fácil e coletivo.
+
+Os benefícios, porém, não se limitam ao desempenho em língua portuguesa. Estudos mostram que leitores assíduos ampliam o vocabulário, compreendem melhor diferentes áreas do conhecimento e desenvolvem maior capacidade de argumentação. Para as coordenadoras, investir em bibliotecas escolares ativas é, antes de tudo, garantir um direito de aprendizagem.
+
+No trecho ''Estudos mostram que leitores assíduos ampliam o vocabulário, compreendem melhor diferentes áreas do conhecimento e desenvolvem maior capacidade de argumentação'', os verbos ''ampliam'', ''compreendem'' e ''desenvolvem'' têm como sujeito:', '["Estudos.","leitores assíduos.","diferentes áreas do conhecimento.","as coordenadoras dos projetos.","os professores."]'::jsonb, 1, 'Os três verbos estão coordenados e têm o mesmo sujeito: ''leitores assíduos'' (aqueles que ampliam o vocabulário, compreendem melhor as áreas do conhecimento e desenvolvem a capacidade de argumentação). ''Estudos'' é sujeito apenas de ''mostram''.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl61', 'pt-leitura', 'Médio', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+inteligência artificial no serviço público: limites e cuidados no uso de algoritmos
+
+Nos últimos anos, prefeituras de diferentes regiões passaram a adotar sistemas de inteligência artificial para agilizar atendimentos, analisar pedidos de licença e identificar áreas com maior risco de enchentes. A promessa, segundo empresas do setor, é reduzir filas e tornar as decisões mais rápidas e precisas. Especialistas, contudo, alertam que a adoção dessas ferramentas exige regras claras e transparência.
+
+Um dos principais riscos é a chamada ''caixa-preta'' dos algoritmos: em muitos casos, não é possível saber exatamente quais critérios levaram o sistema a aprovar ou negar um pedido. Quando decisões afetam direitos dos cidadãos, essa opacidade torna-se especialmente preocupante. Para os especialistas, não é fácil garantir que os modelos sejam auditáveis; por isso, pesquisadores recomendam que os órgãos públicos mantenham a possibilidade de revisão humana e divulguem os dados utilizados no treinamento.
+
+A tecnologia, bem aplicada, pode ampliar a eficiência do Estado sem substituir o julgamento dos servidores. O caminho, portanto, não é recusar a inovação, mas submetê-la a controles democráticos. Afinal, uma decisão automatizada continua sendo uma decisão pública — e, como tal, deve poder ser explicada e questionada.
+
+No título do texto, há um desvio quanto:', '["ao uso de pontuação.","ao uso de letra maiúscula.","ao uso de letra minúscula.","ao uso da crase.","à concordância nominal."]'::jsonb, 2, 'O título inicia-se com ''inteligência'' em minúscula; a primeira palavra do título deve ser grafada com letra inicial maiúscula. Não há desvio de pontuação, crase ou concordância.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl62', 'pt-leitura', 'Fácil', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+inteligência artificial no serviço público: limites e cuidados no uso de algoritmos
+
+Nos últimos anos, prefeituras de diferentes regiões passaram a adotar sistemas de inteligência artificial para agilizar atendimentos, analisar pedidos de licença e identificar áreas com maior risco de enchentes. A promessa, segundo empresas do setor, é reduzir filas e tornar as decisões mais rápidas e precisas. Especialistas, contudo, alertam que a adoção dessas ferramentas exige regras claras e transparência.
+
+Um dos principais riscos é a chamada ''caixa-preta'' dos algoritmos: em muitos casos, não é possível saber exatamente quais critérios levaram o sistema a aprovar ou negar um pedido. Quando decisões afetam direitos dos cidadãos, essa opacidade torna-se especialmente preocupante. Para os especialistas, não é fácil garantir que os modelos sejam auditáveis; por isso, pesquisadores recomendam que os órgãos públicos mantenham a possibilidade de revisão humana e divulguem os dados utilizados no treinamento.
+
+A tecnologia, bem aplicada, pode ampliar a eficiência do Estado sem substituir o julgamento dos servidores. O caminho, portanto, não é recusar a inovação, mas submetê-la a controles democráticos. Afinal, uma decisão automatizada continua sendo uma decisão pública — e, como tal, deve poder ser explicada e questionada.
+
+O assunto principal do texto é:', '["a adoção de inteligência artificial pelo setor privado.","a substituição dos servidores públicos por algoritmos.","os benefícios e os cuidados necessários no uso da inteligência artificial no serviço público.","o aumento das enchentes nas cidades brasileiras.","a proibição do uso de dados no treinamento de modelos."]'::jsonb, 2, 'O texto apresenta promessas da inteligência artificial na gestão pública, mas enfatiza os riscos da opacidade dos algoritmos e a necessidade de transparência, revisão humana e controles democráticos. As demais alternativas não expressam a ideia central.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl63', 'pt-leitura', 'Médio', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+inteligência artificial no serviço público: limites e cuidados no uso de algoritmos
+
+Nos últimos anos, prefeituras de diferentes regiões passaram a adotar sistemas de inteligência artificial para agilizar atendimentos, analisar pedidos de licença e identificar áreas com maior risco de enchentes. A promessa, segundo empresas do setor, é reduzir filas e tornar as decisões mais rápidas e precisas. Especialistas, contudo, alertam que a adoção dessas ferramentas exige regras claras e transparência.
+
+Um dos principais riscos é a chamada ''caixa-preta'' dos algoritmos: em muitos casos, não é possível saber exatamente quais critérios levaram o sistema a aprovar ou negar um pedido. Quando decisões afetam direitos dos cidadãos, essa opacidade torna-se especialmente preocupante. Para os especialistas, não é fácil garantir que os modelos sejam auditáveis; por isso, pesquisadores recomendam que os órgãos públicos mantenham a possibilidade de revisão humana e divulguem os dados utilizados no treinamento.
+
+A tecnologia, bem aplicada, pode ampliar a eficiência do Estado sem substituir o julgamento dos servidores. O caminho, portanto, não é recusar a inovação, mas submetê-la a controles democráticos. Afinal, uma decisão automatizada continua sendo uma decisão pública — e, como tal, deve poder ser explicada e questionada.
+
+Levando-se em conta o trecho ''Nos últimos anos, prefeituras de diferentes regiões passaram a adotar sistemas de inteligência artificial para agilizar atendimentos, analisar pedidos de licença e identificar áreas com maior risco de enchentes'', julgue os itens abaixo:
+I. A forma verbal ''passaram'' concorda em número e pessoa com o sujeito ''prefeituras de diferentes regiões''.
+II. Em ''para agilizar atendimentos'', a preposição ''para'' introduz uma ideia de finalidade, equivalendo a ''a fim de''.
+III. A expressão ''de diferentes regiões'' especifica quais prefeituras adotaram os sistemas, funcionando como adjunto adnominal.
+Marque a opção CORRETA:', '["Somente o item I está correto.","Somente o item II está correto.","Somente o item III está correto.","Todos os itens estão corretos.","Todos os itens estão incorretos."]'::jsonb, 3, 'Os três itens estão corretos: ''prefeituras de diferentes regiões'' é o sujeito de ''passaram''; ''para agilizar'' expressa finalidade; e ''de diferentes regiões'' é locução adjetiva que especifica ''prefeituras'' (adjunto adnominal).')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl64', 'pt-leitura', 'Médio', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+inteligência artificial no serviço público: limites e cuidados no uso de algoritmos
+
+Nos últimos anos, prefeituras de diferentes regiões passaram a adotar sistemas de inteligência artificial para agilizar atendimentos, analisar pedidos de licença e identificar áreas com maior risco de enchentes. A promessa, segundo empresas do setor, é reduzir filas e tornar as decisões mais rápidas e precisas. Especialistas, contudo, alertam que a adoção dessas ferramentas exige regras claras e transparência.
+
+Um dos principais riscos é a chamada ''caixa-preta'' dos algoritmos: em muitos casos, não é possível saber exatamente quais critérios levaram o sistema a aprovar ou negar um pedido. Quando decisões afetam direitos dos cidadãos, essa opacidade torna-se especialmente preocupante. Para os especialistas, não é fácil garantir que os modelos sejam auditáveis; por isso, pesquisadores recomendam que os órgãos públicos mantenham a possibilidade de revisão humana e divulguem os dados utilizados no treinamento.
+
+A tecnologia, bem aplicada, pode ampliar a eficiência do Estado sem substituir o julgamento dos servidores. O caminho, portanto, não é recusar a inovação, mas submetê-la a controles democráticos. Afinal, uma decisão automatizada continua sendo uma decisão pública — e, como tal, deve poder ser explicada e questionada.
+
+No trecho ''Especialistas, contudo, alertam que a adoção dessas ferramentas exige regras claras e transparência'', as vírgulas que isolam ''contudo'' têm função de:', '["isolar vocativo.","isolar conectivo adversativo deslocado.","enumerar itens.","isolar aposto explicativo.","separar orações subordinadas."]'::jsonb, 1, '''Contudo'' é conectivo adversativo deslocado no interior da oração; as vírgulas isolam esse conectivo. Não há vocativo, aposto nem enumeração.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl65', 'pt-leitura', 'Médio', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+inteligência artificial no serviço público: limites e cuidados no uso de algoritmos
+
+Nos últimos anos, prefeituras de diferentes regiões passaram a adotar sistemas de inteligência artificial para agilizar atendimentos, analisar pedidos de licença e identificar áreas com maior risco de enchentes. A promessa, segundo empresas do setor, é reduzir filas e tornar as decisões mais rápidas e precisas. Especialistas, contudo, alertam que a adoção dessas ferramentas exige regras claras e transparência.
+
+Um dos principais riscos é a chamada ''caixa-preta'' dos algoritmos: em muitos casos, não é possível saber exatamente quais critérios levaram o sistema a aprovar ou negar um pedido. Quando decisões afetam direitos dos cidadãos, essa opacidade torna-se especialmente preocupante. Para os especialistas, não é fácil garantir que os modelos sejam auditáveis; por isso, pesquisadores recomendam que os órgãos públicos mantenham a possibilidade de revisão humana e divulguem os dados utilizados no treinamento.
+
+A tecnologia, bem aplicada, pode ampliar a eficiência do Estado sem substituir o julgamento dos servidores. O caminho, portanto, não é recusar a inovação, mas submetê-la a controles democráticos. Afinal, uma decisão automatizada continua sendo uma decisão pública — e, como tal, deve poder ser explicada e questionada.
+
+A única palavra abaixo que é acentuada exatamente pela mesma regra de ''possível'' é:', '["últimos","fácil","regiões","transparência","públicos"]'::jsonb, 1, '''possível'' e ''fácil'' são paroxítonas terminadas em L. ''últimos'' e ''públicos'' são proparoxítonas; ''regiões'' é oxítona terminada em ões; ''transparência'' é paroxítona terminada em ditongo.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl66', 'pt-leitura', 'Difícil', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+inteligência artificial no serviço público: limites e cuidados no uso de algoritmos
+
+Nos últimos anos, prefeituras de diferentes regiões passaram a adotar sistemas de inteligência artificial para agilizar atendimentos, analisar pedidos de licença e identificar áreas com maior risco de enchentes. A promessa, segundo empresas do setor, é reduzir filas e tornar as decisões mais rápidas e precisas. Especialistas, contudo, alertam que a adoção dessas ferramentas exige regras claras e transparência.
+
+Um dos principais riscos é a chamada ''caixa-preta'' dos algoritmos: em muitos casos, não é possível saber exatamente quais critérios levaram o sistema a aprovar ou negar um pedido. Quando decisões afetam direitos dos cidadãos, essa opacidade torna-se especialmente preocupante. Para os especialistas, não é fácil garantir que os modelos sejam auditáveis; por isso, pesquisadores recomendam que os órgãos públicos mantenham a possibilidade de revisão humana e divulguem os dados utilizados no treinamento.
+
+A tecnologia, bem aplicada, pode ampliar a eficiência do Estado sem substituir o julgamento dos servidores. O caminho, portanto, não é recusar a inovação, mas submetê-la a controles democráticos. Afinal, uma decisão automatizada continua sendo uma decisão pública — e, como tal, deve poder ser explicada e questionada.
+
+A partir do trecho ''Quando decisões afetam direitos dos cidadãos, essa opacidade torna-se especialmente preocupante'', julgue os itens abaixo:
+I. A forma verbal ''afetam'' está no singular, concordando com ''direitos''.
+II. Em ''torna-se'', o pronome está em posição proclítica, atraído pela palavra ''opacidade''.
+III. O vocábulo ''especialmente'' modifica o adjetivo ''preocupante'', intensificando seu valor.
+Marque a opção CORRETA:', '["Somente o item I está correto.","Somente o item II está correto.","Somente o item III está correto.","Todos os itens estão corretos.","Todos os itens estão incorretos."]'::jsonb, 2, 'Somente o item III está correto: ''especialmente'' é advérbio de intensidade que modifica ''preocupante''. ''Afetam'' está no plural, concordando com ''decisões''; e o pronome de ''torna-se'' está em posição enclítica, pois não há palavra atrativa antes do verbo.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl67', 'pt-leitura', 'Difícil', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+inteligência artificial no serviço público: limites e cuidados no uso de algoritmos
+
+Nos últimos anos, prefeituras de diferentes regiões passaram a adotar sistemas de inteligência artificial para agilizar atendimentos, analisar pedidos de licença e identificar áreas com maior risco de enchentes. A promessa, segundo empresas do setor, é reduzir filas e tornar as decisões mais rápidas e precisas. Especialistas, contudo, alertam que a adoção dessas ferramentas exige regras claras e transparência.
+
+Um dos principais riscos é a chamada ''caixa-preta'' dos algoritmos: em muitos casos, não é possível saber exatamente quais critérios levaram o sistema a aprovar ou negar um pedido. Quando decisões afetam direitos dos cidadãos, essa opacidade torna-se especialmente preocupante. Para os especialistas, não é fácil garantir que os modelos sejam auditáveis; por isso, pesquisadores recomendam que os órgãos públicos mantenham a possibilidade de revisão humana e divulguem os dados utilizados no treinamento.
+
+A tecnologia, bem aplicada, pode ampliar a eficiência do Estado sem substituir o julgamento dos servidores. O caminho, portanto, não é recusar a inovação, mas submetê-la a controles democráticos. Afinal, uma decisão automatizada continua sendo uma decisão pública — e, como tal, deve poder ser explicada e questionada.
+
+A partir do trecho ''Para os especialistas, não é fácil garantir que os modelos sejam auditáveis; por isso, pesquisadores recomendam que os órgãos públicos mantenham a possibilidade de revisão humana e divulguem os dados utilizados no treinamento'', julgue os itens abaixo:
+I. O conectivo ''por isso'' introduz uma causa do que foi afirmado no período anterior.
+II. As formas verbais ''mantenham'' e ''divulguem'' estão no presente do subjuntivo e concordam com o sujeito ''os órgãos públicos''.
+III. Em ''dados utilizados no treinamento'', o particípio ''utilizados'' deveria ficar no singular para concordar com ''treinamento''.
+Marque a opção CORRETA:', '["Somente o item I está correto.","Somente o item II está correto.","Somente o item III está correto.","Todos os itens estão corretos.","Todos os itens estão incorretos."]'::jsonb, 1, 'Somente o item II está correto: ''mantenham'' e ''divulguem'' estão no presente do subjuntivo, concordando com ''os órgãos públicos''. ''Por isso'' introduz uma consequência, e ''utilizados'' concorda com ''dados'' (masculino plural).')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl68', 'pt-leitura', 'Médio', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+inteligência artificial no serviço público: limites e cuidados no uso de algoritmos
+
+Nos últimos anos, prefeituras de diferentes regiões passaram a adotar sistemas de inteligência artificial para agilizar atendimentos, analisar pedidos de licença e identificar áreas com maior risco de enchentes. A promessa, segundo empresas do setor, é reduzir filas e tornar as decisões mais rápidas e precisas. Especialistas, contudo, alertam que a adoção dessas ferramentas exige regras claras e transparência.
+
+Um dos principais riscos é a chamada ''caixa-preta'' dos algoritmos: em muitos casos, não é possível saber exatamente quais critérios levaram o sistema a aprovar ou negar um pedido. Quando decisões afetam direitos dos cidadãos, essa opacidade torna-se especialmente preocupante. Para os especialistas, não é fácil garantir que os modelos sejam auditáveis; por isso, pesquisadores recomendam que os órgãos públicos mantenham a possibilidade de revisão humana e divulguem os dados utilizados no treinamento.
+
+A tecnologia, bem aplicada, pode ampliar a eficiência do Estado sem substituir o julgamento dos servidores. O caminho, portanto, não é recusar a inovação, mas submetê-la a controles democráticos. Afinal, uma decisão automatizada continua sendo uma decisão pública — e, como tal, deve poder ser explicada e questionada.
+
+A partir do trecho ''O caminho, portanto, não é recusar a inovação, mas submetê-la a controles democráticos'', julgue os itens abaixo:
+I. Em ''submetê-la'', o pronome ''la'' retoma ''a inovação''.
+II. O conectivo ''mas'' liga termos que se opõem, indicando que o caminho proposto não é recusar a inovação, e sim submetê-la a controles.
+III. As vírgulas em ''O caminho, portanto, não é...'' isolam um conectivo conclusivo deslocado.
+Marque a opção CORRETA:', '["Somente o item I está correto.","Somente o item II está correto.","Somente o item III está correto.","Todos os itens estão corretos.","Todos os itens estão incorretos."]'::jsonb, 3, 'Os três itens estão corretos: o pronome ''la'' retoma ''a inovação''; ''mas'' contrapõe ''recusar a inovação'' a ''submetê-la a controles''; e ''portanto'' é conectivo conclusivo deslocado, isolado por vírgulas.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl69', 'pt-leitura', 'Médio', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+inteligência artificial no serviço público: limites e cuidados no uso de algoritmos
+
+Nos últimos anos, prefeituras de diferentes regiões passaram a adotar sistemas de inteligência artificial para agilizar atendimentos, analisar pedidos de licença e identificar áreas com maior risco de enchentes. A promessa, segundo empresas do setor, é reduzir filas e tornar as decisões mais rápidas e precisas. Especialistas, contudo, alertam que a adoção dessas ferramentas exige regras claras e transparência.
+
+Um dos principais riscos é a chamada ''caixa-preta'' dos algoritmos: em muitos casos, não é possível saber exatamente quais critérios levaram o sistema a aprovar ou negar um pedido. Quando decisões afetam direitos dos cidadãos, essa opacidade torna-se especialmente preocupante. Para os especialistas, não é fácil garantir que os modelos sejam auditáveis; por isso, pesquisadores recomendam que os órgãos públicos mantenham a possibilidade de revisão humana e divulguem os dados utilizados no treinamento.
+
+A tecnologia, bem aplicada, pode ampliar a eficiência do Estado sem substituir o julgamento dos servidores. O caminho, portanto, não é recusar a inovação, mas submetê-la a controles democráticos. Afinal, uma decisão automatizada continua sendo uma decisão pública — e, como tal, deve poder ser explicada e questionada.
+
+No trecho ''Afinal, uma decisão automatizada continua sendo uma decisão pública — e, como tal, deve poder ser explicada e questionada'', a expressão ''como tal'' retoma:', '["a ideia de decisão pública.","a ideia de inovação tecnológica.","a revisão humana.","a opacidade dos algoritmos.","a eficiência do Estado."]'::jsonb, 0, 'A expressão ''como tal'' retoma ''uma decisão pública'': por ser uma decisão pública, deve poder ser explicada e questionada. As demais expressões não correspondem ao referente retomado.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ptl70', 'pt-leitura', 'Médio', 'Leia o texto que segue e responda às questões de 01 a 10.
+
+inteligência artificial no serviço público: limites e cuidados no uso de algoritmos
+
+Nos últimos anos, prefeituras de diferentes regiões passaram a adotar sistemas de inteligência artificial para agilizar atendimentos, analisar pedidos de licença e identificar áreas com maior risco de enchentes. A promessa, segundo empresas do setor, é reduzir filas e tornar as decisões mais rápidas e precisas. Especialistas, contudo, alertam que a adoção dessas ferramentas exige regras claras e transparência.
+
+Um dos principais riscos é a chamada ''caixa-preta'' dos algoritmos: em muitos casos, não é possível saber exatamente quais critérios levaram o sistema a aprovar ou negar um pedido. Quando decisões afetam direitos dos cidadãos, essa opacidade torna-se especialmente preocupante. Para os especialistas, não é fácil garantir que os modelos sejam auditáveis; por isso, pesquisadores recomendam que os órgãos públicos mantenham a possibilidade de revisão humana e divulguem os dados utilizados no treinamento.
+
+A tecnologia, bem aplicada, pode ampliar a eficiência do Estado sem substituir o julgamento dos servidores. O caminho, portanto, não é recusar a inovação, mas submetê-la a controles democráticos. Afinal, uma decisão automatizada continua sendo uma decisão pública — e, como tal, deve poder ser explicada e questionada.
+
+No trecho ''Um dos principais riscos é a chamada caixa-preta dos algoritmos'', a expressão ''caixa-preta'' é empregada para:', '["indicar um equipamento de segurança física dos servidores.","criticar a falta de transparência sobre os critérios usados pelos sistemas.","elogiar a eficiência dos órgãos públicos.","designar os dados usados no treinamento dos modelos.","explicar como os algoritmos são programados."]'::jsonb, 1, 'No texto, ''caixa-preta'' é metáfora para a opacidade dos sistemas: não se sabe exatamente quais critérios levaram o algoritmo a aprovar ou negar um pedido. A expressão critica, portanto, a falta de transparência, e não um equipamento físico.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('hw46', 'hardware', 'Médio', 'Sobre a memória cache em processadores, assinale a opção CORRETA:', '["É uma memória volátil, de acesso mais lento que a RAM, que armazena todos os dados do disco rígido.","É uma memória não volátil que mantém os dados quando o computador é desligado.","Substitui a RAM quando o computador é ligado, armazenando o sistema operacional.","É uma memória volátil de alta velocidade, geralmente de menor capacidade que a RAM, que armazena os dados e instruções mais acessados pelo processador.","É responsável por converter a corrente alternada em corrente contínua para os componentes."]'::jsonb, 3, 'A memória cache é volátil, muito rápida (feita com tecnologia SRAM) e tem capacidade menor que a RAM; fica entre o processador e a RAM, guardando os dados e instruções usados com mais frequência. Não é não volátil, não substitui a RAM nem converte corrente.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('hw47', 'hardware', 'Fácil', 'A opção que descreve CORRETAMENTE a diferença entre SSD e HD é:', '["O SSD utiliza discos magnéticos giratórios, enquanto o HD usa memória flash.","O SSD usa memória flash, sem partes móveis, e oferece maior velocidade de leitura e gravação; o HD usa discos magnéticos giratórios.","Ambos usam memória flash, mas o HD possui maior capacidade e é sempre mais rápido.","O HD é volátil e perde os dados quando o computador é desligado, ao contrário do SSD.","O SSD é um dispositivo apenas de leitura, enquanto o HD permite gravação."]'::jsonb, 1, 'O SSD (Solid State Drive) usa memória flash, sem partes móveis, sendo mais rápido e resistente a impactos. O HD (disco rígido) usa pratos magnéticos giratórios e cabeças de leitura/gravação. Ambos são não voláteis e permitem leitura e gravação.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('hw48', 'hardware', 'Médio', 'Sobre a BIOS/UEFI de um computador, assinale a opção CORRETA:', '["A BIOS é um software aplicativo instalado no disco rígido que gerencia as contas de usuário.","A UEFI só funciona em computadores que não possuem memória RAM.","A BIOS/UEFI armazena os arquivos do usuário em memória volátil.","A UEFI é um protocolo de rede que substitui o IPv4.","A BIOS/UEFI é responsável por inicializar o hardware, executar o POST e iniciar o carregamento do sistema operacional."]'::jsonb, 4, 'BIOS/UEFI é o firmware de inicialização: testa e inicializa os componentes (POST), localiza o dispositivo de boot e transfere o controle ao carregador do sistema operacional. Não é aplicativo do sistema, protocolo de rede nem armazena os arquivos do usuário.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('hw49', 'hardware', 'Fácil', 'Sobre barramentos (buses) em computadores, marque a opção CORRETA:', '["Os barramentos são caminhos de comunicação que transportam dados, endereços e sinais de controle entre os componentes do computador.","O barramento PCI Express (PCIe) é utilizado exclusivamente para conectar cabos de rede.","O barramento de dados é unidirecional e transporta apenas endereços de memória.","O barramento ISA é o padrão atual para placas de vídeo de alto desempenho.","Os barramentos não influenciam no desempenho do computador."]'::jsonb, 0, 'Barramentos são vias de comunicação (dados, endereços e controle) entre CPU, memória e periféricos. O PCIe é um barramento serial de alta velocidade usado por placas de vídeo, SSDs, redes etc.; o ISA é antigo; e o barramento influencia diretamente o desempenho.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('hw50', 'hardware', 'Médio', 'Sobre dispositivos de entrada e saída, julgue os itens abaixo:
+I. O teclado é um dispositivo de entrada, e o monitor é um dispositivo de saída.
+II. O disco rígido pode ser considerado um dispositivo de armazenamento, pois permite gravar e ler dados.
+III. Uma impressora multifuncional pode desempenhar funções de entrada (digitalização) e de saída (impressão).
+Marque a opção CORRETA:', '["Somente o item I está correto.","Somente o item II está correto.","Somente o item III está correto.","Todos os itens estão corretos.","Todos os itens estão incorretos."]'::jsonb, 3, 'Os três itens estão corretos: teclado entra dados e monitor os exibe; o disco rígido grava e lê dados (armazenamento); e a multifuncional digitaliza (entrada) e imprime (saída).')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('so45', 'so', 'Fácil', 'No Linux, o comando que exibe as permissões, o proprietário e o tamanho dos arquivos de um diretório é:', '["chmod","ls -l","pwd","chown","df -h"]'::jsonb, 1, '''ls -l'' lista o conteúdo em formato longo, mostrando permissões, número de links, proprietário, grupo, tamanho e data. ''chmod'' altera permissões; ''chown'' altera proprietário; ''pwd'' mostra o diretório atual; ''df -h'' exibe o uso de espaço em disco.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('so46', 'so', 'Fácil', 'No Windows 10/11, o atalho de teclado que abre diretamente o Gerenciador de Tarefas é:', '["Ctrl+Alt+Del","Win+L","Ctrl+Shift+Esc","Alt+F4","Win+E"]'::jsonb, 2, 'Ctrl+Shift+Esc abre diretamente o Gerenciador de Tarefas. Ctrl+Alt+Del abre a tela de segurança com opções (bloquear, sair, gerenciar tarefas); Win+L bloqueia a sessão; Alt+F4 fecha a janela ativa; Win+E abre o Explorador de Arquivos.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('so47', 'so', 'Médio', 'Sobre sistemas de arquivos, julgue os itens abaixo:
+I. O NTFS é o sistema de arquivos padrão de instalações modernas do Windows e oferece recursos como permissões de segurança e journaling.
+II. O exFAT é indicado para dispositivos removíveis, como pendrives e cartões de memória, e suporta arquivos grandes.
+III. O EXT4 é um sistema de arquivos nativo do Linux e suporta journaling.
+Marque a opção CORRETA:', '["Somente o item I está correto.","Somente o item II está correto.","Somente o item III está correto.","Todos os itens estão corretos.","Todos os itens estão incorretos."]'::jsonb, 3, 'Os três itens estão corretos: NTFS é padrão no Windows moderno (permissões, journaling, criptografia); exFAT é voltado a mídias removíveis e arquivos grandes; EXT4 é nativo do Linux e tem journaling.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('so48', 'so', 'Médio', 'Em um sistema operacional, a função do escalonador (scheduler) de processos é:', '["armazenar permanentemente os arquivos do usuário no disco","decidir qual processo em estado de pronto deve ser executado pela CPU e por quanto tempo","traduzir endereços virtuais em endereços físicos de memória","gerenciar exclusivamente os dispositivos de entrada e saída","criptografar os processos em execução"]'::jsonb, 1, 'O escalonador escolhe entre os processos prontos qual utilizará a CPU e por quanto tempo (ex.: round-robin, prioridade). Tradução de endereços é função da MMU/gerência de memória; dispositivos são gerenciados pelo subsistema de E/S.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('so49', 'so', 'Fácil', 'No Linux, o comando sudo é utilizado para:', '["listar os diretórios do usuário","compactar arquivos no formato .zip","alterar o endereço IP da interface de rede","instalar drivers automaticamente","executar um comando com privilégios de superusuário (root), conforme a política de permissões"]'::jsonb, 4, 'O ''sudo'' (superuser do) permite que um usuário autorizado execute comandos como root (ou outro usuário), conforme as regras do arquivo /etc/sudoers. Não lista, não compacta, não altera IP nem instala drivers por si só.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('rd47', 'redes', 'Médio', 'A opção que descreve CORRETAMENTE a diferença entre os protocolos TCP e UDP é:', '["O TCP é um protocolo sem conexão e não confiável, enquanto o UDP é orientado a conexão e confiável.","Ambos são protocolos de camada de aplicação e não garantem entrega.","O TCP é orientado a conexão e implementa entrega confiável, com confirmação e retransmissão; o UDP é sem conexão, não garante entrega e é usado em aplicações sensíveis a atraso.","O UDP garante entrega e retransmissão de pacotes, enquanto o TCP não oferece essas funcionalidades.","O TCP é usado apenas para transmissão de vídeo em tempo real, e o UDP apenas para transferência de arquivos."]'::jsonb, 2, 'TCP e UDP são protocolos da camada de transporte. O TCP é orientado a conexão (three-way handshake), confiável (ACKs, retransmissão, ordenação); o UDP não estabelece conexão, não garante entrega/ordem e tem baixo overhead, sendo usado em streaming, VoIP, DNS e jogos.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('rd48', 'redes', 'Fácil', 'Sobre o endereçamento IPv4, assinale a opção CORRETA:', '["Um endereço IPv4 possui 128 bits, divididos em oito grupos hexadecimais.","Um endereço IPv4 possui 32 bits, representado por quatro octetos decimais separados por pontos.","Um endereço IPv4 possui 64 bits, pois é formado por oito octetos.","O endereço 192.168.1.1 é um endereço público, roteável diretamente na internet.","O IPv4 dispensa o uso de máscara de sub-rede em qualquer configuração."]'::jsonb, 1, 'IPv4 tem 32 bits (4 octetos de 8 bits, separados por pontos). 128 bits/hexadecimal é IPv6. 192.168.1.1 pertence à faixa privada 192.168.0.0/16. A máscara é necessária para separar rede e host.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('rd49', 'redes', 'Médio', 'Sobre o protocolo IPv6, marque a opção CORRETA:', '["Possui endereços de 64 bits, totalizando cerca de 4,3 bilhões de endereços.","É incompatível com o IPv4 em qualquer cenário, impedindo mecanismos de transição.","Não oferece suporte à autoconfiguração de endereços.","Foi projetado para substituir o protocolo HTTP no acesso a páginas web.","Possui endereços de 128 bits, representados em notação hexadecimal com oito grupos separados por dois pontos."]'::jsonb, 4, 'IPv6 tem 128 bits (8 grupos de 4 dígitos hexadecimais separados por '':''), com suporte a autoconfiguração (SLAAC) e mecanismos de transição/coexistência com IPv4 (pilha dupla, túneis, NAT64). 32 bits/4,3 bilhões é IPv4, e HTTP é da camada de aplicação.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('rd50', 'redes', 'Médio', 'A principal função de um roteador em uma rede de computadores é:', '["interligar dispositivos na mesma rede local, filtrando quadros pelo endereço MAC","ampliar o sinal Wi-Fi para áreas sem cobertura","converter sinais analógicos em digitais","fornecer energia elétrica aos computadores da rede","encaminhar pacotes entre diferentes redes, determinando a melhor rota com base em endereços IP"]'::jsonb, 4, 'O roteador atua na camada de rede (camada 3) e encaminha pacotes entre redes distintas, consultando tabelas de rotas com base no endereço IP. Filtrar quadros por MAC é função do switch (camada 2); ampliar Wi-Fi é do repetidor/access point.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('rd51', 'redes', 'Médio', 'Sobre o protocolo HTTP, assinale a opção CORRETA:', '["É um protocolo da camada de aplicação, sem estado (stateless), que utiliza métodos como GET e POST em requisições entre cliente e servidor.","É um protocolo de transporte confiável que garante a entrega de pacotes.","Criptografa nativamente todas as requisições, sendo idêntico ao HTTPS em segurança.","Utiliza exclusivamente UDP na comunicação entre cliente e servidor.","Foi substituído pelo SMTP no acesso a páginas web."]'::jsonb, 0, 'HTTP é da camada de aplicação e sem estado: cada requisição é tratada independentemente, usando métodos (GET, POST, PUT, DELETE etc.). Normalmente roda sobre TCP (HTTP/3 sobre QUIC/UDP). A segurança é fornecida pelo HTTPS com TLS/SSL; SMTP é para envio de e-mail.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('rd52', 'redes', 'Médio', 'Sobre equipamentos de rede, julgue os itens abaixo:
+I. O switch encaminha quadros com base no endereço MAC, diferentemente do hub, que repete o sinal para todas as portas.
+II. O roteador opera principalmente na camada 3 (camada de rede) do modelo OSI.
+III. O firewall pode filtrar tráfego de rede conforme regras de segurança, embora não seja a única forma de proteção.
+Marque a opção CORRETA:', '["Somente o item I está correto.","Somente o item II está correto.","Somente o item III está correto.","Todos os itens estão corretos.","Todos os itens estão incorretos."]'::jsonb, 3, 'Os três itens estão corretos: o switch é camada 2 e aprende MACs; o hub é físico e repete o sinal; o roteador encaminha por IP (camada 3); e o firewall aplica regras de filtragem, podendo integrar uma estratégia com antivírus, IPS, segregação etc.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ae46', 'escritorio', 'Fácil', 'No Microsoft Excel, a função SE(condição; valor_se_verdadeiro; valor_se_falso) é utilizada para:', '["somar automaticamente um intervalo de células.","substituir textos em uma planilha.","criptografar a planilha.","criar uma macro automaticamente.","realizar um teste lógico, retornando um valor se a condição for verdadeira e outro se for falsa."]'::jsonb, 4, 'A função SE avalia uma condição lógica e retorna o valor especificado para o caso verdadeiro ou para o falso. Somar intervalo é SOM; substituir textos é SUBSTITUIR/LOCALIZAR; macros e criptografia não são papel do SE.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ae47', 'escritorio', 'Médio', 'No Microsoft Excel, a referência $A$1 em uma fórmula indica:', '["uma referência absoluta, que não é alterada ao copiar a fórmula para outras células.","uma referência relativa, ajustada automaticamente ao copiar a fórmula.","um erro de sintaxe da fórmula.","um intervalo nomeado.","uma referência a outra pasta de trabalho."]'::jsonb, 0, 'O cifrão ($) fixa coluna e linha: $A$1 é referência absoluta (endereço fixo ao copiar/arrastar). A1 (sem cifrões) é relativa e se ajusta ao copiar; $A1 fixa a coluna e A$1 fixa a linha.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ae48', 'escritorio', 'Fácil', 'No Microsoft Word, o recurso que permite gerar cartas personalizadas para vários destinatários a partir de uma planilha é:', '["Controle de Alterações","Mala direta","Macro de formatação","Sumário automático","Comentários"]'::jsonb, 1, 'A Mala Direta combina um documento-modelo com uma fonte de dados (planilha, tabela, lista) para gerar cartas, etiquetas ou e-mails personalizados. Controle de Alterações registra revisões; Sumário automático gera índice; Comentários são anotações.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ae49', 'escritorio', 'Médio', 'Sobre recursos de planilhas eletrônicas, julgue os itens abaixo:
+I. A função CONT.SE conta o número de células de um intervalo que atendem a um critério especificado.
+II. A função SOMASE soma os valores de um intervalo que atendem a um critério.
+III. A alça de preenchimento permite copiar e estender fórmulas e sequências para células adjacentes.
+Marque a opção CORRETA:', '["Somente o item I está correto.","Somente o item II está correto.","Somente o item III está correto.","Todos os itens estão corretos.","Todos os itens estão incorretos."]'::jsonb, 3, 'Os três itens estão corretos: CONT.SE conta células conforme critério; SOMASE soma valores conforme critério; e a alça de preenchimento (canto inferior direito da célula selecionada) replica fórmulas e sequências por arraste ou duplo clique.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('in45', 'internet', 'Médio', 'Sobre os protocolos de e-mail, assinale a opção CORRETA:', '["O IMAP permite manter e sincronizar as mensagens no servidor, acessando-as de vários dispositivos; o POP3, em geral, baixa as mensagens para o dispositivo local.","O POP3 mantém as mensagens sincronizadas no servidor por padrão, sendo ideal para acesso em vários dispositivos; o IMAP baixa e apaga as mensagens.","O SMTP é utilizado para a leitura de mensagens recebidas.","O HTTP substituiu os protocolos de e-mail na internet.","IMAP e POP3 são protocolos de transferência de arquivos e não se aplicam a mensagens."]'::jsonb, 0, 'IMAP mantém as mensagens no servidor e sincroniza estados (lidas, pastas) entre dispositivos. POP3 tende a baixar as mensagens para o cliente local. SMTP serve ao envio/retransmissão de mensagens, não à leitura.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('in46', 'internet', 'Médio', 'Em relação ao HTTPS, assinale a opção CORRETA:', '["É mais rápido que o HTTP porque dispensa criptografia.","Dispensa certificados digitais para funcionar.","Funciona apenas com o protocolo HTTP/2.","Utiliza criptografia por meio do TLS/SSL, oferecendo confidencialidade e integridade na comunicação entre cliente e servidor.","É um protocolo de e-mail utilizado para envio de mensagens."]'::jsonb, 3, 'HTTPS é o HTTP sobre TLS/SSL: garante confidencialidade, integridade e autenticação do servidor por certificado digital. Funciona com HTTP/1.1, HTTP/2 e HTTP/3; não é protocolo de e-mail.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('in47', 'internet', 'Fácil', 'Sobre cookies no navegador, assinale a opção CORRETA:', '["São programas maliciosos instalados no computador.","Impedem o funcionamento do HTTPS como protocolo de segurança.","São utilizados exclusivamente para acelerar downloads.","Não podem ser bloqueados pelo navegador.","São pequenos arquivos/registros que armazenam informações de estado e preferências do usuário em um site."]'::jsonb, 4, 'Cookies são dados (nome, valor, domínio, validade) armazenados pelo navegador para manter estado/sessão, preferências e personalização. Não são malwares, não impedem HTTPS e podem ser bloqueados ou gerenciados nas configurações do navegador.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('in48', 'internet', 'Fácil', 'Sobre computação em nuvem, marque a opção CORRETA:', '["Exige que os dados sejam armazenados apenas localmente.","É o mesmo que intranet.","É a disponibilização de serviços de computação (armazenamento, processamento e aplicações) pela internet, podendo ser pública, privada ou híbrida.","Não oferece escalabilidade de recursos.","Só pode ser utilizada por órgãos públicos."]'::jsonb, 2, 'Computação em nuvem entrega recursos de TI sob demanda via internet (IaaS, PaaS, SaaS), com modelos público, privado e híbrido, e oferece elasticidade/escalabilidade. Intranet é a rede interna da organização; não há restrição a órgãos públicos.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('sg45', 'seguranca', 'Fácil', 'A autenticação multifatorial (MFA) é caracterizada por:', '["utilizar apenas senha.","dispensar o uso de senhas em qualquer caso.","ser usada apenas em redes cabeadas.","combinar duas ou mais formas independentes de verificação de identidade, como algo que o usuário sabe, possui ou é.","garantir que o computador nunca seja infectado por malwares."]'::jsonb, 3, 'MFA combina fatores de categorias diferentes: conhecimento (senha/PIN), posse (token, celular, smartcard) e biometria (algo que o usuário é). Aumenta a segurança, mas não elimina senhas nem impede infecções por malware.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('sg46', 'seguranca', 'Médio', 'Sobre a estratégia de backup 3-2-1, marque a opção CORRETA:', '["3 cópias dos dados, em 2 tipos de mídia diferentes, com 1 cópia fora do local (off-site).","3 backups diários, em 2 servidores, com 1 cópia criptografada.","3 usuários autorizados, 2 senhas e 1 administrador.","3 tipos de antivírus, 2 firewalls e 1 VPN.","3 cópias no mesmo computador, em pastas diferentes."]'::jsonb, 0, 'A regra 3-2-1 recomenda 3 cópias dos dados, em pelo menos 2 mídias/tipos diferentes, com 1 cópia off-site (fora do local), protegendo contra falhas de hardware, desastres e ataques como ransomware.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('sg47', 'seguranca', 'Médio', 'Sobre funções de hash criptográfico, assinale a opção CORRETA:', '["São reversíveis e permitem recuperar a mensagem original.","São utilizados para criptografar arquivos grandes com chave simétrica.","São usados apenas em certificados digitais, nunca para verificar integridade.","Tornam desnecessário o uso de assinaturas digitais.","Geram um resumo de tamanho fixo que permite verificar a integridade dos dados, sendo inviável reverter o processo para obter a mensagem original."]'::jsonb, 4, 'Funções de hash (SHA-256, por exemplo) produzem uma saída de tamanho fixo, de mão única (não reversível), usada para integridade, armazenamento de senhas com salt e assinaturas digitais. Criptografia simétrica é outra operação; hash não substitui assinatura digital.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('sg48', 'seguranca', 'Médio', 'Sobre malware e engenharia social, julgue os itens abaixo:
+I. Um worm se propaga automaticamente pela rede, explorando vulnerabilidades, sem necessariamente depender de ação do usuário.
+II. Phishing é uma técnica de engenharia social que busca induzir a vítima a fornecer dados sensíveis, muitas vezes por mensagens fraudulentas.
+III. Um cavalo de Troia (trojan) aparenta ser um programa legítimo, mas executa ações maliciosas ocultas.
+Marque a opção CORRETA:', '["Somente o item I está correto.","Somente o item II está correto.","Somente o item III está correto.","Todos os itens estão corretos.","Todos os itens estão incorretos."]'::jsonb, 3, 'Os três itens estão corretos: worms se replicam e se espalham por rede; phishing engana a vítima para obter dados sensíveis; trojans se disfarçam de softwares legítimos para executar ações maliciosas.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('sg49', 'seguranca', 'Fácil', 'Em relação à LGPD (Lei nº 13.709/2018), assinale a opção CORRETA:', '["permite o tratamento de dados pessoais sem qualquer finalidade.","aplica-se apenas a dados de empresas privadas.","regula o tratamento de dados pessoais realizado por pessoas físicas e jurídicas de direito público e privado, com fundamentos como finalidade, adequação e segurança.","vedou totalmente o tratamento de dados pessoais no Brasil.","protege exclusivamente o número de CPF dos cidadãos."]'::jsonb, 2, 'A LGPD disciplina o tratamento de dados pessoais por pessoas físicas e jurídicas, de direito público e privado, com base em princípios e fundamentos (finalidade, adequação, necessidade, segurança, transparência etc.). Não proíbe o tratamento, mas o condiciona a bases legais, e abrange todo dado pessoal.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('bd48', 'bd-prog', 'Fácil', 'Em bancos de dados relacionais, a chave estrangeira (foreign key) tem como função principal:', '["identificar unicamente cada registro da tabela.","manter a integridade referencial entre tabelas relacionadas.","acelerar consultas com um índice.","criptografar os dados da tabela.","armazenar dados binários."]'::jsonb, 1, 'A chave estrangeira referencia a chave primária (ou única) de outra tabela (ou da mesma), garantindo integridade referencial: não permite referências a registros inexistentes. Identificar unicamente cada registro é papel da chave primária.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('bd49', 'bd-prog', 'Fácil', 'No modelo Entidade-Relacionamento (ER), o componente que representa a associação entre duas entidades é:', '["Atributo.","Domínio.","Registro.","Relacionamento.","Tabela virtual."]'::jsonb, 3, 'No modelo ER, entidades representam objetos/conceitos, atributos são propriedades das entidades e relacionamentos representam associações entre entidades. Domínio é o conjunto de valores válidos de um atributo.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('bd50', 'bd-prog', 'Médio', 'Em SQL, a cláusula que permite filtrar os grupos resultantes de um GROUP BY, aplicando condições como HAVING COUNT(*) > 5, é:', '["WHERE","ORDER BY","HAVING","DISTINCT","UNION"]'::jsonb, 2, 'WHERE filtra linhas antes do agrupamento; GROUP BY agrupa linhas; HAVING filtra grupos depois da agregação; ORDER BY ordena o resultado; DISTINCT elimina duplicadas; UNION combina conjuntos.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('bd51', 'bd-prog', 'Médio', 'Em programação orientada a objetos, permitir que uma subclasse sobrescreva (override) um método definido em sua superclasse, com comportamento específico, é uma manifestação de:', '["Encapsulamento.","Herança.","Polimorfismo.","Abstração.","Composição."]'::jsonb, 2, 'A sobrescrita de métodos (override) é uma forma de polimorfismo em tempo de execução: a mesma chamada pode executar comportamentos diferentes conforme o tipo real do objeto. Herança é o mecanismo de reutilização/derivação; encapsulamento protege o estado interno; abstração destaca o essencial.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('bd52', 'bd-prog', 'Fácil', 'Sobre uma lista encadeada (linked list), assinale a opção CORRETA:', '["Cada célula contém um valor (dado) e uma referência (ponteiro) para a próxima célula.","Os elementos são armazenados em posições contíguas de memória.","Ocupa sempre uma quantidade fixa de memória, independentemente do número de elementos.","Não permite inserção de elementos no meio da lista.","É a estrutura ideal para acesso aleatório rápido pelo índice, como em arrays."]'::jsonb, 0, 'Em uma lista encadeada, cada nó armazena o dado e o ponteiro para o próximo nó (ou anterior e próximo, em lista dupla). Os nós não ficam necessariamente contíguos, o uso de memória cresce com a lista e a inserção no meio é eficiente quando se tem a referência; acesso aleatório rápido é vantagem de arrays.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ia45', 'ia', 'Médio', 'Na avaliação de modelos de classificação de IA, as métricas de precisão (precision) e cobertura (recall) são usadas para:', '["medir apenas o consumo de energia do modelo.","avaliar o desempenho em classificação, considerando os acertos positivos e a cobertura dos casos positivos reais.","criptografar o modelo treinado.","definir a arquitetura da rede neural.","substituir o conjunto de testes."]'::jsonb, 1, 'Precisão = VP / (VP + FP): entre os positivos previstos, quantos são corretos. Recall = VP / (VP + FN): entre os positivos reais, quantos foram detectados. Ambas avaliam o desempenho em classificação, especialmente com classes desbalanceadas (ex.: fraude, doença).')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ia46', 'ia', 'Médio', 'Sobre o fenômeno de ''alucinação'' em modelos de linguagem (LLMs), assinale a opção CORRETA:', '["É quando o modelo desliga sozinho durante a inferência.","É quando o modelo sempre cita fontes verificadas antes de responder.","É um tipo de ataque de força bruta contra senhas.","É quando o modelo gera informações plausíveis, mas incorretas ou inventadas, sem base nos dados fornecidos.","Ocorre exclusivamente em modelos de visão computacional."]'::jsonb, 3, 'Alucinação é a geração de conteúdo aparentemente convincente, porém falso ou inventado (fatos, citações, referências), pois o modelo produz texto provável e não consulta uma base de verdade. Mitigações incluem RAG, verificação e revisão humana.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('ia47', 'ia', 'Fácil', 'Sobre o aprendizado supervisionado, marque a opção CORRETA:', '["O modelo aprende a partir de dados de treinamento rotulados, com pares de entrada e saída esperada.","O modelo aprende sem qualquer dado de treinamento.","O modelo apenas agrupa dados sem rótulos por semelhança, como no aprendizado não supervisionado.","O modelo não precisa ser avaliado em dados novos.","É uma técnica exclusiva de redes neurais convolucionais."]'::jsonb, 0, 'No aprendizado supervisionado, o treinamento usa exemplos rotulados (entrada → saída esperada) para classificação ou regressão. Agrupar dados sem rótulos é aprendizado não supervisionado; a avaliação em dados de teste/validação é etapa essencial e não é exclusividade de CNN.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('sp47', 'suporte', 'Médio', 'No contexto da ITIL, um incidente é definido como:', '["qualquer falha que cause ou possa causar interrupção não planejada de um serviço ou redução de sua qualidade.","uma solicitação padronizada de acesso ou informação.","uma mudança planejada na infraestrutura.","a causa raiz desconhecida de reclamações recorrentes.","um acordo de nível de serviço firmado com o cliente."]'::jsonb, 0, 'Incidente é qualquer interrupção não planejada ou redução de qualidade de um serviço de TI. Solicitação de serviço é pedido padrão (ex.: acesso); mudança é alteração planejada; causa raiz de incidentes recorrentes é objeto do gerenciamento de problemas; ANS é acordo de nível de serviço.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('sp48', 'suporte', 'Médio', 'O processo de gerenciamento de problemas na ITIL tem como objetivo principal:', '["atender os chamados com rapidez, sem investigar causas.","instalar novos computadores nos usuários.","registrar mudanças na infraestrutura.","definir o catálogo de serviços da organização.","identificar e eliminar as causas raiz dos incidentes recorrentes, prevenindo sua reincidência."]'::jsonb, 4, 'Gerenciamento de problemas investiga a causa raiz (erro conhecido) dos incidentes recorrentes ou de alto impacto, propondo soluções definitivas ou mitigações para reduzir a probabilidade e o impacto de novos incidentes. Atendimento rápido é foco do gerenciamento de incidentes.')
+on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
+
+insert into public.questions (id, topic, difficulty, question, options, answer, explanation)
+values ('sp49', 'suporte', 'Fácil', 'Sobre boas práticas de atendimento (help desk), assinale a opção CORRETA:', '["O registro do chamado deve conter descrição, prioridade, responsável e histórico de atendimento, possibilitando rastreabilidade.","Chamados não precisam ser registrados, bastando a comunicação verbal.","A priorização dos chamados deve ser feita de forma aleatória.","O usuário nunca deve ser informado sobre o andamento do chamado.","Todos os chamados devem ter a mesma urgência, independentemente do impacto."]'::jsonb, 0, 'O registro completo do chamado (descrição, categoria, prioridade, responsável, histórico e solução) garante rastreabilidade, acompanhamento e melhoria contínua. A priorização deve considerar impacto e urgência, e o usuário deve ser mantido informado.')
 on conflict (id) do update set topic = excluded.topic, difficulty = excluded.difficulty, question = excluded.question, options = excluded.options, answer = excluded.answer, explanation = excluded.explanation;
 
 insert into public.flashcards (id, topic, front, back)
