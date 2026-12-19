@@ -65,6 +65,7 @@ export default function Dashboard({
   onResetAll,
   questions = QUESTIONS,
   flashcards = FLASHCARDS,
+  simuladoHistory = [],
 }) {
   const byId = new Map(questions.map((q) => [q.id, q]));
   const answeredIds = Object.keys(state.answered).filter((id) => byId.has(id));
@@ -98,6 +99,16 @@ export default function Dashboard({
     : 0;
   const quizQuestions = quizzes.reduce((acc, h) => acc + h.total, 0);
   const quizCorrect = quizzes.reduce((acc, h) => acc + h.correct, 0);
+
+  const bestSimuladoPct = simuladoHistory.reduce((best, h) => {
+    const pct =
+      h.maxPoints && h.maxPoints > 0
+        ? Math.round((h.points / h.maxPoints) * 100)
+        : h.total
+          ? Math.round((h.correct / h.total) * 100)
+          : 0;
+    return Math.max(best, pct);
+  }, 0);
 
   const answerLog = Array.isArray(state.answerLog) ? state.answerLog : [];
   const logTotal = answerLog.length;
@@ -198,6 +209,13 @@ export default function Dashboard({
             className="rounded-xl bg-white px-5 py-2.5 text-sm font-semibold text-blue-700 shadow-lg shadow-blue-900/20 transition hover:-translate-y-0.5 hover:bg-blue-50"
           >
             Resolver questões
+          </button>
+          <button
+            type="button"
+            onClick={() => onGoTab("simulados")}
+            className="rounded-xl bg-amber-400 px-5 py-2.5 text-sm font-bold text-slate-950 shadow-lg shadow-amber-900/20 transition hover:-translate-y-0.5 hover:bg-amber-300"
+          >
+            Simulado completo
           </button>
           <button
             type="button"
@@ -340,6 +358,17 @@ export default function Dashboard({
                 <p className="text-[11px] text-slate-500 dark:text-slate-400">acertos</p>
               </div>
             </div>
+            <p className="mt-3 text-xs text-slate-500 dark:text-slate-400">
+              Simulados completos:{" "}
+              <strong className="text-slate-700 dark:text-slate-200">{simuladoHistory.length}</strong>
+              {simuladoHistory.length > 0 && (
+                <>
+                  {" "}
+                  · melhor{" "}
+                  <strong className="text-slate-700 dark:text-slate-200">{bestSimuladoPct}%</strong>
+                </>
+              )}
+            </p>
           </div>
         </div>
 

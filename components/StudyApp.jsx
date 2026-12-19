@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import Dashboard from "./Dashboard";
 import Questions from "./Questions";
 import Quiz from "./Quiz";
+import Simulados from "./Simulados";
 import Flashcards from "./Flashcards";
 import Bizus from "./Bizus";
 import { useQuestionBank } from "@/lib/useQuestionBank";
@@ -15,6 +16,7 @@ const DEFAULT_STATE = {
   favorites: [],
   knownCards: [],
   quizHistory: [],
+  simuladoHistory: [],
   answerLog: [],
   theme: "light",
 };
@@ -22,6 +24,7 @@ const DEFAULT_STATE = {
 const TABS = [
   { id: "dashboard", label: "Painel" },
   { id: "questoes", label: "Questões" },
+  { id: "simulados", label: "Simulados" },
   { id: "quiz", label: "Quiz" },
   { id: "flashcards", label: "Flashcards" },
   { id: "bizus", label: "Bizus & Banca" },
@@ -109,6 +112,13 @@ export default function StudyApp() {
     setState((s) => ({
       ...s,
       quizHistory: [entry, ...s.quizHistory].slice(0, 30),
+    }));
+  };
+
+  const addSimuladoResult = (entry) => {
+    setState((s) => ({
+      ...s,
+      simuladoHistory: [entry, ...(s.simuladoHistory || [])].slice(0, 30),
     }));
   };
 
@@ -200,6 +210,7 @@ export default function StudyApp() {
             onResetAll={resetAll}
             questions={questions}
             flashcards={flashcards}
+            simuladoHistory={state.simuladoHistory || []}
           />
         )}
 
@@ -212,6 +223,14 @@ export default function StudyApp() {
             onReset={resetQuestion}
             onToggleFavorite={toggleFavorite}
             questions={questions}
+          />
+        )}
+
+        {tab === "simulados" && (
+          <Simulados
+            questions={questions}
+            history={state.simuladoHistory || []}
+            onFinish={addSimuladoResult}
           />
         )}
 
