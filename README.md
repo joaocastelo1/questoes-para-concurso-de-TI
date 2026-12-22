@@ -1,11 +1,13 @@
 # questoes-para-concurso-de-TI
 
-Plataforma de estudos para o **Concurso Unificado do Piauí (COPESE/UFPI)** — cargo **Técnico de Informática**.
+Plataforma de estudos para o **Concurso Unificado do Piauí (COPESE/UFPI)** — cargo **Técnico de Informática** — com upload de editais em PDF de diferentes bancas.
 
 ## Funcionalidades
 
 - **Painel** com progresso por disciplina, monitoramento de evolução, pontos fortes/fracos e assuntos ordenados por probabilidade de cair na prova
-- **Questões comentadas** (665 questões) com filtros por disciplina, assunto, dificuldade, busca e favoritas — todas as disciplinas divididas em subtemas
+- **Upload de edital em PDF** para identificar a banca, extrair o conteúdo programático e estudar cada matéria com questões relacionadas (processamento local no navegador, sem envio do arquivo)
+- **Matéria pronta: Matemática e Raciocínio Lógico** com módulos, prioridades por tópico, progresso salvo e ordem recomendada de estudo
+- **Questões comentadas** (745 questões) com filtros por disciplina, assunto, dificuldade, busca e favoritas — todas as disciplinas divididas em subtemas, incluindo Matemática e novas questões de Língua Portuguesa e Informática
 - **Língua Portuguesa** organizada pelos tópicos do edital (leitura, gêneros, coesão, recursos linguísticos, variação e reescrita)
 - **Blocos no padrão COPESE/UFPI**: Língua Portuguesa com 4 blocos completos de 10 questões (texto-base, 5 alternativas A-E, julgamento de itens I/II/III) e 40 novas questões de Informática no estilo da banca
 - **Quiz** com questões embaralhadas, filtro por assunto e correção comentada

@@ -7,6 +7,7 @@ import Quiz from "./Quiz";
 import Simulados from "./Simulados";
 import Flashcards from "./Flashcards";
 import Bizus from "./Bizus";
+import Edital from "./Edital";
 import { useQuestionBank } from "@/lib/useQuestionBank";
 
 const STORAGE_KEY = "infoconcurso.pi.v2";
@@ -23,6 +24,7 @@ const DEFAULT_STATE = {
 
 const TABS = [
   { id: "dashboard", label: "Painel" },
+  { id: "edital", label: "Edital PDF" },
   { id: "questoes", label: "Questões" },
   { id: "simulados", label: "Simulados" },
   { id: "quiz", label: "Quiz" },
@@ -35,6 +37,7 @@ export default function StudyApp() {
   const [ready, setReady] = useState(false);
   const [tab, setTab] = useState("dashboard");
   const [questionsTopic, setQuestionsTopic] = useState("all");
+  const [quizSetup, setQuizSetup] = useState({ topic: "all", key: 0 });
   const { questions, flashcards, source } = useQuestionBank();
 
   useEffect(() => {
@@ -135,6 +138,11 @@ export default function StudyApp() {
     setTab("questoes");
   };
 
+  const openQuiz = (topicId = "all") => {
+    setQuizSetup((prev) => ({ topic: topicId, key: prev.key + 1 }));
+    setTab("quiz");
+  };
+
   return (
     <div className="flex min-h-screen flex-col bg-slate-50 text-slate-900 transition-colors dark:bg-slate-950 dark:text-slate-100">
       <header className="sticky top-0 z-30 border-b border-slate-200/70 bg-white/85 backdrop-blur dark:border-slate-800 dark:bg-slate-950/85">
@@ -214,6 +222,10 @@ export default function StudyApp() {
           />
         )}
 
+        {tab === "edital" && (
+          <Edital onOpenTopic={openTopic} onStartQuiz={openQuiz} />
+        )}
+
         {tab === "questoes" && (
           <Questions
             state={state}
@@ -234,7 +246,14 @@ export default function StudyApp() {
           />
         )}
 
-        {tab === "quiz" && <Quiz onFinish={addQuizResult} questions={questions} />}
+        {tab === "quiz" && (
+          <Quiz
+            key={quizSetup.key}
+            initialTopic={quizSetup.topic}
+            onFinish={addQuizResult}
+            questions={questions}
+          />
+        )}
 
         {tab === "flashcards" && (
           <Flashcards

@@ -19,9 +19,11 @@ function shuffle(array) {
   return copy;
 }
 
-export default function Quiz({ onFinish, questions = QUESTIONS }) {
+export default function Quiz({ onFinish, questions = QUESTIONS, initialTopic = "all" }) {
   const [phase, setPhase] = useState("setup");
-  const [topic, setTopic] = useState("all");
+  const [topic, setTopic] = useState(
+    initialTopic && TOPICS.some((t) => t.id === initialTopic) ? initialTopic : "all"
+  );
   const [subtopic, setSubtopic] = useState("all");
   const [difficulty, setDifficulty] = useState("all");
   const [count, setCount] = useState("10");
