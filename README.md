@@ -7,9 +7,9 @@ Plataforma de estudos para o **Concurso Unificado do Piauí (COPESE/UFPI)** — 
 - **Painel** com progresso por disciplina, monitoramento de evolução, pontos fortes/fracos e assuntos ordenados por probabilidade de cair na prova
 - **Upload de edital em PDF** para identificar a banca, extrair o conteúdo programático e estudar cada matéria com questões relacionadas (processamento local no navegador, sem envio do arquivo)
 - **Matéria pronta: Matemática e Raciocínio Lógico** com módulos, prioridades por tópico, progresso salvo e ordem recomendada de estudo
-- **Questões comentadas** (850 questões) com filtros por disciplina, assunto, dificuldade, busca e favoritas — todas as disciplinas divididas em subtemas, incluindo Matemática e novas questões de Língua Portuguesa e Informática
+- **Questões comentadas** (900 questões) com filtros por disciplina, assunto, dificuldade, busca e favoritas — todas as disciplinas divididas em subtemas, incluindo Matemática e novas questões de Língua Portuguesa e Informática
 - **Língua Portuguesa** organizada pelos tópicos do edital (leitura, gêneros, coesão, recursos linguísticos, variação e reescrita)
-- **Blocos no padrão COPESE/UFPI**: Língua Portuguesa com 4 blocos completos de 10 questões (texto-base, 5 alternativas A-E, julgamento de itens I/II/III) e 145 questões de Informática no estilo da banca, incluindo 105 questões novas nas áreas de hardware, sistemas operacionais, redes, escritório, internet, segurança, banco de dados/programação, IA e suporte/LGPD
+- **Blocos no padrão COPESE/UFPI**: Língua Portuguesa com 4 blocos completos de 10 questões (texto-base, 5 alternativas A-E, julgamento de itens I/II/III) e 195 questões de Informática no estilo da banca, incluindo 155 questões novas nas áreas de hardware, sistemas operacionais, redes, escritório, internet, segurança, banco de dados/programação, IA e suporte/LGPD
 - **Quiz** com questões embaralhadas, filtro por assunto e correção comentada
 - **Simulados completos** no padrão COPESE/UFPI: 50 questões, 4 horas, cartão-resposta, cronômetro, correção automática com mínimos por bloco, revisão comentada e histórico — 5 provas prontas + simulado personalizado
 - **Flashcards** com modo de revisão e marcação de domínio
